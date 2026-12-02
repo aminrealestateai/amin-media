@@ -16,12 +16,12 @@ with sync_playwright() as p:
         for i,s in enumerate(spec['scenes']):
             pg.evaluate(f'render({acc+s["dur"]*0.6})'); cv.screenshot(path=f'{out}_{i}.jpg',type='jpeg',quality=80); acc+=s['dur']
     else:
-        ff=subprocess.Popen(['ffmpeg','-y','-loglevel','error','-f','image2pipe','-framerate','30','-c:v','mjpeg','-i','-','-c:v','libx264','-preset','veryfast','-crf','18','-pix_fmt','yuv420p',tmp+'/v.mp4'],stdin=subprocess.PIPE)
+        ff=subprocess.Popen(['ffmpeg','-y','-loglevel','error','-f','image2pipe','-framerate','30','-c:v','mjpeg','-i','-','-c:v','libx264','-preset','veryfast','-crf','18','X+'/v.mp4'],stdin=subprocess.PIPE)
         for i in range(int(D*30)):
             pg.evaluate(f'render({i/30})'); ff.stdin.write(cv.screenshot(type='jpeg',quality=92))
         ff.stdin.close(); assert ff.wait()==0
     b.close()
 if not stills:
     subprocess.run(['python3',os.path.join(HERE,'music.py'),str(D),str(hit),tmp+'/m.wav'],check=True)
-    subprocess.run(['ffmpeg','-y','-loglevel','error','-i',tmp+'/v.mp4','-i',tmp+'/m.wav','-map','0:v','-map','1:a','-c:v','copy','-c:a','aac','-b:a','192k','-shortest','-movflags','+faststart',out+'.part.mp4'],check=True)
+    subprocess.run(['ffmpeg','-y','-loglevel','error','-i',tmp+'/v.mp4','-i',tmp+'/m.wav','-map','0:v','-map','1:a','-c:v','copy','-c:a','aac','-b:a','128k','-ar','44100','-ac','2','-shortest','-movflags','+faststart',out+'.part.mp4'],check=True)
     os.replace(out+'.part.mp4',out); print('ok',out,D)
