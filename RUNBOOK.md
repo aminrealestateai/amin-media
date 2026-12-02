@@ -8,6 +8,9 @@ Audience: Persian speakers worldwide, luxury buyers (properties 2M–40M AED). A
 2. Pick today's file: `pipeline/stories/<YYYY-MM-DD>.json` (Asia/Dubai date). If it does not exist, write one
    from the backlog below using the same scene types (`hook`, `number`, `point` [icon: check|crane|key|none],
    `list`, `visa`, `cta`), 15–22 s total, last scene a `cta`. Persian, short lines, no emoji.
+   Also set `theme` (sky|emerald|sunset|gold|night), `scene` (downtown=Burj Khalifa, beach=Burj Al Arab,
+   palm=Atlantis The Palm + The Royal, island=beach/sea for Ras Al Khaimah topics) and `music`
+   (house|tropical|cinematic|arabic|pop). Never repeat yesterday's theme, scene or music. Prefer bright colourful themes.
 3. Render: `python3 pipeline/make_story.py pipeline/stories/<date>.json stories/<date>.mp4`
    (use `--stills` first and look at the frames; fix overflow before the full render).
 4. Send the mp4 to Amin and ask in Persian: «استوری امروز را تأیید می‌کنید تا منتشر کنم؟»
