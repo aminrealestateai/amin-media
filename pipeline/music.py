@@ -135,6 +135,39 @@ elif STYLE=='violin_pop':
     total=0
     while total<D:
         melody(mel,beat*4+total,beat,.08); total+=sum(b for _,b in mel)*beat
+elif STYLE=='epic':
+    bpm=90; beat=60/bpm; prog=[[50,57,62,65],[46,53,58,62],[53,60,65,69],[48,55,60,64]]
+    def organ(ch,d,g=.03):
+        t=tt(d); out=np.zeros(len(t))
+        for m in ch:
+            f=nf(m)
+            for k,a in ((1,1),(2,.6),(3,.35),(4,.3),(6,.15),(8,.1)): out+=a*np.sin(2*np.pi*f*k*t*(1+.0015*np.sin(2*np.pi*.3*t)))
+        e=np.minimum(t/1.2,1)*np.clip((d-t)/.6,0,1); return lp(out,2200)*e*g/len(ch)
+    def brass(m,d,g=.06):
+        t=tt(d); f=nf(m); ph=2*np.pi*f*t; x=sum(np.sin(k*ph)/k for k in range(1,14))
+        cut=400+2200*np.minimum(t/(d*.7),1); out=np.zeros(len(t)); seg=int(.05*sr)
+        for i in range(0,len(t),seg): out[i:i+seg]=lp(x[max(0,i-2000):i+seg],cut[i])[-len(x[i:i+seg]):]
+        e=np.minimum(t/.5,1)*np.clip((d-t)/.4,0,1); return out*e*g
+    def taiko(g=1.0):
+        t=tt(.9); return (np.sin(2*np.pi*(55+35*np.exp(-t*18))*t)*np.exp(-t*5)+lp(rng.standard_normal(len(t)),900)*np.exp(-t*14)*.5)*g
+    nb=int(D/beat)+1
+    for b in range(nb):
+        t=b*beat; ci=(b//4)%4; inten=min(1,b/12)
+        if b%4==0:
+            add(organ(prog[ci],beat*4),t); add(sub(nf(prog[ci][0]-12),beat*3.8)*.55,t)
+            if b>=4: add(brass(prog[ci][0],beat*4,.05+.04*inten),t,-.15); add(brass(prog[ci][1],beat*4,.04+.03*inten),t,.15)
+        if b>=2:
+            pat=[0,1,2,1]
+            for s in range(4): add(violin(nf(prog[ci][pat[s]]+12),beat/4*.7,.05+.03*inten,vib=False),t+s*beat/4,.35 if s%2 else -.35)
+        if b>=4:
+            if b%4 in (0,2): add(taiko(.55+.35*inten),t)
+            if b%4==3: add(taiko(.4),t+beat/2); add(taiko(.45),t+beat*.75)
+            if b%8==7: [add(taiko(.3+.1*k),t+k*beat/4) for k in range(4)]
+        if b>=8 and b%8==0: add(boom()*.6,t)
+    hi=[(74,2),(72,1),(70,1),(69,4),(74,2),(76,1),(77,1),(76,4)]
+    tm=beat*8
+    while tm<D:
+        for m,bb in hi: add(strings([m-12,m],bb*beat*.98,.03),tm); tm+=bb*beat
 else:  # pop
     bpm=118; beat=60/bpm; prog=[[60,64,67],[67,71,74],[69,72,76],[65,69,72]]; bass=[48,55,57,53]
     for b in range(int(D/beat)+1):
@@ -146,7 +179,7 @@ else:  # pop
         for s in range(4): add(pluck(nf(prog[ci][s%3]+12+(12 if s==3 else 0))),t+s*beat/4,.35 if s%2 else -.35)
         if b%4==0: add(pad(prog[ci],beat*4,.02,4000),t)
 mix=np.stack([L,Rr],1)
-bt=60/{'house':124,'tropical':106,'cinematic':92,'arabic':100,'pop':118,'violin':84,'violin_pop':110}.get(STYLE,124)
+bt=60/{'house':124,'tropical':106,'cinematic':92,'arabic':100,'pop':118,'violin':84,'violin_pop':110,'epic':90}.get(STYLE,124)
 d=int(bt*.75*sr); mix[d:,0]+=mix[:-d,1]*.16; mix[d:,1]+=mix[:-d,0]*.16
 n=int(1.5*sr); t=np.arange(n)/sr; ris=hp(rng.standard_normal(n),2000)*(t/1.5)**2*.1
 i=int((HIT-1.5)*sr)
@@ -155,7 +188,7 @@ bm=boom()*.7; i=int(HIT*sr); k=min(len(bm),N-i); mix[i:i+k,0]+=bm[:k]; mix[i:i+k
 irn=int(2.4*sr); it=np.arange(irn)/sr
 for ch in (0,1):
     ir=lp(rng.standard_normal(irn),6000)*np.exp(-it/.55); ir[:int(.02*sr)]=0; ir/=np.sqrt(np.sum(ir**2))
-    wet=fftconvolve(mix[:,ch],ir)[:N]; mix[:,ch]=mix[:,ch]+wet*(.35 if STYLE.startswith('violin') or STYLE in ('cinematic','arabic') else .18)
+    wet=fftconvolve(mix[:,ch],ir)[:N]; mix[:,ch]=mix[:,ch]+wet*(.35 if STYLE.startswith('violin') or STYLE in ('cinematic','arabic','epic') else .18)
 tt_=np.arange(N)/sr; f=np.minimum(tt_/0.3,1)*np.minimum((D-tt_)/1.5,1); mix*=f[:,None]
 mix/=np.max(np.abs(mix))*1.05; mix=np.tanh(mix*1.4)/np.tanh(1.4)*.89
 wavfile.write(OUT,sr,(mix*32767).astype(np.int16))
