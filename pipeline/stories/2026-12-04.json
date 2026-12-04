@@ -4,13 +4,13 @@
  "scenes": [
   {
    "type": "hook",
-   "dur": 3.6,
+   "dur": 3.9,
    "title": "قبل از خرید ملک",
    "sub": "این ۵ سؤال را بپرسید"
   },
   {
    "type": "list",
-   "dur": 7.5,
+   "dur": 16.6,
    "title": "۵ سؤال طلایی",
    "items": [
     "مشاور شما مجوز دارد؟",
@@ -22,19 +22,25 @@
   },
   {
    "type": "point",
-   "dur": 4.2,
+   "dur": 4.6,
    "title": "حتی از من بپرسید",
    "sub": "خریدار آگاه، معامله امن",
    "icon": "check"
   },
   {
    "type": "cta",
-   "dur": 4.5,
+   "dur": 5.2,
    "title": "چک‌لیست کامل می‌خواهید؟\nکلمه «چک‌لیست» را\nدایرکت کنید",
    "y": 820
   }
  ],
  "theme": "emerald",
  "scene": "beach",
- "music": "violin_pop"
+ "music": "violin_pop",
+ "voice": {
+  "voice_id": "p205slPeGuTu0SVn06W5",
+  "tempo": 1.1,
+  "music_volume": 0.15,
+  "offset": 0.3
+ }
 }
