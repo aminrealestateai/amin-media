@@ -52,3 +52,11 @@ Snagging before handover · Q&A from DMs · Amin introduction · Weekly recap.
 6. `python3 pipeline/mixcmd.py SPEC.json SFX.json <music_generation_id>` → paste inputs (replace BASE_NODE_ID with the
    attached base node) and command into creative_execute_sandbox. Voice ≈17 dB over ducked music; SFX from
    pipeline/sfx_library.json. Then composition node (eleven_composition) → content_url.
+
+## One-time: more Persian fonts (do at the start of the next run, then delete this section)
+Amin allowed fonts.googleapis.com, fonts.gstatic.com and raw.githubusercontent.com (Dec 5). If pipeline/fonts has only
+Lalezar + Vazirmatn: download OFL Persian/Arabic-script fonts (e.g. from the google/fonts repo via
+raw.githubusercontent.com/google/fonts/main/ofl/<family>/...: Noto Nastaliq Urdu (Nastaliq accents), Reem Kufi,
+Aref Ruqaa, Rakkas, Jomhuria, Lateef/Markazi Text, El Messiri, Changa) + their OFL.txt into pipeline/fonts, check each
+renders Persian correctly (پ چ ژ گ) in a still, register them in engine4 (@font-face + document.fonts.load in
+make_story.py) and use them for emphasis/variety. Commit. If downloads are still blocked, tell Amin in the morning message.
