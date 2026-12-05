@@ -5,7 +5,7 @@ from playwright.sync_api import sync_playwright
 HERE=os.path.dirname(os.path.abspath(__file__))
 spec=json.load(open(sys.argv[1])); out=sys.argv[2]; stills='--stills' in sys.argv
 tmp=tempfile.mkdtemp()
-shutil.copy(os.path.join(HERE,'engine2.html'),os.path.join(tmp,'engine.html')); shutil.copytree(os.path.join(HERE,'fonts'),os.path.join(tmp,'fonts'))
+shutil.copy(os.path.join(HERE,(spec.get('engine') or 'engine3.html')),os.path.join(tmp,'engine.html')); shutil.copytree(os.path.join(HERE,'fonts'),os.path.join(tmp,'fonts'))
 open(os.path.join(tmp,'scenes.js'),'w').write('window.META='+json.dumps({k:spec.get(k) for k in ('theme','scene')})+';window.SCENES='+json.dumps(spec['scenes'],ensure_ascii=False)+';')
 D=sum(s['dur'] for s in spec['scenes']); hit=D-spec['scenes'][-1]['dur']
 with sync_playwright() as p:

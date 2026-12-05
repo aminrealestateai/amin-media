@@ -8,6 +8,10 @@ Audience: Persian speakers worldwide, luxury buyers (properties 2M–40M AED). A
 2. Pick today's file: `pipeline/stories/<YYYY-MM-DD>.json` (Asia/Dubai date). If it does not exist, write one
    from the backlog below using the same scene types (`hook`, `number`, `point` [icon: check|crane|key|none],
    `list`, `visa`, `cta`), 15–22 s total, last scene a `cta`. Persian, short lines, no emoji. Fonts: Lalezar (titles) + Vazirmatn (body), bundled in pipeline/fonts (OFL).
+   Engine3 (default) = kinetic typography, word by word. Markup in any text: `*word*` big gold shimmering emphasis (Lalezar),
+   `==word==` gold highlighter pill, `_word_` small soft text. Optional per-scene `fx`: zoom|rise|fly|pop|drop|wipe|blur
+   (default rotates per scene), `y`, `size`. Extra scene type `words` (`text`, big multi-line kinetic statement, no list).
+   Use 1–2 emphasised words per line and a different fx each scene. Write «رأس‌الخیمه» (with hamza), never «راس‌الخیمه».
    Also set `theme` (sky|emerald|sunset|gold|night), `scene` (downtown=Burj Khalifa, beach=Burj Al Arab,
    palm=Atlantis The Palm + The Royal, island=beach/sea for Ras Al Khaimah topics) and `music`
    (Amin prefers epic cinematic and violin/strings: use epic, violin, violin_pop or arabic most days (all original compositions – never copy existing film scores); house|tropical|cinematic|pop occasionally). Never repeat yesterday's theme, scene or music. Prefer bright colourful themes.
