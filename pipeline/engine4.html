@@ -1,4 +1,4 @@
-<!doctype html><html><head><meta charset="utf-8"><style>@font-face{font-family:'Lalezar';src:url('fonts/Lalezar-Regular.ttf')}@font-face{font-family:'Vazirmatn';src:url('fonts/Vazirmatn.ttf');font-weight:100 900}html,body{margin:0;background:#000}canvas{display:block}</style></head><body>
+<!doctype html><html><head><meta charset="utf-8"><style>@font-face{font-family:'Lalezar';src:url('fonts/Lalezar-Regular.ttf')}@font-face{font-family:'Vazirmatn';src:url('fonts/Vazirmatn.ttf');font-weight:100 900}@font-face{font-family:'Jomhuria';src:url('fonts/Jomhuria.ttf')}@font-face{font-family:'Nastaliq';src:url('fonts/NotoNastaliqUrdu.ttf')}@font-face{font-family:'Markazi';src:url('fonts/MarkaziText.ttf')}@font-face{font-family:'Messiri';src:url('fonts/ElMessiri.ttf')}@font-face{font-family:'Changa';src:url('fonts/Changa.ttf')}html,body{margin:0;background:#000}canvas{display:block}</style></head><body>
 <canvas id="c" width="1080" height="1920"></canvas>
 <script src="scenes.js"></script>
 <script>
@@ -128,14 +128,18 @@ const bounce=p=>{p=clamp(p);const n=7.5625,d=2.75;if(p<1/d)return n*p*p;if(p<2/d
 const FXS=['zoom','rise','fly','pop','drop','wipe','blur','slam'];
 // ---- event recording (for SFX) ----
 let REC=null,CUR=null,TOKI=0;function ev(kind,tm,gain=1,id=''){if(!REC)return;const key=CUR.idx+':'+kind+':'+id;if(REC.seen.has(key))return;REC.seen.add(key);REC.out.push({t:+tm.toFixed(3),kind,gain})}
-function fontOf(k,base,role){
- if(k==='em')return {f:`${Math.round(base*1.32)}px ${FT}`,s:base*1.32,kind:'gold'};
+const TFONTS={lalezar:["Lalezar,Vazirmatn",1],jomhuria:["Jomhuria,Lalezar",1.75],changa:["'Changa',Lalezar",.92],messiri:["'Messiri',Lalezar",.95]};
+function TF(){const k=(CUR&&CUR.tfont)||'lalezar';return TFONTS[k]||TFONTS.lalezar}
+function fontOf(k,base,role){const tf=TF();
+ if(k==='nas')return {f:`${Math.round(base*1.05)}px 'Nastaliq',Lalezar`,s:base*1.15,kind:'gold'};
+ if(k==='em')return {f:`${Math.round(base*1.32*tf[1])}px ${tf[0]}`,s:base*1.32,kind:'gold'};
  if(k==='hl')return {f:`900 ${Math.round(base*.92)}px ${F}`,s:base*.92,kind:'hl'};
  if(k==='red')return {f:`900 ${Math.round(base*.92)}px ${F}`,s:base*.92,kind:'red'};
  if(k==='sm')return {f:`400 ${Math.round(base*.7)}px ${F}`,s:base*.7,kind:'soft'};
- if(role==='title')return {f:`${Math.round(base)}px ${FT}`,s:base,kind:'white'};
+ if(role==='title')return {f:`${Math.round(base*tf[1])}px ${tf[0]}`,s:base,kind:'white'};
+ if(CUR&&CUR.bfont==='markazi')return {f:`700 ${Math.round(base*1.12)}px 'Markazi',Vazirmatn`,s:base,kind:'white'};
  return {f:`700 ${Math.round(base)}px ${F}`,s:base,kind:'white'}}
-function parseLine(l){const out=[];const re=/\*([^*]+)\*|==([^=]+)==|!!([^!]+)!!|_([^_]+)_|(\S+)/g;let m;while(m=re.exec(l)){if(m[1])out.push({w:m[1],k:'em'});else if(m[2])out.push({w:m[2],k:'hl'});else if(m[3])out.push({w:m[3],k:'red'});else if(m[4])out.push({w:m[4],k:'sm'});else out.push({w:m[5],k:'n'})}return out}
+function parseLine(l){const out=[];const re=/~~([^~]+)~~|\*([^*]+)\*|==([^=]+)==|!!([^!]+)!!|_([^_]+)_|(\S+)/g;let m;while(m=re.exec(l)){if(m[1])out.push({w:m[1],k:'nas'});else if(m[2])out.push({w:m[2],k:'em'});else if(m[3])out.push({w:m[3],k:'hl'});else if(m[4])out.push({w:m[4],k:'red'});else if(m[5])out.push({w:m[5],k:'sm'});else out.push({w:m[6],k:'n'})}return out}
 function layout(text,cy,base,role,maxW=900){const toks=[];let lines=[];
  for(const raw of String(text).split('\n')){let cur=[],w=0;
   for(const tk of parseLine(raw)){const fo=fontOf(tk.k,base,role);x.font=fo.f;const tw=x.measureText(tk.w).width+((tk.k==='hl'||tk.k==='red')?40:0);const sp=base*.28;
@@ -169,7 +173,7 @@ function drawTok(t,p,fx,a,lt,i,big){if(p<=0||a<=0)return;const e=ease(p);x.save(
 // kinetic block. Reveal times: scene.times (voice-synced, scene-local) if given, else t0 + i*st
 function kin(text,cy,base,role,lt,a,fx,t0=0,st=.11,dur=.5,maxW,opt={}){const toks=layout(text,cy,base,role,maxW);const S=CUR;
  toks.forEach((t,i)=>{const gi=TOKI+i;const tt=(S.times&&S.times[gi]!=null)?S.times[gi]:t0+i*st;const p=(lt-tt)/dur;
-  if(p>0&&REC){const kind=t.k==='em'?(opt.impact||fx==='slam'?'impact':'sparkle'):(t.k==='hl'||t.k==='red')?'pop':(i===0?(fx==='fly'?'swipe':'whoosh'):'tick');ev(kind,S.a+tt,kind==='tick'?.35:1,'k'+gi)}
+  if(p>0&&REC){const kind=(t.k==='em'||t.k==='nas')?(opt.impact||fx==='slam'?'impact':'sparkle'):(t.k==='hl'||t.k==='red')?'pop':(i===0?(fx==='fly'?'swipe':'whoosh'):'tick');ev(kind,S.a+tt,kind==='tick'?.35:1,'k'+gi)}
   drawTok(t,p,fx,a,lt,i,opt.big)});TOKI+=toks.length;return toks}
 function scrim(top,h,a){if(a<=0)return;x.save();x.globalAlpha=a;const g=x.createLinearGradient(0,top-80,0,top+h+80);g.addColorStop(0,'rgba(0,0,0,0)');g.addColorStop(.25,'rgba(0,0,0,.34)');g.addColorStop(.75,'rgba(0,0,0,.34)');g.addColorStop(1,'rgba(0,0,0,0)');x.fillStyle=g;x.fillRect(0,top-80,W,h+160);x.restore()}
 function goldLine(y,p,a){if(p<=0)return;x.save();x.globalAlpha=a;const w=520*ease(p);const g=x.createLinearGradient(W/2-w/2,0,W/2+w/2,0);g.addColorStop(0,'rgba(255,215,120,0)');g.addColorStop(.5,GOLD);g.addColorStop(1,'rgba(255,215,120,0)');x.fillStyle=g;x.fillRect(W/2-w/2,y,w,4);x.restore()}

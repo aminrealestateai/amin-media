@@ -11,7 +11,7 @@ open(os.path.join(tmp,'scenes.js'),'w').write('window.META='+json.dumps({k:spec.
 D=sum(s['dur'] for s in spec['scenes']); hit=D-spec['scenes'][-1]['dur']
 with sync_playwright() as p:
     b=p.chromium.launch(); pg=b.new_page(viewport={'width':1080,'height':1920})
-    pg.goto('file://'+tmp+'/engine.html'); pg.evaluate("Promise.all([document.fonts.load('80px Lalezar','سلام'),document.fonts.load('600 60px Vazirmatn','سلام')])"); pg.wait_for_timeout(300); assert pg.evaluate("document.fonts.check('80px Lalezar','سلام')"); cv=pg.locator('#c')
+    pg.goto('file://'+tmp+'/engine.html'); pg.evaluate("Promise.all([document.fonts.load('80px Lalezar','سلام'),document.fonts.load('600 60px Vazirmatn','سلام'),document.fonts.load('80px Jomhuria','سلام'),document.fonts.load('80px Nastaliq','سلام'),document.fonts.load('700 80px Markazi','سلام'),document.fonts.load('80px Messiri','سلام'),document.fonts.load('80px Changa','سلام')])"); pg.wait_for_timeout(300); assert pg.evaluate("document.fonts.check('80px Lalezar','سلام')"); cv=pg.locator('#c')
     evs=pg.evaluate('collectEvents()'); json.dump(evs,open(out+'.sfx.json','w')); print('events',len(evs))
     if stills:
         acc=0
