@@ -1,0 +1,125 @@
+{
+ "date": "demo2",
+ "topic": "جزیره مرجان",
+ "theme": "sky",
+ "scene": "island",
+ "music": "violin",
+ "scenes": [
+  {
+   "type": "punch",
+   "dur": 2.05,
+   "title": "*مرجان*\nرو می‌شناسی؟",
+   "min": 1.8,
+   "times": [
+    0.12,
+    0.593,
+    0.702
+   ],
+   "land": 0.17
+  },
+  {
+   "type": "hook",
+   "dur": 4.2,
+   "title": "*جزیره مرجان*",
+   "sub": "_رأس‌الخیمه،_ ==امارات==",
+   "cam": "pullout",
+   "min": 3.4,
+   "times": [
+    0.3,
+    1.755,
+    2.991
+   ]
+  },
+  {
+   "type": "words",
+   "dur": 4.4,
+   "text": "*۴* جزیره\n==در دل دریا==",
+   "fx": "drop",
+   "visual": "islands",
+   "y": 560,
+   "cam": "pushin",
+   "min": 4.4,
+   "islandAt": [
+    0.5,
+    0.85,
+    1.2,
+    1.55
+   ],
+   "times": [
+    0.3,
+    0.736,
+    1.609
+   ]
+  },
+  {
+   "type": "list",
+   "dur": 10.6,
+   "title": "چرا *مرجان؟*",
+   "items": [
+    "ساحل و دریا *کنار خانه*",
+    "پروژه‌های بزرگ ==تفریحی و هتلی==",
+    "حدود *یک ساعت* از دبی"
+   ],
+   "cam": "panL",
+   "min": 0,
+   "times": [
+    0.3,
+    0.7,
+    2.3,
+    2.773,
+    2.918,
+    3.427,
+    5.209,
+    5.755,
+    6.264,
+    8.627,
+    8.882,
+    9.464,
+    9.609
+   ],
+   "itemAt": [
+    1.95,
+    4.859,
+    8.277
+   ]
+  },
+  {
+   "type": "cta",
+   "dur": 4.6,
+   "title": "درباره *مرجان* سؤال دارید؟\nدایرکت کنید",
+   "cam": "orbit",
+   "min": 4.6,
+   "times": [
+    0.3,
+    0.809,
+    1.391,
+    1.609,
+    2.227,
+    2.627
+   ],
+   "handleAt": 2.977
+  }
+ ],
+ "voices": [
+  {
+   "gen": "uekfqREAgjTYSqFtvBeB",
+   "delay_ms": 120
+  },
+  {
+   "gen": "Fx1xBGPrtErsgdBILRxI",
+   "delay_ms": 2350
+  },
+  {
+   "gen": "0RIsAygtfMwWcKdWbG4m",
+   "delay_ms": 6550
+  },
+  {
+   "gen": "sSHDNndykbKOqFRGTv3G",
+   "delay_ms": 10950
+  },
+  {
+   "gen": "GtsoNvUgpevntEN4K8Yx",
+   "delay_ms": 21550
+  }
+ ]
+}
