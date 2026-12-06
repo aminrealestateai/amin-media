@@ -65,3 +65,19 @@ El Messiri (elegant), Markazi Text (serif body), Noto Nastaliq Urdu (Persian Nas
 Per scene: `tfont` = lalezar|jomhuria|changa|messiri (titles), `bfont` = markazi (body). Markup `~~word~~` = gold Nastaliq word.
 Mix 2–3 fonts per video (e.g. jomhuria punch, messiri/changa titles, ~~nastaliq~~ accent on one emotional word).
 Rejected after testing (broken پ/چ/ژ/گ, ه or ؤ, or digits): Rakkas, Aref Ruqaa, Reem Kufi, Lemonada, Mirza.
+
+## Reel rules from Amin (Dec 6 2026)
+- HOOKS: the first 1–3 s must be a shocking, jaw-dropping cinematic moment that stops the scroll (reference he loved:
+  realtor hanging out of a helicopter that crash-lands in front of the house, he walks out of the dust and keeps talking).
+  Think stunt / action-movie / surprise visuals with Amin himself, plus a shouted spoken line and big SFX (rotor, boom).
+  Plain text hooks alone are not enough for reels. Example: pipeline/stories/2026-12-06-reel.json (helicopter crash on Marjan).
+- OUTFITS: change Amin's outfit in every video with him, always very elegant and luxurious with refined colour harmony
+  (e.g. cream/ivory suit + cream shoes + white shirt + cream tie; white-cream suit + light-blue open-collar shirt, no tie;
+  navy, champagne, black-gold...). Never repeat yesterday's outfit; log it in topic_log.json.
+- REAL IMAGES: when Amin supplies or names real project images, use them (assets/marjan-real/ for Al Marjan) instead of
+  AI b-roll. Al Marjan's 4 islands (Amin's naming, numbered bottom→top): 1 Breeze Island «جزیره نسیم», 2 Treasure Island
+  «جزیره گنج», 3 View Island (round, top) «جزیره چشم‌انداز», 4 Dream Island (right, Wynn) «جزیره رویا»; engine4 words scene
+  `visual: "marjan"` + `names` draws the numbered map. A real full aerial of all 4 islands is still wanted (ask Amin).
+- Verified Wynn Al Marjan facts (Dec 2026): UAE's/MENA's first casino resort; main gaming ~224–225k sq ft (≈21,000 m²);
+  sky casino on the 22nd floor (Wynn VP sales); tower topped out, opening September 2027; RAK targets 3.5M visitors/yr by 2030.
+  NOT verified (don't state): "largest casino hotel in the world", "world record", "90% progress".

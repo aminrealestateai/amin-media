@@ -65,3 +65,12 @@ interrupt, a direct call-out, curiosity gap, "mistake/warning", contrarian, POV,
 ## Visual-first (no words needed, 0.5–1 s)
 39. Big gold «؟» slam + impact, then the topic word.
 40. Fast zoom-through from sky into the location + whoosh, title slams in on landing.
+
+## Shock / stunt hooks for reels (Amin's favourite style, Dec 6 2026)
+41. Helicopter dive & crash-landing on the island, Amin shouts «داریم سقوط می‌کنیم!», walks out of the dust: «فرودمون طبق برنامه نبود!»
+42. Amin's supercar drifts to a stop at the project gate in a cloud of smoke; he steps out mid-sentence.
+43. Jet-ski / speedboat jump onto the beach of the project, Amin lands and keeps talking.
+44. Amin falls backwards into an infinity pool in his suit — cut to him dry, on the balcony: «بذار بگم چرا…»
+45. Freeze-frame with a giant price-tag-style «؟» smashing into the screen (no real price) + glass-break SFX.
+46. Amin opens a door and the whole building assembles itself around him (time-lapse construction effect).
+(Only fictional stunts with Amin himself; no real disasters, no injuries, no other real people; mark reels is_ai_generated.)
