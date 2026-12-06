@@ -1,0 +1,138 @@
+{
+ "date": "2026-12-06",
+ "kind": "reel",
+ "topic": "جزیره مرجان",
+ "theme": "gold",
+ "scene": "island",
+ "scenes": [
+  {
+   "type": "punch",
+   "title": "همه می‌گن *دبی*\nولی ==مرجان== رو دیدی؟",
+   "size": 118,
+   "y": 900,
+   "tfont": "lalezar",
+   "times": [
+    0.12,
+    0.447,
+    0.775,
+    1.72,
+    2.302,
+    2.775,
+    2.847
+   ],
+   "land": 0.17,
+   "dur": 3.94
+  },
+  {
+   "type": "hook",
+   "title": "*جزیره مرجان*",
+   "sub": "_رأس‌الخیمه_ ==۴ جزیره‌ی مصنوعی== وسط دریا",
+   "fx": "zoom",
+   "y": 560,
+   "tfont": "messiri",
+   "size": 130,
+   "times": [
+    0.3,
+    1.645,
+    2.918,
+    4.664,
+    5.027
+   ],
+   "dur": 6.16
+  },
+  {
+   "type": "words",
+   "text": "زندگی *ساحلی*\nبا ==ویوی دریا==",
+   "fx": "drop",
+   "y": 1300,
+   "tfont": "changa",
+   "size": 100,
+   "times": [
+    0.3,
+    0.955,
+    1.864,
+    2.045
+   ],
+   "dur": 3.69
+  },
+  {
+   "type": "words",
+   "text": "پروژه‌های بزرگ *هتلی و تفریحی*\n_از جمله_ ==اولین ریزورت یکپارچه‌ی امارات==\nدر حال *ساخت*",
+   "fx": "fly",
+   "y": 620,
+   "size": 66,
+   "tfont": "lalezar",
+   "times": [
+    0.3,
+    0.955,
+    1.391,
+    2.918,
+    3.5,
+    5.9,
+    6.045,
+    6.264
+   ],
+   "dur": 7.4
+  },
+  {
+   "type": "words",
+   "text": "فقط حدود\n*یک ساعت* تا *دبی*",
+   "fx": "slam",
+   "y": 820,
+   "size": 104,
+   "tfont": "jomhuria",
+   "min": 3.2,
+   "times": [
+    0.518,
+    0.991,
+    1.245,
+    1.827,
+    2.009
+   ],
+   "dur": 3.2
+  },
+  {
+   "type": "cta",
+   "title": "برای *مشاوره*\n==دایرکت== بدید",
+   "fx": "pop",
+   "y": 1380,
+   "size": 84,
+   "tfont": "messiri",
+   "min": 4.6,
+   "times": [
+    0.3,
+    0.845,
+    1.573,
+    2.045
+   ],
+   "handleAt": 2.395,
+   "dur": 4.6
+  }
+ ],
+ "voices": [
+  {
+   "gen": "2WVFaPIzr6VBd5dAaoOc",
+   "delay_ms": 120
+  },
+  {
+   "gen": "HUsKQuOGKbRT5aTEmzrq",
+   "delay_ms": 4240
+  },
+  {
+   "gen": "keGSxGyIcZIv7gqoGX8k",
+   "delay_ms": 10400
+  },
+  {
+   "gen": "Kdi5ApklIYnScn4JsAHH",
+   "delay_ms": 14090
+  },
+  {
+   "gen": "o2vRXkCnncueiWWnQ7YV",
+   "delay_ms": 21490
+  },
+  {
+   "gen": "fWirKYQI7yc5oPDKFu0g",
+   "delay_ms": 24690
+  }
+ ]
+}
