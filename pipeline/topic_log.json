@@ -16,8 +16,13 @@
   "story_music": "epic orchestral (eleven_music_v2_5)",
   "reel_music": "oud/santur cinematic (eleven_music_v2_5)",
   "flow": "8lQiTHtJh6l3V2V87khV",
-  "status": "both approved; story scheduled 19:30, reel 20:30 Dubai",
+  "status": "story published; reel scheduled 20:30 Dubai",
   "story_voice": "Aida qGncbnqZ2F51o1JHj2RD (female narrator)",
-  "reel_outfit": "cream suit, cream shoes, white shirt, cream tie"
+  "reel_outfit": "cream suit, cream shoes, white shirt, cream tie",
+  "story_published": {
+   "media_id": "18121694321152543",
+   "at": "2026-12-06 19:30 Asia/Dubai",
+   "version": "v3 (Aida narrator)"
+  }
  }
 ]
