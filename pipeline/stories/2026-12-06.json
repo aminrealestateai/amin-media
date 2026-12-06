@@ -9,7 +9,7 @@
  "scenes": [
   {
    "type": "punch",
-   "title": "فروشنده‌ی *برتر*",
+   "title": "فروشنده\n*برتر*",
    "min": 1.8,
    "fx": "slam",
    "tfont": "jomhuria",
@@ -42,7 +42,7 @@
   },
   {
    "type": "words",
-   "text": "برنده‌ی *جوایز متعدد*\n==فروشنده‌ی برتر سال==\n*Top Broker Awards*\n_از سازنده‌های مطرح امارات_",
+   "text": "برنده *جوایز متعدد*\n==فروشنده برتر سال==\n*Top Broker Awards*\n_از سازنده‌های مطرح امارات_",
    "fx": "pop",
    "cam": "tiltUp",
    "tfont": "lalezar",
