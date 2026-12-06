@@ -54,7 +54,7 @@ interrupt, a direct call-out, curiosity gap, "mistake/warning", contrarian, POV,
 31. «POV: اولین بار وارد [X] می‌شی.»
 32. «روز من به عنوان مشاور املاک در دبی.»
 33. «یه مشتری ازم پرسید: […]»
-34. «رتبه اول فروش امپایر سیتی، ۲۰۲۴ تا ۲۰۲۶.» (the only allowed record claim)
+34. «فروشنده‌ی برتر!» → «در امپایر سیتی و امارات، طی سال‌های متوالی» (Amin's wording; no «رتبه اول», no years)
 
 ## Comparison / before-after
 35. «دبی یا رأس‌الخیمه؟»

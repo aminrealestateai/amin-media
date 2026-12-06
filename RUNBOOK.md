@@ -28,7 +28,12 @@ Audience: Persian speakers worldwide, luxury buyers (properties 2M–40M AED). A
 ## Content rules (legal + no cost)
 - Education / personal brand only. Never advertise a specific unit with price (needs a permit).
 - Only state facts you can source; add «قوانین/مبالغ ممکن است تغییر کند» where relevant.
-- Max 1 claim about Amin's record, and only: ranked 1st in sales at Empire City 2024–2026; deals 2.5M–40M AED.
+- Claims about Amin's record (Amin's own wording, Dec 6 2026): «فروشنده‌ی برتر امپایر سیتی و امارات، طی سال‌های متوالی»;
+  «برنده‌ی جوایز متعدد: فروشنده‌ی برتر سال و Top Broker Awards از سازنده‌های مطرح امارات»; deals 2.5M–40M AED.
+  Do NOT write «رتبه اول» or specific years (2024–2026).
+- VOICE RULE (Amin, Dec 6 2026): any story about Amin himself / Empire City never uses Amin's voice. Use the female
+  Persian narrator «Aida – Elegant Persian» voice_id qGncbnqZ2F51o1JHj2RD (cinematic dubbing style), eleven_v4, and speak
+  about Amin in the third person («امین، مشاور شما…», «چطور کمک می‌کنه؟»). Other topics keep Amin's voice p205slPeGuTu0SVn06W5.
 
 ## Backlog of topics
 Mortgage for non-residents (general) · Ready vs off-plan · What is a payment plan · Short-term vs long-term rent ·
