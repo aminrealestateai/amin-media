@@ -81,3 +81,14 @@ Rejected after testing (broken پ/چ/ژ/گ, ه or ؤ, or digits): Rakkas, Aref R
 - Verified Wynn Al Marjan facts (Dec 2026): UAE's/MENA's first casino resort; main gaming ~224–225k sq ft (≈21,000 m²);
   sky casino on the 22nd floor (Wynn VP sales); tower topped out, opening September 2027; RAK targets 3.5M visitors/yr by 2030.
   NOT verified (don't state): "largest casino hotel in the world", "world record", "90% progress".
+
+## Amin's quality checklist — run before EVERY preview (goal: zero corrections)
+1. Hook: shocking cinematic first 1–3 s (stunt with Amin for reels; giant slam for stories), shouted/spoken line + big SFX.
+2. Voice: stories about Amin/Empire City → female narrator Aida (third person); other content → Amin's voice. Check names in the
+   word list: «شُبا», «رَأس‌الخِیمه», «بن‌قاطی».
+3. On-screen Persian: no ezafe «ی» after final «ه»; «رأس‌الخیمه» with hamza; no typos; numbers in Persian digits.
+4. Claims: Amin's wording only («فروشنده برتر امپایر و امارات، طی سال‌های متوالی»; awards line); no «رتبه اول», no years;
+   every project fact web-verified; drop anything unverifiable and tell Amin which and why.
+5. Visuals: real project images when available; Amin's outfit new and luxurious each time; lots of motion; varied fonts/fx.
+6. Audio: SFX on every text appearance; music fresh, quiet, ducked; voice clear (mean ≈ -18 dB).
+7. Corrections: when Amin asks for a fix, change ONLY that thing; keep voice, text, timing, music, effects identical.
