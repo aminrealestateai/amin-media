@@ -1,32 +1,49 @@
 {
  "date": "2026-12-06",
  "kind": "reel",
+ "version": 2,
  "topic": "جزیره مرجان",
  "theme": "gold",
  "scene": "island",
  "scenes": [
   {
    "type": "punch",
-   "title": "همه می‌گن *دبی*\nولی ==مرجان== رو دیدی؟",
-   "size": 118,
-   "y": 900,
+   "title": "داریم *سقوط*\nمی‌کنیم!",
+   "size": 140,
+   "y": 1250,
+   "tfont": "jomhuria",
+   "min": 4.0,
+   "times": [
+    0.993,
+    2.302,
+    2.665
+   ],
+   "land": 1.043,
+   "dur": 4.0
+  },
+  {
+   "type": "words",
+   "text": "_فرودمون طبق برنامه نبود!_\nهمه می‌گن *دبی*\nولی ==مرجان== رو دیدی؟",
+   "fx": "drop",
+   "y": 1380,
+   "size": 92,
    "tfont": "lalezar",
    "times": [
-    0.12,
-    0.447,
-    0.775,
-    1.72,
-    2.302,
-    2.775,
-    2.847
+    0.882,
+    3.318,
+    3.536,
+    3.864,
+    4.027,
+    4.591,
+    5.027,
+    5.136
    ],
-   "land": 0.17,
-   "dur": 3.94
+   "dur": 6.38
   },
   {
    "type": "hook",
    "title": "*جزیره مرجان*",
-   "sub": "_رأس‌الخیمه_ ==۴ جزیره‌ی مصنوعی== وسط دریا",
+   "sub": "_رأس‌الخیمه_ ==۴ جزیره==",
    "fx": "zoom",
    "y": 560,
    "tfont": "messiri",
@@ -34,17 +51,53 @@
    "times": [
     0.3,
     1.645,
-    2.918,
-    4.664,
-    5.027
+    2.918
    ],
-   "dur": 6.16
+   "dur": 5.07
+  },
+  {
+   "type": "words",
+   "text": "*۴* جزیره",
+   "fx": "pop",
+   "y": 380,
+   "size": 96,
+   "tfont": "lalezar",
+   "visual": "marjan",
+   "names": [
+    [
+     "بریز آیلند",
+     "جزیره نسیم"
+    ],
+    [
+     "ترژر آیلند",
+     "جزیره گنج"
+    ],
+    [
+     "ویو آیلند",
+     "جزیره چشم‌انداز"
+    ],
+    [
+     "دریم آیلند",
+     "جزیره رویا"
+    ]
+   ],
+   "times": [
+    0.464,
+    0.627
+   ],
+   "dur": 14.09,
+   "islandAt": [
+    0.3,
+    3.86,
+    7.14,
+    10.52
+   ]
   },
   {
    "type": "words",
    "text": "زندگی *ساحلی*\nبا ==ویوی دریا==",
-   "fx": "drop",
-   "y": 1300,
+   "fx": "fly",
+   "y": 1350,
    "tfont": "changa",
    "size": 100,
    "times": [
@@ -57,22 +110,75 @@
   },
   {
    "type": "words",
-   "text": "پروژه‌های بزرگ *هتلی و تفریحی*\n_از جمله_ ==اولین ریزورت یکپارچه‌ی امارات==\nدر حال *ساخت*",
-   "fx": "fly",
-   "y": 620,
-   "size": 66,
+   "text": "روی _جزیره رویا_\n==اولین کازینوی==\n*امارات و خاورمیانه*\n_در حال ساخت:_ *Wynn Al Marjan Island*",
+   "fx": "slam",
+   "y": 1250,
+   "size": 76,
+   "tfont": "lalezar",
+   "times": [
+    0.991,
+    1.245,
+    2.591,
+    3.573,
+    4.955,
+    6.227
+   ],
+   "dur": 8.27
+  },
+  {
+   "type": "words",
+   "text": "*+۲۰٬۰۰۰* متر مربع\n_فضای گیمینگ_\n==اسکای کازینو== در طبقه *۲۲*",
+   "fx": "pop",
+   "y": 1250,
+   "size": 84,
+   "tfont": "lalezar",
+   "times": [
+    0.482,
+    1.391,
+    1.755,
+    2.045,
+    4.082,
+    4.882,
+    5.173,
+    5.464
+   ],
+   "dur": 6.89
+  },
+  {
+   "type": "words",
+   "text": "سازه اصلی *تکمیل شده*\nافتتاح: ==سپتامبر ۲۰۲۷==",
+   "fx": "wipe",
+   "y": 1300,
+   "size": 88,
+   "tfont": "messiri",
+   "times": [
+    0.3,
+    0.809,
+    1.682,
+    2.991,
+    3.791
+   ],
+   "dur": 6.16
+  },
+  {
+   "type": "words",
+   "text": "فرودگاه رأس‌الخیمه *در حال توسعه*\n_هدف:_ ==۳.۵ میلیون== گردشگر در سال\n_تا ۲۰۳۰_",
+   "fx": "rise",
+   "y": 1250,
+   "size": 74,
    "tfont": "lalezar",
    "times": [
     0.3,
-    0.955,
-    1.391,
-    2.918,
+    0.918,
+    1.9,
     3.5,
-    5.9,
-    6.045,
-    6.264
+    5.464,
+    6.336,
+    6.5,
+    6.664,
+    7.064
    ],
-   "dur": 7.4
+   "dur": 9.0
   },
   {
    "type": "words",
@@ -98,7 +204,7 @@
    "y": 1380,
    "size": 84,
    "tfont": "messiri",
-   "min": 4.6,
+   "min": 4.2,
    "times": [
     0.3,
     0.845,
@@ -106,33 +212,53 @@
     2.045
    ],
    "handleAt": 2.395,
-   "dur": 4.6
+   "dur": 4.2
   }
  ],
  "voices": [
   {
-   "gen": "2WVFaPIzr6VBd5dAaoOc",
+   "gen": "mKHS51sFVZ5pFyLpqW6U",
    "delay_ms": 120
   },
   {
-   "gen": "HUsKQuOGKbRT5aTEmzrq",
-   "delay_ms": 4240
+   "gen": "Q68uTe7688h2AM72oPFD",
+   "delay_ms": 4300
+  },
+  {
+   "gen": "EgkEz5JhqkReNhQkNwZN",
+   "delay_ms": 10680
+  },
+  {
+   "gen": "1KkTCJXkkysfviQoIWho",
+   "delay_ms": 15750
   },
   {
    "gen": "keGSxGyIcZIv7gqoGX8k",
-   "delay_ms": 10400
+   "delay_ms": 29840
   },
   {
-   "gen": "Kdi5ApklIYnScn4JsAHH",
-   "delay_ms": 14090
+   "gen": "v2JIqBkzN44nzi5GJCHG",
+   "delay_ms": 33530
+  },
+  {
+   "gen": "QTta5xppwtCTZ56JldE9",
+   "delay_ms": 41800
+  },
+  {
+   "gen": "a1qPlJycKzhNAdb9Zzzd",
+   "delay_ms": 48690
+  },
+  {
+   "gen": "Q1zCSSRkUQyfCWaplx1K",
+   "delay_ms": 54850
   },
   {
    "gen": "o2vRXkCnncueiWWnQ7YV",
-   "delay_ms": 21490
+   "delay_ms": 63850
   },
   {
    "gen": "fWirKYQI7yc5oPDKFu0g",
-   "delay_ms": 24690
+   "delay_ms": 67050
   }
  ]
 }
