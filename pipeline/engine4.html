@@ -199,7 +199,7 @@ function islandsMap(t,s,a){const lt=t-s.a,yy=s.mapY||1170;const ap=ease((lt-.1)/
 const SC=window.SCENES;let acc=0;SC.forEach((s,i)=>{s.idx=i;s.a=acc;acc+=s.dur;s.b=acc;s.fx=s.fx||FXS[i%FXS.length]});const TOTAL=acc;window.TOTAL=TOTAL;
 const GOLD=TH.acc;
 function render(t){x.clearRect(0,0,W,H);const sh=shakeAt(t);x.save();x.translate(sh[0],sh[1]);
- const wk=whipK(t).f;background(t);if(wk>.1){x.save();x.globalAlpha=.22;for(let k=1;k<=4;k++){x.drawImage(c,k*wk*16,0);x.drawImage(c,-k*wk*16,0)}x.restore()}leaks(t);
+ const wk=whipK(t).f;if(!META.transparent){background(t);if(wk>.1){x.save();x.globalAlpha=.22;for(let k=1;k<=4;k++){x.drawImage(c,k*wk*16,0);x.drawImage(c,-k*wk*16,0)}x.restore()}leaks(t);}
  for(const s of SC){ if(t<s.a-.01||t>s.b+.01)continue; CUR=s;TOKI=0; const last=s===SC[SC.length-1];
   const a=last?1:Math.min(1,ease((s.b-t)/.25)); const lt=t-s.a;
   if(REC&&lt>=0&&s.type!=='punch')ev('whoosh_scene',s.a,.8,'s');

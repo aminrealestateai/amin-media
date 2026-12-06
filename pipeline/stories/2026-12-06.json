@@ -1,41 +1,127 @@
 {
  "date": "2026-12-06",
- "topic": "ملک پیش‌فروش",
+ "topic": "امپایر سیتی و امین",
+ "theme": "emerald",
+ "scene": "downtown",
+ "music": "epic",
  "scenes": [
   {
-   "type": "hook",
-   "dur": 3.6,
-   "title": "ملک پیش‌فروش",
-   "sub": "یعنی چه؟"
+   "type": "punch",
+   "title": "رتبه *اول*",
+   "min": 1.8,
+   "fx": "slam",
+   "tfont": "jomhuria",
+   "times": [
+    0.12,
+    0.775
+   ],
+   "land": 0.17,
+   "dur": 2.05
   },
   {
-   "type": "point",
-   "dur": 4.4,
-   "title": "خرید قبل از تکمیل",
-   "sub": "پرداخت مرحله‌ای\nطبق برنامه سازنده",
-   "icon": "crane"
+   "type": "hook",
+   "title": "فروش در *امپایر سیتی*",
+   "sub": "==۲۰۲۴ تا ۲۰۲۶==",
+   "fx": "zoom",
+   "cam": "pullout",
+   "tfont": "messiri",
+   "min": 3.4,
+   "times": [
+    0.3,
+    0.736,
+    1.027,
+    1.191
+   ],
+   "dur": 5.36,
+   "size": 90
+  },
+  {
+   "type": "words",
+   "text": "من *امین* هستم\n~~مشاور~~ شما در ==امارات==",
+   "fx": "fly",
+   "cam": "pushin",
+   "tfont": "changa",
+   "min": 3.6,
+   "times": [
+    0.3,
+    0.664,
+    0.882,
+    1.609,
+    2.045,
+    2.518,
+    2.7
+   ],
+   "dur": 3.9
   },
   {
    "type": "list",
-   "dur": 7.0,
-   "title": "قبل از خرید بررسی کنید",
-   "size": 70,
+   "title": "چطور *کمک* می‌کنم؟",
    "items": [
-    "سابقه سازنده",
-    "ثبت رسمی پروژه",
-    "پرداخت به حساب امانی",
-    "زمان تحویل",
-    "برنامه پرداخت کتبی"
-   ]
+    "انتخاب ==پروژه مناسب==",
+    "بررسی *قرارداد* و پرداخت",
+    "همراهی تا ==تحویل کلید=="
+   ],
+   "fx": "wipe",
+   "cam": "panR",
+   "tfont": "lalezar",
+   "times": [
+    0.3,
+    0.664,
+    0.955,
+    2.555,
+    3.136,
+    5.245,
+    5.827,
+    6.409,
+    6.555,
+    8.3,
+    8.882,
+    9.136
+   ],
+   "itemAt": [
+    2.205,
+    4.895,
+    7.95
+   ],
+   "dur": 10.6
   },
   {
    "type": "cta",
-   "dur": 4.5,
-   "title": "سؤال دارید؟\nدایرکت کنید",
-   "y": 860
+   "title": "برای *مشاوره*\nدایرکت بدید",
+   "fx": "pop",
+   "cam": "orbit",
+   "tfont": "messiri",
+   "min": 3.6,
+   "times": [
+    0.3,
+    0.845,
+    1.682,
+    2.118
+   ],
+   "handleAt": 2.468,
+   "dur": 3.6
   }
  ],
- "theme": "gold",
- "scene": "downtown",
- "music": "violin"
+ "voices": [
+  {
+   "gen": "EPpYhLE1brBVj8Ik2qqS",
+   "delay_ms": 120
+  },
+  {
+   "gen": "2PIJkwqmoF41nVQ7wjSw",
+   "delay_ms": 2350
+  },
+  {
+   "gen": "a3EBCfs3XOQgQJyHUohh",
+   "delay_ms": 7710
+  },
+  {
+   "gen": "G9X6ZFaTMdMqJwtAafZ1",
+   "delay_ms": 11610
+  },
+  {
+   "gen": "5cBbTsyqSY4liScpGwDc",
+   "delay_ms": 22210
+  }
+ ]
 }
