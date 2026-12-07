@@ -49,7 +49,7 @@
   "story_comp_node": "qjW7oSJ4uMtJECyeSMme",
   "reel_final_node": "4onbUcg5tuliihLyK9f4",
   "reel_comp_node": "xw4KrmCmwh4suuKMCLyJ",
-  "status": "story published; reel publish unconfirmed (timeout), awaiting Amin's check",
+  "status": "story + reel published",
   "reel_caption": "پشت این در چیه؟! 🎨 آرتس دیستریکت بن‌قاطی\n\nآرتس دیستریکت، پروژه جدید بن‌قاطی در الرویه دبی\n📍 داخل جامعه تیلال بن‌قاطی، نزدیک دبی آکادمیک سیتی\n🖼 طراحی هنری با مجسمه‌های بزرگ و رنگی\n🏠 از استودیو تا دو خوابه، به صورت پیش‌فروش\n🚗 حدود ۲۰ دقیقه تا داون‌تاون و فرودگاه دبی\n\nقبل از هر تصمیمی، برنامه پرداخت و قرارداد را دقیق بررسی کنید.\nبرای مشاوره به فارسی، دایرکت بدید 📩\n\nاطلاعات بر اساس اعلام سازنده است؛ قوانین/مبالغ ممکن است تغییر کند.\n\n#دبی #ملک_در_دبی #سرمایه_گذاری_در_دبی #بن_قاطی #ArtsDistrict #Binghatti #DubaiRealEstate #DubaiOffPlan",
   "reel_publish_attempt": {
    "at": "2026-12-07 19:31 Asia/Dubai",
@@ -59,6 +59,13 @@
    "media_id": "18210560194373966",
    "at": "2026-12-07 21:00 Asia/Dubai",
    "version": "v1 (Aida narrator)"
+  },
+  "reel_published": {
+   "media_id": "18107639573636805",
+   "at": "2026-12-07 evening (retry after 19:30 timeout, on Amin's «دوباره ریل»)",
+   "version": "v1 door hook",
+   "trial": "SS_PERFORMANCE",
+   "thumb_offset_ms": 3000
   }
  }
 ]
