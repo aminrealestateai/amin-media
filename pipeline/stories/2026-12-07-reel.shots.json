@@ -1,0 +1,11 @@
+{"overlay_node": "UDUTCtPQTkRhTxc7urbK",
+ "extra_sfx": [[1.5, "impact", 0.55], [1.6, "sparkle", 0.4]],
+ "shots": [
+  {"src": {"node_id": "KPUrHG4skxnNxT9U9XrC"}, "kind": "video", "dur": 7.41, "ss": 0, "xf": "fadewhite"},
+  {"src": {"generation_id": "3hcqPAxIzFOR5PhfLuOD"}, "kind": "image", "dur": 5.07, "move": "R", "xf": "slideleft"},
+  {"src": {"generation_id": "1IIcdOWz5lSOHM97KhIH"}, "kind": "image", "dur": 3.3, "move": "in", "xf": "zoomin"},
+  {"src": {"generation_id": "UjLWwp34Up27HqIIleXm"}, "kind": "image", "dur": 3.22, "move": "L", "xf": "fadewhite"},
+  {"src": {"generation_id": "pGeL2wYHmfwbvQSWyCdz"}, "kind": "image", "dur": 4.41, "move": "out", "xf": "circleopen"},
+  {"src": {"generation_id": "zff1Y6dBEhS4MRJzcXYb"}, "kind": "image", "dur": 6.67, "move": "R", "xf": "fadewhite"},
+  {"src": {"node_id": "KPUrHG4skxnNxT9U9XrC"}, "kind": "video", "dur": 3.6, "ss": 7.0, "speed": 0.8}
+ ]}
