@@ -1,38 +1,119 @@
 {
  "date": "2026-12-07",
- "topic": "۳ اشتباه رایج",
+ "version": 1,
+ "topic": "امین و امپایر سیتی – مشاوره فارسی از هر جای دنیا",
+ "voice": "qGncbnqZ2F51o1JHj2RD (Aida)",
+ "theme": "sunset",
+ "scene": "palm",
+ "music": "strings",
  "scenes": [
   {
+   "type": "punch",
+   "title": "*صبر کن!*",
+   "min": 1.8,
+   "fx": "slam",
+   "tfont": "jomhuria",
+   "size": 200,
+   "times": [
+    0.265
+   ],
+   "land": 0.315,
+   "dur": 1.8
+  },
+  {
+   "type": "words",
+   "text": "اگه *ایرانی* هستی\n_و به_ ==ملک در امارات==\n_فکر می‌کنی…_",
+   "fx": "drop",
+   "cam": "pushin",
+   "tfont": "lalezar",
+   "size": 96,
+   "min": 3.6,
+   "times": [
+    0.3,
+    0.664,
+    1.1,
+    1.755,
+    2.264,
+    3.427
+   ],
+   "dur": 4.92
+  },
+  {
    "type": "hook",
-   "dur": 3.6,
-   "title": "۳ اشتباه پرهزینه",
-   "sub": "موقع خرید ملک از خارج امارات"
+   "title": "*امین*",
+   "sub": "==فروشنده برتر== امپایر سیتی و امارات\n_طی سال‌های متوالی_",
+   "fx": "zoom",
+   "cam": "pullout",
+   "tfont": "messiri",
+   "size": 170,
+   "times": [
+    0.3,
+    1.027,
+    2.336,
+    2.845,
+    3.209,
+    3.427,
+    4.191
+   ],
+   "dur": 6.3
   },
   {
-   "type": "list",
-   "dur": 6.5,
-   "title": "این کارها را نکنید",
-   "items": [
-    "معامله با فرد بدون مجوز",
-    "نادیده گرفتن هزینه نگهداری",
-    "اعتماد به قول شفاهی"
-   ]
-  },
-  {
-   "type": "point",
-   "dur": 4.0,
-   "title": "همه چیز را کتبی بگیرید",
-   "sub": "قرارداد، برنامه پرداخت، جریمه‌ها",
-   "icon": "check"
+   "type": "words",
+   "text": "مشاوره *به فارسی*\n==آنلاین== یا حضوری\n_از هر جای_ *دنیا*",
+   "fx": "fly",
+   "cam": "panR",
+   "tfont": "lalezar",
+   "size": 96,
+   "times": [
+    0.3,
+    0.882,
+    1.9,
+    2.555,
+    2.773,
+    3.609,
+    4.3
+   ],
+   "dur": 5.43
   },
   {
    "type": "cta",
-   "dur": 4.5,
-   "title": "به فارسی راهنمایی‌تان می‌کنم\nدایرکت کنید",
-   "y": 860
+   "title": "برای *مشاوره*\n==دایرکت== بدید",
+   "fx": "rise",
+   "cam": "orbit",
+   "tfont": "messiri",
+   "min": 3.6,
+   "times": [
+    0.3,
+    0.736,
+    1.609,
+    2.118
+   ],
+   "handleAt": 2.468,
+   "dur": 3.6,
+   "y": 760,
+   "size": 120
   }
  ],
- "theme": "sunset",
- "scene": "palm",
- "music": "epic"
+ "voices": [
+  {
+   "gen": "gg4cy9u3c3ies8SjgyVO",
+   "delay_ms": 120
+  },
+  {
+   "gen": "QeC4T5dqjngZLEDzDtXl",
+   "delay_ms": 2100
+  },
+  {
+   "gen": "O6yW1iIaLU8D7ZJK5f9N",
+   "delay_ms": 7020
+  },
+  {
+   "gen": "DcaJiPzEwgFVVNEmGc2N",
+   "delay_ms": 13320
+  },
+  {
+   "gen": "b39QDCzlXAvYQox7fl7J",
+   "delay_ms": 18750
+  }
+ ]
 }
