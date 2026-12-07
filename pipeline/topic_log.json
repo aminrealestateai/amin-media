@@ -61,11 +61,12 @@
    "version": "v1 (Aida narrator)"
   },
   "reel_published": {
-   "media_id": "18107639573636805",
-   "at": "2026-12-07 evening (retry after 19:30 timeout, on Amin's «دوباره ریل»)",
+   "media_id": "18361909984171977",
+   "at": "2026-12-07 evening (republished for better cover)",
    "version": "v1 door hook",
    "trial": "SS_PERFORMANCE",
-   "thumb_offset_ms": 3000
+   "thumb_offset_ms": 0,
+   "replaces": "18107639573636805 (cover at 3000 ms showed only Amin's legs; Amin deletes it himself)"
   }
  }
 ]

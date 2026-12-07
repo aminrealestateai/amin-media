@@ -85,6 +85,11 @@ Rejected after testing (broken پ/چ/ژ/گ, ه or ؤ, or digits): Rakkas, Aref R
 ## Publish times (Amin, Dec 7 2026, standing from that night)
 Reel ~19:30 Asia/Dubai, story ~21:00 Asia/Dubai (after his approval).
 
+## Reel cover (Amin, Dec 7 2026)
+Always pick a strong cover frame; when Amin is in the reel the cover MUST show him clearly (face + upper body, looking at camera),
+never a frame of only legs/feet or b-roll. Check the exact frame (incl. caption overlay state) before choosing thumb_offset;
+the Kling start frame (t=0, before the punch text lands) is usually the best choice.
+
 ## Amin's quality checklist — run before EVERY preview (goal: zero corrections)
 1. Hook: shocking cinematic first 1–3 s (stunt with Amin for reels; giant slam for stories), shouted/spoken line + big SFX.
 2. Voice: stories about Amin/Empire City → female narrator Aida (third person); other content → Amin's voice. Check names in the
