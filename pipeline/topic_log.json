@@ -49,7 +49,7 @@
   "story_comp_node": "qjW7oSJ4uMtJECyeSMme",
   "reel_final_node": "4onbUcg5tuliihLyK9f4",
   "reel_comp_node": "xw4KrmCmwh4suuKMCLyJ",
-  "status": "story + reel published",
+  "status": "story + reel published (reel republished with Amin-at-door cover)",
   "reel_caption": "پشت این در چیه؟! 🎨 آرتس دیستریکت بن‌قاطی\n\nآرتس دیستریکت، پروژه جدید بن‌قاطی در الرویه دبی\n📍 داخل جامعه تیلال بن‌قاطی، نزدیک دبی آکادمیک سیتی\n🖼 طراحی هنری با مجسمه‌های بزرگ و رنگی\n🏠 از استودیو تا دو خوابه، به صورت پیش‌فروش\n🚗 حدود ۲۰ دقیقه تا داون‌تاون و فرودگاه دبی\n\nقبل از هر تصمیمی، برنامه پرداخت و قرارداد را دقیق بررسی کنید.\nبرای مشاوره به فارسی، دایرکت بدید 📩\n\nاطلاعات بر اساس اعلام سازنده است؛ قوانین/مبالغ ممکن است تغییر کند.\n\n#دبی #ملک_در_دبی #سرمایه_گذاری_در_دبی #بن_قاطی #ArtsDistrict #Binghatti #DubaiRealEstate #DubaiOffPlan",
   "reel_publish_attempt": {
    "at": "2026-12-07 19:31 Asia/Dubai",
@@ -66,7 +66,8 @@
    "version": "v1 door hook",
    "trial": "SS_PERFORMANCE",
    "thumb_offset_ms": 0,
-   "replaces": "18107639573636805 (cover at 3000 ms showed only Amin's legs; Amin deletes it himself)"
+   "replaces": "18107639573636805 (cover at 3000 ms showed only Amin's legs; Amin deletes it himself)",
+   "note": "Amin confirmed cover is great; he deleted old reel 18107639573636805"
   }
  }
 ]
