@@ -1,0 +1,158 @@
+{
+ "date": "2026-12-07",
+ "kind": "reel",
+ "version": 1,
+ "topic": "آرتس دیستریکت بن‌قاطی",
+ "theme": "gold",
+ "scene": "downtown",
+ "outfit": "midnight-navy suit, white shirt, gold silk tie, navy pocket square, black loafers",
+ "scenes": [
+  {
+   "type": "punch",
+   "title": "پشت این *در*\n==چیه؟!==",
+   "size": 150,
+   "y": 1300,
+   "tfont": "jomhuria",
+   "min": 2.2,
+   "times": [
+    0.12,
+    0.484,
+    0.702,
+    0.993
+   ],
+   "land": 0.17,
+   "dur": 2.2
+  },
+  {
+   "type": "hook",
+   "title": "*آرتس دیستریکت*",
+   "sub": "پروژه جدید ==بن‌قاطی==\n_در الرویه دبی_",
+   "fx": "zoom",
+   "y": 1300,
+   "tfont": "messiri",
+   "size": 100,
+   "times": [
+    0.373,
+    1.573,
+    2.045,
+    2.409,
+    3.245
+   ],
+   "dur": 5.21
+  },
+  {
+   "type": "words",
+   "text": "داخل *تیلال بن‌قاطی*\n_نزدیک_ ==دبی آکادمیک سیتی==",
+   "fx": "drop",
+   "y": 1350,
+   "size": 88,
+   "tfont": "changa",
+   "times": [
+    0.3,
+    1.318,
+    2.482,
+    3.064
+   ],
+   "dur": 5.07
+  },
+  {
+   "type": "words",
+   "text": "طراحی *هنری*\n_با_ ==مجسمه‌های بزرگ و رنگی==\n_از_ *استودیو* _تا_ *دو خوابه*",
+   "fx": "pop",
+   "y": 1300,
+   "size": 80,
+   "tfont": "lalezar",
+   "times": [
+    0.3,
+    0.882,
+    1.682,
+    1.864,
+    4.082,
+    4.409,
+    5.027,
+    5.245
+   ],
+   "dur": 6.52
+  },
+  {
+   "type": "words",
+   "text": "حدود *۲۰ دقیقه*\n_تا_ ==داون‌تاون== _و فرودگاه دبی_",
+   "fx": "slam",
+   "y": 1350,
+   "size": 92,
+   "tfont": "lalezar",
+   "times": [
+    0.3,
+    0.464,
+    1.536,
+    1.755,
+    2.482
+   ],
+   "dur": 4.41
+  },
+  {
+   "type": "words",
+   "text": "!!پیش‌فروشه!!\n_قبل از تصمیم:_ ==برنامه پرداخت== و *قرارداد*\n_رو دقیق بررسی کن_",
+   "fx": "wipe",
+   "y": 1300,
+   "size": 78,
+   "tfont": "messiri",
+   "times": [
+    0.3,
+    1.864,
+    2.991,
+    4.045,
+    4.227,
+    4.7
+   ],
+   "dur": 6.67
+  },
+  {
+   "type": "cta",
+   "title": "برای *مشاوره*\n==دایرکت== بدید",
+   "fx": "rise",
+   "y": 1380,
+   "size": 96,
+   "tfont": "messiri",
+   "min": 3.6,
+   "times": [
+    0.3,
+    0.845,
+    1.573,
+    2.045
+   ],
+   "handleAt": 2.395,
+   "dur": 3.6
+  }
+ ],
+ "voices": [
+  {
+   "gen": "WIMDSuNe4T2a65VLpddH",
+   "delay_ms": 120
+  },
+  {
+   "gen": "WtKVKA09jKe7ULkZ1qnm",
+   "delay_ms": 2500
+  },
+  {
+   "gen": "EW9BrGIFe6W3kcUuCfL1",
+   "delay_ms": 7710
+  },
+  {
+   "gen": "NDt5uh2JZhWUeZrRklUb",
+   "delay_ms": 12780
+  },
+  {
+   "gen": "wLWZzdjzqxXcY09ooObe",
+   "delay_ms": 19300
+  },
+  {
+   "gen": "7xq9cDC7uwqGmFzNF4Dy",
+   "delay_ms": 23710
+  },
+  {
+   "gen": "uCo9Zn3L0bD6gWIEfovG",
+   "delay_ms": 30380
+  }
+ ]
+}
