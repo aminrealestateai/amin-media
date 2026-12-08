@@ -12,7 +12,7 @@ token, scene-local), list `itemAt`, punch `land`, cta `handleAt`, plus top-level
 import json, re, sys
 
 ATEMPO, LEAD, TAIL = 1.1, 0.3, 0.55
-WA_HOLD = 3.0  # Amin, Dec 8 2026: number visible >= 2-3 s before the video ends
+WA_HOLD = 2.0  # Amin, Dec 8 2026: number visible >= 2 s before the video ends
 TOKRE = re.compile(r"~~([^~]+)~~|\*([^*]+)\*|==([^=]+)==|!!([^!]+)!!|_([^_]+)_|(\S+)")
 NUM = {'۱': 'یک', '۲': 'دو', '۳': 'سه', '۴': 'چهار', '۵': 'پنج', '۶': 'شش', '۷': 'هفت', '۸': 'هشت', '۹': 'نه', '1': 'یک', '2': 'دو', '3': 'سه', '4': 'چهار'}
 
