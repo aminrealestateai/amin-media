@@ -89,8 +89,8 @@
   "reel_final_node": "CGiTimg2WMabciqMMO1D",
   "reel_comp_node": "STcFcMOXIBpzzrVeLjvI",
   "kling_node": "yyUXzcTlRjQ9ipagjDUa",
-  "status": "story v2 published; reel awaiting Amin's notes",
-  "reel_caption": "دبی یا رأس‌الخیمه؟! 🌊 جزیره مرجان\n\n🏝 ۴ جزیره مصنوعی در رأس‌الخیمه\n🚗 فقط حدود یک ساعت از دبی\n🏨 زندگی ساحلی کنار هتل‌ها و ریزورت‌های بین‌المللی\n✨ ریزورت Wynn؛ افتتاح برنامه‌ریزی‌شده در ۲۰۲۷\n🎯 انتخاب بین دبی و رأس‌الخیمه به هدف شما بستگی دارد: زندگی، تعطیلات یا سرمایه‌گذاری\n\nبرای مشاوره به فارسی، دایرکت بدید 📩\n\nاطلاعات بر اساس اعلام سازنده‌ها و منابع رسمی است؛ قوانین/مبالغ ممکن است تغییر کند.\n\n#رأس_الخیمه #جزیره_مرجان #ملک_در_امارات #سرمایه_گذاری_در_امارات #AlMarjanIsland #RasAlKhaimah #UAERealEstate #DubaiRealEstate",
+  "status": "story v2 published; reel v2 sent for approval",
+  "reel_caption": "دبی یا رأس‌الخیمه؟! 🌊 جزیره مرجان\n\n🏝 ۴ جزیره مصنوعی در رأس‌الخیمه\n🚗 فقط حدود یک ساعت از دبی\n🏨 زندگی ساحلی کنار هتل‌ها و ریزورت‌های بین‌المللی\n✨ ریزورت Wynn؛ افتتاح برنامه‌ریزی‌شده در ۲۰۲۷\n🎯 انتخاب بین دبی و رأس‌الخیمه به هدف شما بستگی دارد: زندگی، تعطیلات یا سرمایه‌گذاری\n\nبرای مشاوره به فارسی، دایرکت بدید 📩\nیا در واتساپ پیام بدید: wa.me/97148981498\n‎+971 48 98 14 98 (لینک در بیوی پیج)\n\nاطلاعات بر اساس اعلام سازنده‌ها و منابع رسمی است؛ قوانین/مبالغ ممکن است تغییر کند.\n\n#رأس_الخیمه #جزیره_مرجان #ملک_در_امارات #سرمایه_گذاری_در_امارات #AlMarjanIsland #RasAlKhaimah #UAERealEstate #DubaiRealEstate",
   "reel_thumb_offset_ms": 0,
   "note": "story scene with deal range (2.5M–40M) dropped to keep story ≤25 s",
   "story_v2": {
@@ -103,6 +103,13 @@
    "media_id": "18442480474195197",
    "at": "2026-12-08 ~21:30 Asia/Dubai (Amin: publish now)",
    "version": "v2 (pronunciation fix + WhatsApp CTA)"
+  },
+  "reel_v2": {
+   "changes": "flip removed (orig Kling 0-1.6 s + calm Kling v2 W77WguOt6n5B4cToSxyc), dignified expression, «رَأسُ‌الخَیمه» x2, «دریا» instead of «خلیج فارس», WhatsApp CTA + card «+971 48 98 14 98»; 37.55 s",
+   "final_node": "dPurzSy5fHJRyf3oh7SD",
+   "comp_node": "I67tGGtabDYB4Inx1g8f",
+   "comp_session": "CZn9fO9wHZIvoAyYuXB4",
+   "thumb_offset_ms": 0
   }
  }
 ]
