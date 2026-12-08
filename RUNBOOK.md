@@ -1,6 +1,6 @@
 # Daily Instagram story – runbook (@amin.empire.city)
 
-Owner: Amin (Persian speaker; reply to him in Persian). Brokerage: Empire City Real Estate L.L.C.
+Owner: Amin (Persian speaker). ALWAYS reply to him ONLY in Persian — every message, including final summaries (his permanent rule, Dec 8 2026). Brokerage: Empire City Real Estate L.L.C.
 Audience: Persian speakers worldwide, luxury buyers (properties 2M–40M AED). All prices in AED.
 
 ## Every day
