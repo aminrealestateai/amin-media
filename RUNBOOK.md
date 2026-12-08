@@ -88,9 +88,13 @@ Rejected after testing (broken پ/چ/ژ/گ, ه or ؤ, or digits): Rakkas, Aref R
   «هَمه، اینو…» (comma) so it is not read «همه‌یِ اینو». On-screen text stays without diacritics.
 - EVERY story and reel ends with: «برای مشاوره دایرکت بدید، یا از طریق لینک زیر در واتساپ پیام بدید.» — always «پیام بدید»,
   NEVER «تماس بگیرید» (the number is WhatsApp-only). On screen: cta scene with `sub` = that WhatsApp line,
-  `wa` = "wa.me/97148981498", `waNum` = "+971 4 898 1498" (engine4 draws a green WhatsApp pill). The link is the one in the
+  `wa` = "+971 48 98 14 98", `waNum` = "" (engine4 draws a green WhatsApp pill). The link is the one in the
   Instagram bio. Text in a video is not clickable; a clickable story link sticker must be added by Amin in the app.
-- Reel captions: add «در واتساپ پیام بدید: wa.me/97148981498 (‎+971 4 898 1498، لینک در بیوی پیج)» next to the DM CTA.
+- RAK in TTS: write «رَأسُ‌الخَیمه» (NOT «رَأس‌الخِیمه» — the kasra made it «خی‌مه», wrong). Never say/write «خلیج فارس»; always «دریا».
+- Amin on screen: never stunts that cost dignity (no flips/somersaults/jumping in the air); expression serious and dignified with a
+  gentle closed-mouth smile (no open-mouth laughing, no teeth). Put these in the Kling prompt + negative prompt every time.
+- WhatsApp number appears ONCE per video, inside the green card, formatted «+971 48 98 14 98» (cta: `wa` = that text, `waNum` = "").
+- Reel captions: add «در واتساپ پیام بدید: wa.me/97148981498 (‎+971 48 98 14 98، لینک در بیوی پیج)» next to the DM CTA.
 
 ## Publish times (Amin, Dec 7 2026, standing from that night)
 Reel ~19:30 Asia/Dubai, story ~21:00 Asia/Dubai (after his approval).
@@ -103,7 +107,7 @@ the Kling start frame (t=0, before the punch text lands) is usually the best cho
 ## Amin's quality checklist — run before EVERY preview (goal: zero corrections)
 1. Hook: shocking cinematic first 1–3 s (stunt with Amin for reels; giant slam for stories), shouted/spoken line + big SFX.
 2. Voice: stories about Amin/Empire City → female narrator Aida (third person); other content → Amin's voice. Check names in the
-   word list: «شُبا», «رَأس‌الخِیمه», «بن‌قاطی».
+   word list: «شُبا», «رَأسُ‌الخَیمه» (fatha on خ: ra-sol-KHEY-me; «الخِیمه» with kasra was mispronounced on Dec 8), «بن‌قاطی».
 3. On-screen Persian: no ezafe «ی» after final «ه»; «رأس‌الخیمه» with hamza; no typos; numbers in Persian digits.
 4. Claims: Amin's wording only («فروشنده برتر امپایر و امارات، طی سال‌های متوالی»; awards line); no «رتبه اول», no years;
    every project fact web-verified; drop anything unverifiable and tell Amin which and why.

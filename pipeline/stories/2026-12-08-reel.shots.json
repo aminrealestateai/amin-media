@@ -1,13 +1,95 @@
-{"overlay_node": "OVERLAY_V2",
+{
+ "overlay_node": "n9gCicfaFWRk5FSe8J14",
  "note": "v2: original Kling 0-1.6 s (approach), then calm Kling v2 (no flip, dignified closed-mouth smile)",
- "extra_sfx": [[1.45, "whoosh", 0.6], [2.7, "impact", 0.45], [2.8, "sparkle", 0.3]],
+ "extra_sfx": [
+  [
+   1.15,
+   "whoosh",
+   0.6
+  ],
+  [
+   2.7,
+   "impact",
+   0.45
+  ],
+  [
+   2.8,
+   "sparkle",
+   0.3
+  ]
+ ],
  "shots": [
-  {"src": {"node_id": "yyUXzcTlRjQ9ipagjDUa"}, "kind": "video", "dur": 1.6, "ss": 0, "xf": "zoomin"},
-  {"src": {"node_id": "W77WguOt6n5B4cToSxyc"}, "kind": "video", "dur": 5.3, "ss": 1.9, "xf": "fadewhite"},
-  {"src": {"node_id": "4nMng28b2ObXoxAGSfz7"}, "kind": "image", "dur": 5.0, "move": "in", "xf": "slideleft"},
-  {"src": {"node_id": "kNFwFgC4F8HsciJ37aWc"}, "kind": "image", "dur": 5.0, "move": "L", "xf": "zoomin"},
-  {"src": {"node_id": "zjRvrEBIYD3IU5mi3scI"}, "kind": "image", "dur": 5.5, "move": "out", "xf": "circleopen"},
-  {"src": {"node_id": "OxTfNVutjmAXoMWCwRAR"}, "kind": "image", "dur": 4.46, "move": "R", "xf": "fadewhite"},
-  {"src": {"node_id": "ZTdkzpFVbzZ1S63SWKmA"}, "kind": "image", "dur": 4.46, "move": "L", "xf": "fadewhite"},
-  {"src": {"node_id": "W77WguOt6n5B4cToSxyc"}, "kind": "video", "dur": 6.23, "ss": 5.6, "speed": 0.7}
- ]}
+  {
+   "src": {
+    "node_id": "yyUXzcTlRjQ9ipagjDUa"
+   },
+   "kind": "video",
+   "dur": 1.3,
+   "ss": 0,
+   "xf": "zoomin"
+  },
+  {
+   "src": {
+    "node_id": "W77WguOt6n5B4cToSxyc"
+   },
+   "kind": "video",
+   "dur": 5.6,
+   "ss": 1.6,
+   "xf": "fadewhite"
+  },
+  {
+   "src": {
+    "node_id": "4nMng28b2ObXoxAGSfz7"
+   },
+   "kind": "image",
+   "dur": 5.0,
+   "move": "in",
+   "xf": "slideleft"
+  },
+  {
+   "src": {
+    "node_id": "kNFwFgC4F8HsciJ37aWc"
+   },
+   "kind": "image",
+   "dur": 5.0,
+   "move": "L",
+   "xf": "zoomin"
+  },
+  {
+   "src": {
+    "node_id": "zjRvrEBIYD3IU5mi3scI"
+   },
+   "kind": "image",
+   "dur": 5.5,
+   "move": "out",
+   "xf": "circleopen"
+  },
+  {
+   "src": {
+    "node_id": "OxTfNVutjmAXoMWCwRAR"
+   },
+   "kind": "image",
+   "dur": 4.46,
+   "move": "R",
+   "xf": "fadewhite"
+  },
+  {
+   "src": {
+    "node_id": "ZTdkzpFVbzZ1S63SWKmA"
+   },
+   "kind": "image",
+   "dur": 4.46,
+   "move": "L",
+   "xf": "fadewhite"
+  },
+  {
+   "src": {
+    "node_id": "W77WguOt6n5B4cToSxyc"
+   },
+   "kind": "video",
+   "dur": 6.23,
+   "ss": 5.6,
+   "speed": 0.7
+  }
+ ]
+}
