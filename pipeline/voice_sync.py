@@ -12,6 +12,7 @@ token, scene-local), list `itemAt`, punch `land`, cta `handleAt`, plus top-level
 import json, re, sys
 
 ATEMPO, LEAD, TAIL = 1.1, 0.3, 0.55
+WA_HOLD = 3.0  # Amin, Dec 8 2026: number visible >= 2-3 s before the video ends
 TOKRE = re.compile(r"~~([^~]+)~~|\*([^*]+)\*|==([^=]+)==|!!([^!]+)!!|_([^_]+)_|(\S+)")
 NUM = {'۱': 'یک', '۲': 'دو', '۳': 'سه', '۴': 'چهار', '۵': 'پنج', '۶': 'شش', '۷': 'هفت', '۸': 'هشت', '۹': 'نه', '1': 'یک', '2': 'دو', '3': 'سه', '4': 'چهار'}
 
@@ -94,6 +95,9 @@ def main():
         if s.get('type') == 'cta':
             s['handleAt'] = round(st[-1] + 0.35, 3)
         need = lead + v['duration'] / ATEMPO + TAIL
+        if s.get('type') == 'cta' and s.get('wa'):
+            # WhatsApp card appears 0.3 s after the last spoken token (engine4) and must stay >= WA_HOLD s on screen
+            need = max(need, st[-1] + 0.3 + WA_HOLD)
         s['dur'] = round(max(s.get('min', 0), need), 2)
         vout.append({'gen': v['gen'], 'delay_ms': int(round((t0 + lead) * 1000))})
         t0 += s['dur']

@@ -86,15 +86,25 @@ Rejected after testing (broken پ/چ/ژ/گ, ه or ؤ, or digits): Rakkas, Aref R
 - TTS TEXT: put full Persian diacritics (زیر/زبر/پیش) on EVERY word of every speech line, so the voice can't misread
   (e.g. «مِلک» melk not مَلِک/مُلک; «می‌پُرسَن» mi-por-san). Never let an ezafe sound slip in where none belongs: write
   «هَمه، اینو…» (comma) so it is not read «همه‌یِ اینو». On-screen text stays without diacritics.
-- EVERY story and reel ends with: «برای مشاوره دایرکت بدید، یا از طریق لینک زیر در واتساپ پیام بدید.» — always «پیام بدید»,
-  NEVER «تماس بگیرید» (the number is WhatsApp-only). On screen: cta scene with `sub` = that WhatsApp line,
+- EVERY story and reel ends with: «برای مشاوره دایرکت بدید، یا به شماره واتساپ زیر پیام بدید.» (NOT «از طریق لینک زیر» — the link isn't clickable) — always «پیام بدید»,
+  NEVER «تماس بگیرید» (the number is WhatsApp-only). On screen: cta scene with `sub` = «_یا به شماره واتساپ زیر_ *پیام بدید*»,
   `wa` = "+971 48 98 14 98", `waNum` = "" (engine4 draws a green WhatsApp pill). The link is the one in the
   Instagram bio. Text in a video is not clickable; a clickable story link sticker must be added by Amin in the app.
 - RAK in TTS: write «رَأسُ‌الخَیمه» (NOT «رَأس‌الخِیمه» — the kasra made it «خی‌مه», wrong). Never say/write «خلیج فارس»; always «دریا».
 - Amin on screen: never stunts that cost dignity (no flips/somersaults/jumping in the air); expression serious and dignified with a
   gentle closed-mouth smile (no open-mouth laughing, no teeth). Put these in the Kling prompt + negative prompt every time.
+- The WhatsApp card must stay on screen >= 3 s before the video ends (voice_sync.py WA_HOLD enforces it for cta scenes with `wa`).
 - WhatsApp number appears ONCE per video, inside the green card, formatted «+971 48 98 14 98» (cta: `wa` = that text, `waNum` = "").
 - Reel captions: add «در واتساپ پیام بدید: wa.me/97148981498 (‎+971 48 98 14 98، لینک در بیوی پیج)» next to the DM CTA.
+
+## Weekly plan (Amin, Dec 8 2026 — from Dec 9 2026 until he changes it)
+ONE video per day, alternating: STORY on Dec 9, REEL on Dec 10, story Dec 11, reel Dec 12, …
+(rule: (date - 2026-12-09).days even → story only; odd → reel only).
+- Story topics (5, rotate so each comes up before any repeats; never the same as the previous story):
+  Sobha City «شُبا سیتی» · The Arts District by Binghatti · Empire City Real Estate (the company) · Amin himself · Al Marjan Island.
+  Stories about Amin / Empire City use the Aida narrator (third person); project stories use Amin's voice.
+- Reel topics (4, same rotation rule): Sobha City · The Arts District by Binghatti · Al Marjan Island · Empire City Real Estate.
+- Log each day in pipeline/topic_log.json with "kind": "story" or "reel".
 
 ## Publish times (Amin, Dec 7 2026, standing from that night)
 Reel ~19:30 Asia/Dubai, story ~21:00 Asia/Dubai (after his approval).
