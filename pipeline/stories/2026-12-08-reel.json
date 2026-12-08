@@ -1,0 +1,155 @@
+{
+ "date": "2026-12-08",
+ "kind": "reel",
+ "version": 1,
+ "topic": "جزیره مرجان – دبی یا رأس‌الخیمه؟",
+ "theme": "gold",
+ "scene": "island",
+ "outfit": "sand-beige linen suit, light-blue open-collar shirt, no tie, tan suede loafers, gold watch",
+ "scenes": [
+  {
+   "type": "punch",
+   "title": "*دبی* یا\n==رأس‌الخیمه؟!==",
+   "size": 140,
+   "y": 1300,
+   "tfont": "jomhuria",
+   "min": 2.2,
+   "fx": "slam",
+   "times": [
+    0.265,
+    0.702,
+    0.92
+   ],
+   "land": 0.315,
+   "dur": 2.71
+  },
+  {
+   "type": "hook",
+   "title": "*جزیره مرجان*",
+   "sub": "_فقط حدود_ ==یک ساعت== _از دبی_",
+   "fx": "zoom",
+   "y": 1300,
+   "tfont": "messiri",
+   "size": 110,
+   "times": [
+    0.3,
+    1.755,
+    2.482,
+    2.991
+   ],
+   "dur": 4.12
+  },
+  {
+   "type": "words",
+   "text": "*۴* جزیره مصنوعی\n_وسط_ ==آب‌های آبی خلیج فارس==",
+   "fx": "drop",
+   "y": 1350,
+   "size": 86,
+   "tfont": "changa",
+   "times": [
+    0.3,
+    0.736,
+    1.245,
+    2.3,
+    2.555
+   ],
+   "dur": 5.0
+  },
+  {
+   "type": "words",
+   "text": "زندگی *ساحلی*\n_کنار_ ==هتل‌ها و ریزورت‌های بین‌المللی==",
+   "fx": "pop",
+   "y": 1330,
+   "size": 80,
+   "tfont": "lalezar",
+   "times": [
+    0.3,
+    0.882,
+    1.755,
+    2.118
+   ],
+   "dur": 5.0
+  },
+  {
+   "type": "words",
+   "text": "ریزورت *Wynn*\n_افتتاح برنامه‌ریزی‌شده:_ ==۲۰۲۷==",
+   "fx": "wipe",
+   "y": 1350,
+   "size": 92,
+   "tfont": "messiri",
+   "times": [
+    0.3,
+    0.464,
+    1.682,
+    1.845
+   ],
+   "dur": 5.5
+  },
+  {
+   "type": "words",
+   "text": "*دبی* یا *رأس‌الخیمه؟*\n_جواب به_ ==هدف تو== _بستگی داره:_\n_زندگی، تعطیلات یا_ ~~سرمایه‌گذاری~~",
+   "fx": "slam",
+   "y": 1280,
+   "size": 80,
+   "tfont": "lalezar",
+   "times": [
+    0.3,
+    0.809,
+    1.1,
+    2.555,
+    3.245,
+    3.645,
+    4.664,
+    6.773
+   ],
+   "dur": 8.27
+  },
+  {
+   "type": "cta",
+   "title": "برای *مشاوره*\n==دایرکت== بدید",
+   "fx": "rise",
+   "y": 1380,
+   "size": 96,
+   "tfont": "messiri",
+   "min": 3.6,
+   "times": [
+    0.3,
+    0.664,
+    1.245,
+    1.755
+   ],
+   "handleAt": 2.105,
+   "dur": 3.6
+  }
+ ],
+ "voices": [
+  {
+   "gen": "1SGkZc2e6tjOqsiPfad7",
+   "delay_ms": 120
+  },
+  {
+   "gen": "kHkXK9rXA3ODu5ENtcPY",
+   "delay_ms": 3010
+  },
+  {
+   "gen": "038iOS4PTsyFYO6w0iS5",
+   "delay_ms": 7130
+  },
+  {
+   "gen": "CrQCgUXNzNxv6qaaVQ4J",
+   "delay_ms": 12130
+  },
+  {
+   "gen": "FYTqy9j97hF6BIIaSaqC",
+   "delay_ms": 17130
+  },
+  {
+   "gen": "7T0DaRCfh6UWvEDTl26s",
+   "delay_ms": 22630
+  },
+  {
+   "gen": "eE1pxTWQ0immFHoQeVYN",
+   "delay_ms": 30900
+  }
+ ]
+}

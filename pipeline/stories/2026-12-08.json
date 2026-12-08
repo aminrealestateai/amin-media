@@ -1,39 +1,117 @@
 {
  "date": "2026-12-08",
- "topic": "Service Charge",
+ "version": 1,
+ "topic": "امین و امپایر سیتی – ۴ قدم خرید ملک با امین",
+ "voice": "qGncbnqZ2F51o1JHj2RD (Aida)",
+ "theme": "sky",
+ "scene": "beach",
+ "music": "persian-pop instrumental",
  "scenes": [
   {
+   "type": "punch",
+   "title": "*همه اینو*\n==می‌پرسن!==",
+   "min": 1.9,
+   "fx": "slam",
+   "tfont": "jomhuria",
+   "size": 170,
+   "times": [
+    0.265,
+    0.993
+   ],
+   "land": 0.315,
+   "dur": 2.56
+  },
+  {
    "type": "hook",
-   "dur": 3.6,
-   "title": "Service Charge",
-   "sub": "هزینه سالانه نگهداری ساختمان"
+   "title": "چطور با *امین*",
+   "sub": "==ملک در امارات== *بخرم؟*",
+   "fx": "zoom",
+   "cam": "pullout",
+   "tfont": "messiri",
+   "size": 130,
+   "times": [
+    0.3,
+    0.736,
+    0.955,
+    1.609,
+    2.7
+   ],
+   "dur": 3.98
   },
   {
    "type": "list",
-   "dur": 6.0,
-   "title": "صرف چه می‌شود؟",
+   "title": "*۴* قدم ساده",
    "items": [
-    "نظافت و امنیت",
-    "استخر و باشگاه",
-    "نگهداری تأسیسات"
-   ]
-  },
-  {
-   "type": "point",
-   "dur": 4.2,
-   "title": "روی سود اجاره اثر دارد",
-   "size": 72,
-   "sub": "قبل از خرید حتماً بپرسید",
-   "icon": "check"
+    "یه *پیام* در دایرکت",
+    "مشاوره ==به فارسی==",
+    "انتخاب پروژه با *هدف شما*",
+    "همراهی تا ~~تحویل کلید~~"
+   ],
+   "fx": "pop",
+   "cam": "panL",
+   "tfont": "lalezar",
+   "size": 100,
+   "times": [
+    0.3,
+    0.736,
+    1.245,
+    2.845,
+    2.991,
+    3.427,
+    3.645,
+    5.318,
+    5.9,
+    7.791,
+    8.3,
+    8.882,
+    9.027,
+    11.064,
+    11.718,
+    11.864
+   ],
+   "itemAt": [
+    2.495,
+    4.968,
+    7.441,
+    10.714
+   ],
+   "dur": 13.36
   },
   {
    "type": "cta",
-   "dur": 4.5,
-   "title": "سؤال دارید؟\nدایرکت کنید",
-   "y": 860
+   "title": "برای *مشاوره*\n==دایرکت== بدید",
+   "fx": "rise",
+   "cam": "orbit",
+   "tfont": "messiri",
+   "min": 3.6,
+   "y": 760,
+   "size": 120,
+   "times": [
+    0.3,
+    0.664,
+    1.573,
+    2.155
+   ],
+   "handleAt": 2.505,
+   "dur": 3.6
   }
  ],
- "theme": "sky",
- "scene": "beach",
- "music": "violin"
+ "voices": [
+  {
+   "gen": "fofyVg8TBRkkbzMUGUQa",
+   "delay_ms": 120
+  },
+  {
+   "gen": "AsvYJOVtUnwdR75XI5OP",
+   "delay_ms": 2860
+  },
+  {
+   "gen": "3rKIJKrZ1TFiRKeTZabJ",
+   "delay_ms": 6840
+  },
+  {
+   "gen": "zbttNDs8VGjiqexhh1Ve",
+   "delay_ms": 20200
+  }
+ ]
 }
