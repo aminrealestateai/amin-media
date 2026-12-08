@@ -82,6 +82,16 @@ Rejected after testing (broken پ/چ/ژ/گ, ه or ؤ, or digits): Rakkas, Aref R
   sky casino on the 22nd floor (Wynn VP sales); tower topped out, opening September 2027; RAK targets 3.5M visitors/yr by 2030.
   NOT verified (don't state): "largest casino hotel in the world", "world record", "90% progress".
 
+## Pronunciation + CTA rules (Amin, Dec 8 2026, standing)
+- TTS TEXT: put full Persian diacritics (زیر/زبر/پیش) on EVERY word of every speech line, so the voice can't misread
+  (e.g. «مِلک» melk not مَلِک/مُلک; «می‌پُرسَن» mi-por-san). Never let an ezafe sound slip in where none belongs: write
+  «هَمه، اینو…» (comma) so it is not read «همه‌یِ اینو». On-screen text stays without diacritics.
+- EVERY story and reel ends with: «برای مشاوره دایرکت بدید، یا از طریق لینک زیر در واتساپ پیام بدید.» — always «پیام بدید»,
+  NEVER «تماس بگیرید» (the number is WhatsApp-only). On screen: cta scene with `sub` = that WhatsApp line,
+  `wa` = "wa.me/97148981498", `waNum` = "+971 4 898 1498" (engine4 draws a green WhatsApp pill). The link is the one in the
+  Instagram bio. Text in a video is not clickable; a clickable story link sticker must be added by Amin in the app.
+- Reel captions: add «در واتساپ پیام بدید: wa.me/97148981498 (‎+971 4 898 1498، لینک در بیوی پیج)» next to the DM CTA.
+
 ## Publish times (Amin, Dec 7 2026, standing from that night)
 Reel ~19:30 Asia/Dubai, story ~21:00 Asia/Dubai (after his approval).
 

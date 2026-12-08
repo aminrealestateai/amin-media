@@ -1,6 +1,6 @@
 {
  "date": "2026-12-08",
- "version": 1,
+ "version": 2,
  "topic": "امین و امپایر سیتی – ۴ قدم خرید ملک با امین",
  "voice": "qGncbnqZ2F51o1JHj2RD (Aida)",
  "theme": "sky",
@@ -16,10 +16,10 @@
    "size": 170,
    "times": [
     0.265,
-    0.993
+    1.381
    ],
    "land": 0.315,
-   "dur": 2.56
+   "dur": 2.78
   },
   {
    "type": "hook",
@@ -32,9 +32,9 @@
    "times": [
     0.3,
     0.736,
-    0.955,
+    0.882,
     1.609,
-    2.7
+    2.773
    ],
    "dur": 3.98
   },
@@ -88,30 +88,37 @@
    "size": 120,
    "times": [
     0.3,
-    0.664,
-    1.573,
-    2.155
+    0.736,
+    1.718,
+    2.264,
+    2.991,
+    4.761
    ],
-   "handleAt": 2.505,
-   "dur": 3.6
+   "dur": 6.96,
+   "sub": "_یا از طریق لینک زیر،_ *در واتساپ پیام بدید*",
+   "wa": "wa.me/97148981498",
+   "waNum": "+971 4 898 1498",
+   "subSize": 52,
+   "handleAt": 5.111,
+   "handleDy": 250
   }
  ],
  "voices": [
   {
-   "gen": "fofyVg8TBRkkbzMUGUQa",
+   "gen": "JV3XHNMOrGEatb6sRSAS",
    "delay_ms": 120
   },
   {
-   "gen": "AsvYJOVtUnwdR75XI5OP",
-   "delay_ms": 2860
+   "gen": "ZRwZRu598IN6YHh3Ba87",
+   "delay_ms": 3080
   },
   {
    "gen": "3rKIJKrZ1TFiRKeTZabJ",
-   "delay_ms": 6840
+   "delay_ms": 7060
   },
   {
-   "gen": "zbttNDs8VGjiqexhh1Ve",
-   "delay_ms": 20200
+   "gen": "tjHFpfDu0BsJLusLe3pX",
+   "delay_ms": 20420
   }
  ]
 }
