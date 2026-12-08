@@ -69,5 +69,29 @@
    "replaces": "18107639573636805 (cover at 3000 ms showed only Amin's legs; Amin deletes it himself)",
    "note": "Amin confirmed cover is great; he deleted old reel 18107639573636805"
   }
+ },
+ {
+  "date": "2026-12-08",
+  "story": "Empire City Real Estate / Amin",
+  "reel": "Al Marjan Island",
+  "story_hook": "همه اینو می‌پرسن! (#10 variant)",
+  "reel_hook": "speedboat jumps onto Marjan beach (#43) + «دبی یا رأس‌الخیمه؟!» (#35)",
+  "story_angle": "4 steps to buy with Amin: DM → Persian consultation → project by your goal → support until key handover",
+  "story_theme": "sky/beach",
+  "story_music": "warm Persian-pop instrumental, santur/tar/daf (eleven_music_v2_5)",
+  "reel_music": "epic cinematic action strings + taiko (eleven_music_v2_5)",
+  "story_voice": "Aida qGncbnqZ2F51o1JHj2RD",
+  "reel_outfit": "sand-beige linen suit, light-blue open-collar shirt, no tie, tan suede loafers, gold watch",
+  "reel_broll": "real images assets/marjan-real r1, r5, r3, r12, r11",
+  "flow": "vHiDO98dLHMaCpE1ePpz",
+  "story_final_node": "DyAVhagmOE6geSAfdGRU",
+  "story_comp_node": "4VuDhg1JfsKuhkH9iYIt",
+  "reel_final_node": "CGiTimg2WMabciqMMO1D",
+  "reel_comp_node": "STcFcMOXIBpzzrVeLjvI",
+  "kling_node": "yyUXzcTlRjQ9ipagjDUa",
+  "status": "preview sent, awaiting approval",
+  "reel_caption": "دبی یا رأس‌الخیمه؟! 🌊 جزیره مرجان\n\n🏝 ۴ جزیره مصنوعی در رأس‌الخیمه\n🚗 فقط حدود یک ساعت از دبی\n🏨 زندگی ساحلی کنار هتل‌ها و ریزورت‌های بین‌المللی\n✨ ریزورت Wynn؛ افتتاح برنامه‌ریزی‌شده در ۲۰۲۷\n🎯 انتخاب بین دبی و رأس‌الخیمه به هدف شما بستگی دارد: زندگی، تعطیلات یا سرمایه‌گذاری\n\nبرای مشاوره به فارسی، دایرکت بدید 📩\n\nاطلاعات بر اساس اعلام سازنده‌ها و منابع رسمی است؛ قوانین/مبالغ ممکن است تغییر کند.\n\n#رأس_الخیمه #جزیره_مرجان #ملک_در_امارات #سرمایه_گذاری_در_امارات #AlMarjanIsland #RasAlKhaimah #UAERealEstate #DubaiRealEstate",
+  "reel_thumb_offset_ms": 0,
+  "note": "story scene with deal range (2.5M–40M) dropped to keep story ≤25 s"
  }
 ]
