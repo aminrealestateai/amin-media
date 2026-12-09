@@ -90,13 +90,13 @@
    "times": [
     0.3,
     0.664,
-    1.197,
+    1.318,
     1.464,
     2.191,
-    3.791
+    4.009
    ],
-   "handleAt": 4.141,
-   "dur": 6.09
+   "handleAt": 4.359,
+   "dur": 6.31
   }
  ],
  "voices": [
@@ -113,7 +113,7 @@
    "delay_ms": 7710
   },
   {
-   "gen": "N3NOQ6GexUl8Rqln4IFo",
+   "gen": "L34tc88xywyUMqnz3ixK",
    "delay_ms": 19470
   }
  ]
