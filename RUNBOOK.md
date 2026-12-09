@@ -86,7 +86,7 @@ Rejected after testing (broken پ/چ/ژ/گ, ه or ؤ, or digits): Rakkas, Aref R
 - TTS TEXT: put full Persian diacritics (زیر/زبر/پیش) on EVERY word of every speech line, so the voice can't misread
   (e.g. «مِلک» melk not مَلِک/مُلک; «می‌پُرسَن» mi-por-san). Never let an ezafe sound slip in where none belongs: write
   «هَمه، اینو…» (comma) so it is not read «همه‌یِ اینو». On-screen text stays without diacritics.
-- EVERY story and reel ends with (Amin's final wording, Dec 8 2026): «برای مشاوره به دایرکت یا شماره واتساپ زیر پیام بدید.» — TTS (Amin, Dec 9 2026, standing for EVERY story and reel): «بَرای مُشاوِرِ بِ دایرِکت یا شُمارِهٔ واتساپِ زیرْ پَیام بِدید.» — «مُشاوِرِ» (final ه silent, NO «مشاوره‌یِ»), «بِ» (not «بِه»), «زیرْ» with sukun (not «زیرِ») (NOT «از طریق لینک زیر») — always «پیام بدید»,
+- EVERY story and reel ends with (Amin's final wording, Dec 8 2026): «برای مشاوره به دایرکت یا شماره واتساپ زیر پیام بدید.» — TTS (Amin, Dec 9 2026, standing for EVERY story and reel): «بَرای مُشاوِره، بِ دایرِکت یا شُمارِهٔ واتساپِ زیرْ پَیام بِدید.» — keep the COMMA after «مُشاوِره،» (as in the Dec 8 story Amin liked; without it the voice says «مشاوره‌یِ»; «مُشاوِرِ» did not fix it), «بِ» (not «بِه»), «زیرْ» with sukun (not «زیرِ») (NOT «از طریق لینک زیر») — always «پیام بدید»,
   NEVER «تماس بگیرید» (the number is WhatsApp-only). On screen: cta scene with `title` = «برای *مشاوره*\nبه ==دایرکت==», `sub` = «_یا شماره واتساپ زیر_ *پیام بدید*»,
   `wa` = "+971 48 98 14 98", `waNum` = "" (engine4 draws a green WhatsApp pill). The link is the one in the
   Instagram bio. Text in a video is not clickable; a clickable story link sticker must be added by Amin in the app.
