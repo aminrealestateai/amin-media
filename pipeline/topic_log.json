@@ -134,6 +134,14 @@
   "story_final_node": "stAebaJp3jbvN06HndwO",
   "story_comp_node": "AkvjJWwWE1IQxxfrzNPj",
   "duration_s": 25.26,
-  "status": "preview sent, awaiting Amin approval (publish ~21:00 Dubai)"
+  "status": "v2 preview sent (Amin: all great except CTA pronunciation); awaiting approval of v2, publish ~21:00 Dubai",
+  "story_v2": {
+   "changes": "CTA voice only: «بِ دایرِکت» (not «بِه») and «زیرْ» with sukun (no ezafe); new gen L34tc88xywyUMqnz3ixK; cta scene timing +0.22 s; everything else identical",
+   "base_node": "TNwbRaSK2FZBxWlJG5tI",
+   "final_node": "IoWZL3hpOYutehHagReo",
+   "comp_node": "3BSuBoG7m3XKxMTB1wtx",
+   "comp_session": "1vBkJHpUWRIPZdNUvHvw",
+   "duration_s": 25.48
+  }
  }
 ]
