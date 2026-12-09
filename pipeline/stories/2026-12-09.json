@@ -1,40 +1,120 @@
 {
  "date": "2026-12-09",
- "topic": "هزینه‌های جانبی خرید در دبی",
+ "version": 1,
+ "topic": "شُبا سیتی ابوظبی – شهری وسط طبیعت",
+ "voice": "p205slPeGuTu0SVn06W5 (Amin)",
+ "theme": "emerald",
+ "scene": "island",
+ "music": "uplifting violin + piano, light percussion",
  "scenes": [
   {
-   "type": "hook",
-   "dur": 3.6,
-   "title": "خرید ملک در دبی",
-   "sub": "فقط قیمت ملک نیست!"
+   "type": "punch",
+   "title": "*۵۰ هزار*\n==درخت!==",
+   "min": 1.9,
+   "fx": "slam",
+   "tfont": "jomhuria",
+   "size": 180,
+   "times": [
+    0.193,
+    1.429
+   ],
+   "land": 0.243,
+   "dur": 2.78
   },
   {
-   "type": "number",
-   "dur": 5.0,
-   "label": "هزینه انتقال اداره زمین دبی",
-   "value": 4,
-   "unit": "درصد ارزش ملک",
-   "note": "به‌علاوه هزینه‌های اداری"
+   "type": "words",
+   "text": "*شبا سیتی*\nاولین پروژه شبا\nدر ==ابوظبی==",
+   "fx": "blur",
+   "cam": "pushin",
+   "tfont": "messiri",
+   "size": 110,
+   "y": 720,
+   "times": [
+    0.3,
+    1.464,
+    1.973,
+    2.482,
+    3.136,
+    3.379
+   ],
+   "dur": 4.63
   },
   {
    "type": "list",
-   "dur": 5.5,
-   "title": "هزینه‌های دیگر",
+   "title": "*۳* ویژگی خاص",
    "items": [
-    "کارمزد مشاور",
-    "هزینه ثبت",
-    "هزینه سالانه نگهداری"
-   ]
+    "*۶۰٪* فضای سبز",
+    "مسیر سلامتی ==۱۸ کیلومتری==",
+    "مارینا و زندگی ~~کنار دریا~~"
+   ],
+   "fx": "drop",
+   "cam": "panR",
+   "tfont": "lalezar",
+   "size": 104,
+   "times": [
+    0.3,
+    0.518,
+    1.027,
+    2.736,
+    3.5,
+    3.973,
+    5.464,
+    5.936,
+    6.627,
+    8.809,
+    9.391,
+    9.609,
+    10.191
+   ],
+   "itemAt": [
+    2.386,
+    5.114,
+    8.459
+   ],
+   "dur": 11.76
   },
   {
    "type": "cta",
-   "dur": 4.5,
-   "title": "محاسبه دقیق می‌خواهید؟\nدایرکت کنید",
-   "y": 860,
-   "note": "مبالغ ممکن است تغییر کند"
+   "title": "برای *مشاوره*\nبه ==دایرکت==",
+   "sub": "_یا شماره واتساپ زیر_ *پیام بدید*",
+   "wa": "+971 48 98 14 98",
+   "waNum": "",
+   "fx": "rise",
+   "cam": "orbit",
+   "tfont": "messiri",
+   "min": 3.6,
+   "y": 760,
+   "size": 120,
+   "subSize": 52,
+   "handleDy": 250,
+   "times": [
+    0.3,
+    0.664,
+    1.197,
+    1.464,
+    2.191,
+    3.791
+   ],
+   "handleAt": 4.141,
+   "dur": 6.09
   }
  ],
- "theme": "gold",
- "scene": "palm",
- "music": "violin_pop"
+ "voices": [
+  {
+   "gen": "XxLijvhSId572Ta7O6vN",
+   "delay_ms": 120
+  },
+  {
+   "gen": "4hUZXToRf9nZeANsVjBS",
+   "delay_ms": 3080
+  },
+  {
+   "gen": "vQXyzsXLmKtIsKEXflYe",
+   "delay_ms": 7710
+  },
+  {
+   "gen": "N3NOQ6GexUl8Rqln4IFo",
+   "delay_ms": 19470
+  }
+ ]
 }
