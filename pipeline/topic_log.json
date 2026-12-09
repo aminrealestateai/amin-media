@@ -134,7 +134,7 @@
   "story_final_node": "stAebaJp3jbvN06HndwO",
   "story_comp_node": "AkvjJWwWE1IQxxfrzNPj",
   "duration_s": 25.26,
-  "status": "v3 preview sent; awaiting approval of v3, publish ~21:00 Dubai",
+  "status": "v4 preview sent; awaiting approval of v4, publish ~21:00 Dubai",
   "story_v2": {
    "changes": "CTA voice only: «بِ دایرِکت» (not «بِه») and «زیرْ» with sukun (no ezafe); new gen L34tc88xywyUMqnz3ixK; cta scene timing +0.22 s; everything else identical",
    "base_node": "TNwbRaSK2FZBxWlJG5tI",
@@ -150,6 +150,14 @@
    "comp_node": "4MY31G9dAKjx6MFVnHjX",
    "comp_session": "MPGenaB6zqfXWFUp8s06",
    "duration_s": 25.41
+  },
+  "story_v4": {
+   "changes": "CTA voice only: «بَرای مُشاوِره، بِ دایرِکت…» with comma after مشاوره like Dec 8 story; gen fRgyD3ptbtBu64Ja8EQL",
+   "base_node": "8R8zysb12tRpUJMMmBrA",
+   "final_node": "zber0aPZoEVCFB5erFg0",
+   "comp_node": "e1eb685L0NSmwhEu5pjY",
+   "comp_session": "eJGxgkziLOcRamiJv2rY",
+   "duration_s": 25.55
   }
  }
 ]
