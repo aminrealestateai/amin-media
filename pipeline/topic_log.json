@@ -134,7 +134,7 @@
   "story_final_node": "stAebaJp3jbvN06HndwO",
   "story_comp_node": "AkvjJWwWE1IQxxfrzNPj",
   "duration_s": 25.26,
-  "status": "v2 preview sent (Amin: all great except CTA pronunciation); awaiting approval of v2, publish ~21:00 Dubai",
+  "status": "v3 preview sent; awaiting approval of v3, publish ~21:00 Dubai",
   "story_v2": {
    "changes": "CTA voice only: «بِ دایرِکت» (not «بِه») and «زیرْ» with sukun (no ezafe); new gen L34tc88xywyUMqnz3ixK; cta scene timing +0.22 s; everything else identical",
    "base_node": "TNwbRaSK2FZBxWlJG5tI",
@@ -142,6 +142,14 @@
    "comp_node": "3BSuBoG7m3XKxMTB1wtx",
    "comp_session": "1vBkJHpUWRIPZdNUvHvw",
    "duration_s": 25.48
+  },
+  "story_v3": {
+   "changes": "CTA voice only: «مُشاوِرِ» (no «مشاوره‌یِ»), keeps «بِ» + «زیرْ»; gen AWIWcWxp7yyo3EFGB8oY; Amin made this CTA pronunciation standing (RUNBOOK)",
+   "base_node": "Td8QgmQGzXiTmBOK5uRu",
+   "final_node": "t0Cj3He97iIwptqWR1CK",
+   "comp_node": "4MY31G9dAKjx6MFVnHjX",
+   "comp_session": "MPGenaB6zqfXWFUp8s06",
+   "duration_s": 25.41
   }
  }
 ]
