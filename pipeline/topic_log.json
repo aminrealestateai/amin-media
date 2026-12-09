@@ -118,5 +118,22 @@
    "trial": "SS_PERFORMANCE",
    "thumb_offset_ms": 0
   }
+ },
+ {
+  "date": "2026-12-09",
+  "kind": "story",
+  "story": "Sobha City",
+  "story_hook": "۵۰ هزار درخت! (number pattern-interrupt, new)",
+  "story_angle": "a city inside nature: first Sobha project in Abu Dhabi + 60% green, 18-km wellness loop, marina & waterfront",
+  "story_theme": "emerald/island",
+  "story_music": "uplifting violin + piano, pizzicato, light percussion (eleven_music_v2_5)",
+  "story_voice": "Amin p205slPeGuTu0SVn06W5",
+  "outfit": null,
+  "flow": "jjjSnWPXqAO4DNASFY4o",
+  "story_base_node": "2LkaJSwdJpBzC64jgzz1",
+  "story_final_node": "stAebaJp3jbvN06HndwO",
+  "story_comp_node": "AkvjJWwWE1IQxxfrzNPj",
+  "duration_s": 25.26,
+  "status": "preview sent, awaiting Amin approval (publish ~21:00 Dubai)"
  }
 ]
