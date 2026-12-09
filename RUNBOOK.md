@@ -97,6 +97,13 @@ Rejected after testing (broken پ/چ/ژ/گ, ه or ؤ, or digits): Rakkas, Aref R
 - WhatsApp number appears ONCE per video, inside the green card, formatted «+971 48 98 14 98» (cta: `wa` = that text, `waNum` = "").
 - Reel captions: add «در واتساپ پیام بدید: wa.me/97148981498 (‎+971 48 98 14 98، لینک در بیوی پیج)» next to the DM CTA.
 
+## LOCKED ending line (Amin, Dec 9 2026 — approved "exactly like this" for EVERY story and reel; do not change a character)
+- TTS text (Amin's voice or Aida, eleven_v4), exactly: «بَرای مُشاوِره، بِ دایرِکت یا شُمارِهٔ واتساپِ زیرْ پَیام بِدید.»
+  (comma after «مُشاوِره،» = no «مشاوره‌یِ»; «بِ» not «بِه»; «زیرْ» with sukun, no ezafe). Reference take: gen fRgyD3ptbtBu64Ja8EQL.
+- On screen, exactly: cta scene `title` = «برای *مشاوره*\nبه ==دایرکت==», `sub` = «_یا شماره واتساپ زیر_ *پیام بدید*»,
+  `wa` = "+971 48 98 14 98", `waNum` = "" (green WhatsApp card, >= 2 s to the end).
+- After generating, check the word list: «مُشاوِره،» «بِ» «دایرِکت» … «زیرْ» «پَیام» «بِدید.»; if any differs, regenerate once.
+
 ## Weekly plan (Amin, Dec 8 2026 — from Dec 9 2026 until he changes it)
 ONE video per day, alternating: STORY on Dec 9, REEL on Dec 10, story Dec 11, reel Dec 12, …
 (rule: (date - 2026-12-09).days even → story only; odd → reel only).
