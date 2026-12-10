@@ -1,0 +1,182 @@
+{
+ "date": "2026-12-10",
+ "kind": "reel",
+ "topic": "شبا سیتی – همه می‌گن دبی؛ ولی ابوظبی رو دیدی؟",
+ "theme": "emerald",
+ "scene": "island",
+ "outfit": "deep forest-green double-breasted suit, ivory shirt, champagne-gold silk tie + pocket square, gold cufflinks, slim gold watch",
+ "scenes": [
+  {
+   "type": "punch",
+   "title": "همه می‌گن *دبی*\nولی ==ابوظبی== رو دیدی؟!",
+   "size": 120,
+   "y": 1300,
+   "tfont": "jomhuria",
+   "min": 2.2,
+   "fx": "slam",
+   "times": [
+    0.193,
+    0.52,
+    0.884,
+    1.793,
+    2.193,
+    2.811,
+    2.92
+   ],
+   "land": 0.243,
+   "dur": 4.16
+  },
+  {
+   "type": "hook",
+   "title": "*شبا سیتی*",
+   "sub": "_اولین شهرک شبا در_ ==ابوظبی==",
+   "fx": "zoom",
+   "y": 1300,
+   "tfont": "messiri",
+   "size": 116,
+   "times": [
+    0.3,
+    1.464,
+    3.234
+   ],
+   "dur": 4.49
+  },
+  {
+   "type": "words",
+   "text": "_حدود_ *۳۸ میلیون*\nفوت مربع، ==کنار آب==",
+   "fx": "drop",
+   "y": 1330,
+   "size": 92,
+   "tfont": "changa",
+   "times": [
+    0.3,
+    0.464,
+    1.755,
+    2.045,
+    2.845
+   ],
+   "dur": 4.2
+  },
+  {
+   "type": "words",
+   "text": "*۶۰ درصد* شهر\n==فضای سبز و باز==",
+   "fx": "pop",
+   "y": 1330,
+   "size": 96,
+   "tfont": "lalezar",
+   "times": [
+    0.3,
+    1.318,
+    2.082
+   ],
+   "dur": 4.41
+  },
+  {
+   "type": "words",
+   "text": "*۱۸ کیلومتر* مسیر ~~سلامت~~\n_و_ ==۲ کیلومتر== پرومناد ساحلی",
+   "fx": "wipe",
+   "y": 1320,
+   "size": 80,
+   "tfont": "messiri",
+   "times": [
+    0.3,
+    1.282,
+    1.718,
+    2.664,
+    2.991,
+    3.718,
+    4.3
+   ],
+   "dur": 5.5
+  },
+  {
+   "type": "words",
+   "text": "*مارینا،* مدرسه\n_و_ ==زمین گلف==",
+   "fx": "fly",
+   "y": 1330,
+   "size": 100,
+   "tfont": "lalezar",
+   "times": [
+    0.3,
+    1.148,
+    2.118,
+    2.482
+   ],
+   "dur": 4.05
+  },
+  {
+   "type": "words",
+   "text": "آپارتمان، *ویلا* و ==عمارت==\n_کنار دریا_",
+   "fx": "rise",
+   "y": 1320,
+   "size": 88,
+   "tfont": "changa",
+   "times": [
+    0.3,
+    1.318,
+    1.827,
+    2.118,
+    2.991
+   ],
+   "dur": 4.63
+  },
+  {
+   "type": "cta",
+   "title": "برای *مشاوره*\nبه ==دایرکت==",
+   "sub": "_یا شماره واتساپ زیر_ *پیام بدید*",
+   "wa": "+971 48 98 14 98",
+   "waNum": "",
+   "fx": "rise",
+   "y": 950,
+   "size": 96,
+   "tfont": "messiri",
+   "min": 3.6,
+   "subSize": 52,
+   "handleDy": 250,
+   "times": [
+    0.3,
+    0.664,
+    1.682,
+    1.827,
+    2.555,
+    4.155
+   ],
+   "handleAt": 4.505,
+   "dur": 6.45
+  }
+ ],
+ "voices": [
+  {
+   "gen": "mumDEAYWTQfpK6T46sgZ",
+   "delay_ms": 120
+  },
+  {
+   "gen": "iYm83YkxEqro3UWgZaxq",
+   "delay_ms": 4460
+  },
+  {
+   "gen": "vpj9kWAyy1NVX96WdDr3",
+   "delay_ms": 8950
+  },
+  {
+   "gen": "zfvH9Zw5Ez39qeEidei2",
+   "delay_ms": 13150
+  },
+  {
+   "gen": "LtHqvPZzZttGkkfg5xwO",
+   "delay_ms": 17560
+  },
+  {
+   "gen": "Rtz1RWmejPHJy5q2dzTu",
+   "delay_ms": 23060
+  },
+  {
+   "gen": "uVMHBhW8lId8rBG7loLM",
+   "delay_ms": 27110
+  },
+  {
+   "gen": "XkKIdWDVQYOlMZOqzBVR",
+   "delay_ms": 31740
+  }
+ ]
+}

@@ -1,0 +1,13 @@
+{"overlay_node": "TBD",
+ "note": "Kling A (walk + drone reveal) for punch/hook, AI b-roll, Kling B (orbit, welcoming gesture) for CTA",
+ "extra_sfx": [[0.05, "whoosh", 0.5], [4.3, "riser", 0.4]],
+ "shots": [
+  {"src": {"node_id": "GkB9mfR1WFWjWurV2NjW"}, "kind": "video", "dur": 8.65, "ss": 0, "xf": "zoomin"},
+  {"src": {"generation_id": "FSOr11NxrjJOWIO5xz7J"}, "kind": "image", "dur": 4.2, "move": "out", "xf": "slideleft"},
+  {"src": {"generation_id": "RVoUu4cH2NA9Q1J2XvEr"}, "kind": "image", "dur": 4.41, "move": "L", "xf": "zoomin"},
+  {"src": {"generation_id": "fQR1BdCPhvHlXX7SoLKS"}, "kind": "image", "dur": 2.75, "move": "in", "xf": "slideright"},
+  {"src": {"generation_id": "YIwOR7C0GE7797q2iyyX"}, "kind": "image", "dur": 2.75, "move": "R", "xf": "circleopen"},
+  {"src": {"generation_id": "lWoYBGd3umthbUnZLY0b"}, "kind": "image", "dur": 4.05, "move": "out", "xf": "fadewhite"},
+  {"src": {"generation_id": "494h7OyfIek2H1pb4WYF"}, "kind": "image", "dur": 4.63, "move": "in", "xf": "zoomin"},
+  {"src": {"node_id": "3OVNgg9tTRXozttPP1Dw"}, "kind": "video", "dur": 6.45, "ss": 0.3}
+ ]}
