@@ -214,6 +214,11 @@
   "story_comp_node": "giy7sKYaGiKe2ILNUfqX",
   "comp_session": "hRfzEXN6oEFxO9K0GYQr",
   "duration_s": 25.6,
-  "status": "approved by Amin 10:06; publish scheduled 21:00 Asia/Dubai (send_later trig_01F7xEaFtz6J3zNJ5a3DsWxk)"
+  "status": "story published",
+  "story_published": {
+   "media_id": "18082132991770846",
+   "at": "2026-12-11 21:00 Asia/Dubai",
+   "version": "v1"
+  }
  }
 ]
