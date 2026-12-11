@@ -1,0 +1,128 @@
+{
+ "date": "2026-12-11",
+ "kind": "story",
+ "version": 1,
+ "topic": "آرتس دیستریکت بن‌قاطی – زندگی وسط یک گالری",
+ "voice": "p205slPeGuTu0SVn06W5 (Amin)",
+ "theme": "sunset",
+ "scene": "downtown",
+ "music": "chill deep house + handpan + light strings",
+ "scenes": [
+  {
+   "type": "punch",
+   "title": "زندگی وسط\n*یک* ==گالری؟!==",
+   "min": 1.9,
+   "fx": "slam",
+   "tfont": "jomhuria",
+   "size": 170,
+   "times": [
+    0.265,
+    0.847,
+    1.284,
+    1.502
+   ],
+   "land": 0.315,
+   "dur": 3.0
+  },
+  {
+   "type": "hook",
+   "title": "*آرتس دیستریکت*",
+   "sub": "پروژه جدید ==بن‌قاطی==\n_در الرویه دبی_",
+   "fx": "zoom",
+   "cam": "pullout",
+   "tfont": "messiri",
+   "size": 110,
+   "y": 760,
+   "times": [
+    0.3,
+    1.718,
+    2.191,
+    2.627,
+    3.536
+   ],
+   "dur": 5.5
+  },
+  {
+   "type": "words",
+   "text": "داخل *تیلال بن‌قاطی*\n_نزدیک_ ==دبی آکادمیک سیتی==",
+   "fx": "drop",
+   "cam": "panL",
+   "tfont": "changa",
+   "size": 96,
+   "y": 760,
+   "times": [
+    0.3,
+    0.809,
+    2.264,
+    2.845
+   ],
+   "dur": 4.85
+  },
+  {
+   "type": "words",
+   "text": "طراحی *هنری*\n_با_ ==مجسمه‌های رنگی==\n*استودیو* _تا_ ==دو خوابه==",
+   "fx": "pop",
+   "cam": "tiltUp",
+   "tfont": "lalezar",
+   "size": 96,
+   "y": 760,
+   "times": [
+    0.3,
+    0.955,
+    1.755,
+    1.9,
+    3.682,
+    4.3,
+    4.518
+   ],
+   "dur": 5.8
+  },
+  {
+   "type": "cta",
+   "title": "برای *مشاوره*\nبه ==دایرکت==",
+   "sub": "_یا شماره واتساپ زیر_ *پیام بدید*",
+   "wa": "+971 48 98 14 98",
+   "waNum": "",
+   "fx": "rise",
+   "cam": "orbit",
+   "tfont": "messiri",
+   "min": 3.6,
+   "y": 760,
+   "size": 120,
+   "subSize": 52,
+   "handleDy": 250,
+   "times": [
+    0.3,
+    0.664,
+    1.573,
+    1.755,
+    2.482,
+    4.082
+   ],
+   "handleAt": 4.432,
+   "dur": 6.38
+  }
+ ],
+ "voices": [
+  {
+   "gen": "wugWyxKPxJMj44pnELXQ",
+   "delay_ms": 120
+  },
+  {
+   "gen": "CyW7KizEsUyqBepySNkH",
+   "delay_ms": 3300
+  },
+  {
+   "gen": "o5G3JmgFqJRK3vAlzDug",
+   "delay_ms": 8800
+  },
+  {
+   "gen": "wQVGf6wEDp6RE02qgXsN",
+   "delay_ms": 13650
+  },
+  {
+   "gen": "fRgyD3ptbtBu64Ja8EQL",
+   "delay_ms": 19450
+  }
+ ]
+}
