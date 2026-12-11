@@ -197,5 +197,23 @@
    "trial": "SS_PERFORMANCE",
    "thumb_offset_ms": 0
   }
+ },
+ {
+  "date": "2026-12-11",
+  "kind": "story",
+  "story": "The Arts District by Binghatti",
+  "story_hook": "«زندگی وسط یک گالری؟!» (pattern interrupt, new)",
+  "story_angle": "living inside an art gallery: Binghatti's new art-led community in Al Rowaiyah, inside Tilal Binghatti near Dubai Academic City; art design with colourful sculptures; studio to 2BR",
+  "story_theme": "sunset/downtown",
+  "story_music": "chill deep house + handpan + plucked strings, 118 BPM (eleven_music_v2_5, gen fQLAXs8rb7cpVt91wtzZ)",
+  "story_voice": "Amin p205slPeGuTu0SVn06W5 (CTA = locked take fRgyD3ptbtBu64Ja8EQL)",
+  "outfit": null,
+  "flow": "ghTvUHkaPPtbvdL4qxm2",
+  "story_base_node": "CdqVhWqMhZBvgMJQ2xdb",
+  "story_final_node": "pxeBdyyJqcryvUIODTFh",
+  "story_comp_node": "giy7sKYaGiKe2ILNUfqX",
+  "comp_session": "hRfzEXN6oEFxO9K0GYQr",
+  "duration_s": 25.6,
+  "status": "preview sent, awaiting approval (publish 21:00)"
  }
 ]
