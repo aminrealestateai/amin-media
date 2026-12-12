@@ -220,5 +220,34 @@
    "at": "2026-12-11 21:00 Asia/Dubai",
    "version": "v1"
   }
+ },
+ {
+  "date": "2026-12-12",
+  "kind": "reel",
+  "reel": "Empire City Real Estate",
+  "reel_hook": "«ملک دبی رو تنها نخر!» (warning/contrarian, new) + visual: black car drift-stop in front of a Downtown tower, tyre smoke, camera whip-orbit, Amin walks to camera (#42 variant)",
+  "reel_angle": "why buy with Empire City: full Persian consultation, projects Dubai/Abu Dhabi/RAK, deals 2.5M–40M AED, goal first (live/rent/invest), support until key handover",
+  "reel_theme": "gold/downtown",
+  "reel_music": "modern luxury hybrid-orchestral trailer, staccato strings + brass + synth bass + taiko ~120 BPM (eleven_music_v2_5, gen MEtKS377fbhoIA6PXNpd)",
+  "reel_voice": "Amin p205slPeGuTu0SVn06W5 (CTA = locked take fRgyD3ptbtBu64Ja8EQL)",
+  "reel_outfit": "midnight-black three-piece suit (subtle sheen), white shirt, black silk tie + gold tie bar, gold pocket square, black oxfords, slim gold watch",
+  "reel_broll": "AI images (Downtown aerial, RAK island coast, penthouse interior, Abu Dhabi waterfront villa, key handover hands)",
+  "flow": "xAoo1sIgjzb8xxsWfvaa",
+  "start_frame_nodes": [
+   "Nlt3vPGKyX4ZY2a3aUBi",
+   "S2QzNVCgTqmOg0uID1Ns"
+  ],
+  "kling_nodes": [
+   "ADrkYSkB153MB90phB10",
+   "TXXEtYnY1lRYp53chpSN"
+  ],
+  "overlay_node": "Zkw5Ds88PHBDWbtKZG2F",
+  "reel_final_node": "WDKJi9Ozh2CvUvS4uft4",
+  "reel_comp_node": "fJrU1pepvcbpNIEjpFht",
+  "comp_session": "Whw0Klt0A5mPsEmIROR0",
+  "duration_s": 33.41,
+  "reel_thumb_offset_ms": 0,
+  "reel_caption": "ملک دبی رو تنها نخر! 🏙 امپایر سیتی کنار شماست\n\n🗣 مشاوره کامل به زبان فارسی\n📍 پروژه‌ها از دبی و ابوظبی تا رأس‌الخیمه\n💼 معامله‌ها از ۲٫۵ تا ۴۰ میلیون درهم\n🎯 اول هدف شما: زندگی، اجاره یا سرمایه‌گذاری\n🔑 همراه شما تا روز تحویل کلید\n\nبرای مشاوره به دایرکت یا شماره واتساپ زیر پیام بدید 📩\nواتساپ: +971 48 98 14 98 (wa.me/97148981498، لینک در بیوی پیج)\n\n#دبی #ملک_در_دبی #سرمایه_گذاری_در_امارات #مشاور_املاک_دبی #EmpireCityRealEstate #DubaiRealEstate #UAERealEstate #AbuDhabiRealEstate",
+  "status": "preview sent, awaiting approval"
  }
 ]

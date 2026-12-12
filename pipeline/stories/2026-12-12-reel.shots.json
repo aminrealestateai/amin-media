@@ -1,0 +1,12 @@
+{"overlay_node": "Zkw5Ds88PHBDWbtKZG2F",
+ "note": "Kling A (car drift-stop, orbit, walk to camera) for punch/hook, AI b-roll, Kling B (office, welcoming gesture) for CTA",
+ "extra_sfx": [[0.0, "impact", 0.7], [0.05, "whoosh", 0.6], [8.3, "riser", 0.35]],
+ "shots": [
+  {"src": {"node_id": "ADrkYSkB153MB90phB10"}, "kind": "video", "dur": 8.64, "ss": 0, "xf": "zoomin"},
+  {"src": {"generation_id": "eW2yaByKoCZHieOO0EDN"}, "kind": "image", "dur": 2.25, "move": "in", "xf": "slideleft"},
+  {"src": {"generation_id": "TPkJ0IsJa4WXxCtTvhhk"}, "kind": "image", "dur": 2.24, "move": "L", "xf": "zoomin"},
+  {"src": {"generation_id": "a2KKO4osmXd8EkheMX7p"}, "kind": "image", "dur": 4.2, "move": "out", "xf": "circleopen"},
+  {"src": {"generation_id": "TVhh9SczNmb53WuxiHaG"}, "kind": "image", "dur": 5.72, "move": "R", "xf": "fadewhite"},
+  {"src": {"generation_id": "4RNV8Dkx7bXNoN44W49w"}, "kind": "image", "dur": 3.98, "move": "in", "xf": "zoomin"},
+  {"src": {"node_id": "TXXEtYnY1lRYp53chpSN"}, "kind": "video", "dur": 6.38, "ss": 0.3}
+ ]}
