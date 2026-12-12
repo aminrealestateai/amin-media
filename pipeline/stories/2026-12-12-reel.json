@@ -1,0 +1,171 @@
+{
+ "date": "2026-12-12",
+ "kind": "reel",
+ "topic": "امپایر سیتی – ملک دبی رو تنها نخر!",
+ "theme": "gold",
+ "scene": "downtown",
+ "outfit": "midnight-black three-piece suit (subtle sheen), crisp white shirt, black silk tie + gold tie bar, gold silk pocket square, black oxfords, slim gold watch",
+ "scenes": [
+  {
+   "type": "punch",
+   "title": "ملک دبی رو\n*تنها* ==نخر!==",
+   "size": 150,
+   "y": 1280,
+   "tfont": "jomhuria",
+   "min": 2.2,
+   "fx": "slam",
+   "times": [
+    0.265,
+    0.702,
+    1.138,
+    1.575,
+    2.156
+   ],
+   "land": 0.315,
+   "dur": 3.43
+  },
+  {
+   "type": "hook",
+   "title": "با *امپایر سیتی*",
+   "sub": "_مشاوره کامل به_ ==زبان فارسی==",
+   "fx": "zoom",
+   "y": 1300,
+   "tfont": "messiri",
+   "size": 110,
+   "cam": "pushin",
+   "times": [
+    0.3,
+    0.518,
+    1.755,
+    3.645
+   ],
+   "dur": 5.21
+  },
+  {
+   "type": "words",
+   "text": "پروژه‌ها از *دبی* و *ابوظبی*\n_تا_ ==رأس‌الخیمه==",
+   "fx": "wipe",
+   "y": 1320,
+   "size": 78,
+   "tfont": "changa",
+   "cam": "panL",
+   "times": [
+    0.3,
+    1.209,
+    1.464,
+    1.9,
+    1.997,
+    2.773,
+    3.027
+   ],
+   "dur": 4.49
+  },
+  {
+   "type": "words",
+   "text": "معامله‌ها از *۲٫۵*\nتا *۴۰* ==میلیون درهم==",
+   "fx": "drop",
+   "y": 1320,
+   "size": 100,
+   "tfont": "lalezar",
+   "cam": "pullout",
+   "times": [
+    0.3,
+    1.209,
+    1.373,
+    2.045,
+    2.209,
+    2.773
+   ],
+   "dur": 4.2
+  },
+  {
+   "type": "words",
+   "text": "اول، *هدف شما*\nزندگی، اجاره یا ==سرمایه‌گذاری==",
+   "fx": "pop",
+   "y": 1320,
+   "size": 80,
+   "tfont": "messiri",
+   "cam": "panR",
+   "times": [
+    0.3,
+    1.1,
+    2.191,
+    3.1,
+    3.864,
+    4.227
+   ],
+   "dur": 5.72
+  },
+  {
+   "type": "words",
+   "text": "*کنارتون* ~~هستیم~~\nتا روز ==تحویل کلید==",
+   "fx": "fly",
+   "y": 1320,
+   "size": 96,
+   "tfont": "lalezar",
+   "cam": "tiltUp",
+   "times": [
+    0.3,
+    0.882,
+    1.609,
+    1.827,
+    2.336
+   ],
+   "dur": 3.98
+  },
+  {
+   "type": "cta",
+   "title": "برای *مشاوره*\nبه ==دایرکت==",
+   "sub": "_یا شماره واتساپ زیر_ *پیام بدید*",
+   "wa": "+971 48 98 14 98",
+   "waNum": "",
+   "fx": "zoom",
+   "y": 950,
+   "size": 96,
+   "tfont": "messiri",
+   "min": 3.6,
+   "subSize": 52,
+   "handleDy": 250,
+   "times": [
+    0.3,
+    0.664,
+    1.573,
+    1.755,
+    2.482,
+    4.082
+   ],
+   "handleAt": 4.432,
+   "dur": 6.38
+  }
+ ],
+ "voices": [
+  {
+   "gen": "vbEzSoNFvnNi2jp9yPyv",
+   "delay_ms": 120
+  },
+  {
+   "gen": "AcqoyyBAL9yWHeG4tUdO",
+   "delay_ms": 3730
+  },
+  {
+   "gen": "QbCLd6O5p2YgN2xCXSg1",
+   "delay_ms": 8940
+  },
+  {
+   "gen": "HGy0Ku91JhvXc9xVsniT",
+   "delay_ms": 13430
+  },
+  {
+   "gen": "E8gkTdk0Rhpl5wzWK5Ft",
+   "delay_ms": 17630
+  },
+  {
+   "gen": "b3WcKZAJj8shur9u4dx6",
+   "delay_ms": 23350
+  },
+  {
+   "gen": "fRgyD3ptbtBu64Ja8EQL",
+   "delay_ms": 27330
+  }
+ ]
+}
