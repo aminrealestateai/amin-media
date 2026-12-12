@@ -131,3 +131,9 @@ the Kling start frame (t=0, before the punch text lands) is usually the best cho
 5. Visuals: real project images when available; Amin's outfit new and luxurious each time; lots of motion; varied fonts/fx.
 6. Audio: SFX on every text appearance; music fresh, quiet, ducked; voice clear (mean ≈ -18 dB).
 7. Corrections: when Amin asks for a fix, change ONLY that thing; keep voice, text, timing, music, effects identical.
+
+## Google Drive backup (Amin, Dec 12 2026, standing)
+Right after each video is published, upload every final file of that session to Google Drive with Zapier
+`google_drive_upload_file` (file = refreshed signed content_url, folder 1Y3I_Ib0FzXOPO1YtDxGcgn20ukbC5Ocr
+«Empire City – Reels & Stories»): final video, Kling clips, each voice line, music, start frames + b-roll images.
+Name: «<YYYY-MM-DD> <story|reel> <topic> - <what it is>». Report count + final-video link to Amin in Persian.
