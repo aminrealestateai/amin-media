@@ -281,6 +281,15 @@
   "comp_session": "Rcvcw2SZcKopA0l26oe0",
   "comp_gen": "kD1JLPOaMaUB4HuSsN4g",
   "duration_s": 26.18,
-  "status": "approved by Amin 10:01 Dubai; publish scheduled 21:00 (trigger trig_01Wnsw9nt6idMzjSsi4XYZ2e)"
+  "status": "story published",
+  "story_published": {
+   "media_id": "18181806694451972",
+   "at": "2026-12-13 21:00 Asia/Dubai",
+   "version": "v1"
+  },
+  "drive_backup": {
+   "count": 6,
+   "final_video": "https://drive.google.com/file/d/1BNGDECij5hBnrrCytqsol9O7KRg2pzsX/view"
+  }
  }
 ]
