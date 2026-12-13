@@ -1,0 +1,177 @@
+{
+ "date": "2026-12-13",
+ "kind": "story",
+ "version": 1,
+ "topic": "جزیره مرجان – فقط یک ساعت از دبی",
+ "voice": "p205slPeGuTu0SVn06W5 (Amin)",
+ "theme": "sky",
+ "scene": "island",
+ "music": "cinematic oud + santur + strings",
+ "scenes": [
+  {
+   "type": "punch",
+   "title": "فقط *یک ساعت*\n==از دبی!==",
+   "min": 1.9,
+   "fx": "slam",
+   "tfont": "jomhuria",
+   "size": 170,
+   "times": [
+    0.265,
+    0.702,
+    1.284
+   ],
+   "land": 0.315,
+   "dur": 2.78
+  },
+  {
+   "type": "hook",
+   "title": "*جزیره مرجان*",
+   "sub": "_در_ ==رأس‌الخیمه==\n*زندگی* _کنار ساحل_",
+   "fx": "blur",
+   "cam": "pullout",
+   "tfont": "messiri",
+   "size": 120,
+   "y": 760,
+   "times": [
+    0.3,
+    1.827,
+    2.045,
+    3.427,
+    4.009
+   ],
+   "dur": 5.65
+  },
+  {
+   "type": "words",
+   "text": "*۴* جزیره",
+   "fx": "pop",
+   "cam": "pushin",
+   "y": 380,
+   "size": 110,
+   "tfont": "lalezar",
+   "visual": "marjan",
+   "min": 5.6,
+   "names": [
+    [
+     "بریز آیلند",
+     "جزیره نسیم"
+    ],
+    [
+     "ترژر آیلند",
+     "جزیره گنج"
+    ],
+    [
+     "ویو آیلند",
+     "جزیره چشم‌انداز"
+    ],
+    [
+     "دریم آیلند",
+     "جزیره رویا"
+    ]
+   ],
+   "times": [
+    0.3,
+    0.736
+   ],
+   "dur": 5.94,
+   "islandAt": [
+    1.602,
+    2.511,
+    3.311,
+    4.729
+   ],
+   "mapTop": 560,
+   "mapH": 1100,
+   "labelXY": [
+    [
+     790,
+     1500
+    ],
+    [
+     230,
+     1050
+    ],
+    [
+     800,
+     760
+    ],
+    [
+     800,
+     1010
+    ]
+   ]
+  },
+  {
+   "type": "point",
+   "icon": "none",
+   "title": "افتتاح ریزورت *وین*",
+   "sub": "_برنامه‌ریزی‌شده برای_ ==۲۰۲۷==",
+   "note": "زمان‌بندی ممکن است تغییر کند",
+   "fx": "wipe",
+   "cam": "panR",
+   "tfont": "changa",
+   "size": 110,
+   "y": 700,
+   "times": [
+    0.3,
+    0.882,
+    1.464,
+    2.118,
+    3.5,
+    3.9,
+    3.98,
+    4.06,
+    4.14,
+    4.22
+   ],
+   "dur": 5.36
+  },
+  {
+   "type": "cta",
+   "title": "برای *مشاوره*\nبه ==دایرکت==",
+   "sub": "_یا شماره واتساپ زیر_ *پیام بدید*",
+   "wa": "+971 48 98 14 98",
+   "waNum": "",
+   "fx": "pop",
+   "cam": "pullout",
+   "tfont": "messiri",
+   "min": 3.6,
+   "y": 760,
+   "size": 120,
+   "subSize": 52,
+   "handleDy": 250,
+   "times": [
+    0.3,
+    0.664,
+    1.573,
+    1.755,
+    2.482,
+    4.082
+   ],
+   "handleAt": 4.432,
+   "dur": 6.38
+  }
+ ],
+ "voices": [
+  {
+   "gen": "1zOaxmZ0nTHgOr8JIZBD",
+   "delay_ms": 120
+  },
+  {
+   "gen": "pa1FiVkbSPANW8SHIaNN",
+   "delay_ms": 3080
+  },
+  {
+   "gen": "BL7zVbQGAVSVYfxqGh6F",
+   "delay_ms": 8730
+  },
+  {
+   "gen": "w2uAldHTcWnUom8LLw5S",
+   "delay_ms": 14670
+  },
+  {
+   "gen": "fRgyD3ptbtBu64Ja8EQL",
+   "delay_ms": 20030
+  }
+ ]
+}

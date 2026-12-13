@@ -200,7 +200,7 @@ function islandsMarjan(t,s,a){const lt=t-s.a;const ap=ease((lt-.05)/.5);if(ap<=0
   x.fillStyle='#fff';for(let k=0;k<3;k++){x.fillRect(-30+k*22,-22-k*5,15,22+k*5)}
   if(i===3){const tg=x.createLinearGradient(-14,0,14,0);tg.addColorStop(0,'#8a4b20');tg.addColorStop(.5,'#e3a35a');tg.addColorStop(1,'#7a3f18');x.fillStyle=tg;x.fillRect(10,-150,30,150)}
   x.restore();
-  const bx=i===3?q[0]:q[0]+q[2][0]+80,by=q[1]-(i===3?150:0);const lp=clamp((lt-tt-.1)/.4);x.save();x.globalAlpha=a*ap*lp;
+  const LXY=s.labelXY&&s.labelXY[i];const bx=LXY?LXY[0]:(i===3?q[0]:q[0]+q[2][0]+80),by=LXY?LXY[1]:q[1]-(i===3?150:0);const lp=clamp((lt-tt-.1)/.4);x.save();x.globalAlpha=a*ap*lp;
   x.fillStyle=GOLD;x.beginPath();x.arc(bx,by-60,34,0,7);x.fill();x.fillStyle='#1a1208';x.font=`46px ${FT}`;x.textAlign='center';x.fillText(fa(i+1),bx,by-46);
   const nm=names[i]||['',''];x.font=`64px ${FT}`;x.lineJoin='round';x.strokeStyle='rgba(30,15,0,.85)';x.lineWidth=8;x.strokeText(nm[0],bx,by+20);x.fillStyle=GOLD;x.fillText(nm[0],bx,by+20);
   x.font=`600 40px ${F}`;x.strokeStyle='rgba(0,0,0,.6)';x.lineWidth=6;x.strokeText(nm[1],bx,by+72);x.fillStyle='#fff';x.fillText(nm[1],bx,by+72);x.restore()});
