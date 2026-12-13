@@ -256,5 +256,31 @@
    "trial": "SS_PERFORMANCE",
    "thumb_offset_ms": 0
   }
+ },
+ {
+  "date": "2026-12-13",
+  "kind": "story",
+  "story": "Al Marjan Island",
+  "story_hook": "«فقط یک ساعت از دبی!» (distance pattern-interrupt, new)",
+  "story_angle": "island life an hour from Dubai: Al Marjan in RAK, beach living, the 4 named islands on an animated map (Breeze/Treasure/View/Dream), Wynn resort opening planned 2027 (Sept 2027 per Wynn, Aug 2026)",
+  "story_theme": "sky/island",
+  "story_music": "bright tropical-luxury: marimba, kalimba, steel-pan accents, plucked strings, piano, ~105 BPM (eleven_music_v2_5, gen nSfy18H9I1TqCOWc8KEL)",
+  "story_voice": "Amin p205slPeGuTu0SVn06W5 (CTA = locked take fRgyD3ptbtBu64Ja8EQL)",
+  "outfit": null,
+  "voice_gens": [
+   "1zOaxmZ0nTHgOr8JIZBD",
+   "pa1FiVkbSPANW8SHIaNN",
+   "BL7zVbQGAVSVYfxqGh6F",
+   "w2uAldHTcWnUom8LLw5S",
+   "fRgyD3ptbtBu64Ja8EQL"
+  ],
+  "flow": "oz2bBg9h2VBAvhPcOSUI",
+  "story_base_node": "VsC9wREjH23ZfQgradSy",
+  "story_final_node": "6ZVvuh3CeZAvx2vAhIUA",
+  "story_comp_node": "HHpLEMkdWwPWFaZf1b58",
+  "comp_session": "Rcvcw2SZcKopA0l26oe0",
+  "comp_gen": "kD1JLPOaMaUB4HuSsN4g",
+  "duration_s": 26.18,
+  "status": "preview sent, awaiting approval"
  }
 ]
