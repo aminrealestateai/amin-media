@@ -1,0 +1,169 @@
+{
+ "date": "2026-12-14",
+ "kind": "reel",
+ "topic": "آرتس دیستریکت بن‌قاطی – از این قاب رد شو!",
+ "theme": "sunset",
+ "scene": "downtown",
+ "outfit": "deep burgundy wool two-piece suit, ivory shirt, burgundy-and-gold patterned silk tie, ivory silk pocket square, dark brown leather loafers, gold watch",
+ "scenes": [
+  {
+   "type": "punch",
+   "title": "از این *قاب*\n==رد شو!==",
+   "size": 160,
+   "y": 1250,
+   "tfont": "jomhuria",
+   "min": 2.2,
+   "fx": "slam",
+   "times": [
+    0.245,
+    0.375,
+    0.556,
+    1.138
+   ],
+   "land": 0.295,
+   "dur": 2.49
+  },
+  {
+   "type": "hook",
+   "title": "*آرتس دیستریکت* بن‌قاطی",
+   "sub": "_در_ ==الرویه دبی==",
+   "fx": "zoom",
+   "y": 1300,
+   "tfont": "messiri",
+   "size": 86,
+   "cam": "pushin",
+   "times": [
+    0.3,
+    1.245,
+    2.191,
+    2.518
+   ],
+   "dur": 4.2
+  },
+  {
+   "type": "words",
+   "text": "وسطش یک ==میدان هنری==\nبا *مجسمه‌های* ~~بزرگ~~",
+   "fx": "pop",
+   "y": 1320,
+   "size": 84,
+   "tfont": "lalezar",
+   "cam": "panR",
+   "times": [
+    0.3,
+    1.427,
+    1.682,
+    2.991,
+    3.136,
+    4.082
+   ],
+   "dur": 5.36
+  },
+  {
+   "type": "words",
+   "text": "طبقه همکف:\n*گالری،* کافه و ==رستوران==",
+   "fx": "wipe",
+   "y": 1320,
+   "size": 86,
+   "tfont": "changa",
+   "cam": "pullout",
+   "times": [
+    0.3,
+    0.955,
+    2.045,
+    2.882,
+    3.5,
+    3.755
+   ],
+   "dur": 5.07
+  },
+  {
+   "type": "words",
+   "text": "مسیر *پیاده‌روی* و ==دوچرخه==\n_نزدیک_ *آکادمیک سیتی*",
+   "fx": "fly",
+   "y": 1320,
+   "size": 78,
+   "tfont": "messiri",
+   "cam": "panL",
+   "times": [
+    0.3,
+    0.809,
+    1.536,
+    1.755,
+    2.773,
+    3.355
+   ],
+   "dur": 4.92
+  },
+  {
+   "type": "words",
+   "text": "از *استودیو*\nتا ==دو خوابه==\n_به صورت پیش‌فروش_",
+   "fx": "drop",
+   "y": 1300,
+   "size": 104,
+   "tfont": "lalezar",
+   "cam": "tiltUp",
+   "times": [
+    0.3,
+    0.555,
+    1.1,
+    1.318,
+    2.118
+   ],
+   "dur": 4.05
+  },
+  {
+   "type": "cta",
+   "title": "برای *مشاوره*\nبه ==دایرکت==",
+   "sub": "_یا شماره واتساپ زیر_ *پیام بدید*",
+   "wa": "+971 48 98 14 98",
+   "waNum": "",
+   "fx": "zoom",
+   "y": 950,
+   "size": 96,
+   "tfont": "messiri",
+   "min": 3.6,
+   "subSize": 52,
+   "handleDy": 250,
+   "times": [
+    0.3,
+    0.664,
+    1.573,
+    1.755,
+    2.482,
+    4.082
+   ],
+   "handleAt": 4.432,
+   "dur": 6.38
+  }
+ ],
+ "voices": [
+  {
+   "gen": "4rqNNf32stvB6Uusk8uh",
+   "delay_ms": 120
+  },
+  {
+   "gen": "8bFGueJdb8XnwErKCk44",
+   "delay_ms": 2790
+  },
+  {
+   "gen": "BlFSUCGXBAGK8UhhPp8d",
+   "delay_ms": 6990
+  },
+  {
+   "gen": "e4EmZ2rjBKQ1giu1EIMT",
+   "delay_ms": 12350
+  },
+  {
+   "gen": "Az2l3thVeskJ97lwvpST",
+   "delay_ms": 17420
+  },
+  {
+   "gen": "oV9FIyI7aDNHSCW6fX9F",
+   "delay_ms": 22340
+  },
+  {
+   "gen": "fRgyD3ptbtBu64Ja8EQL",
+   "delay_ms": 26390
+  }
+ ]
+}
