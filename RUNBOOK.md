@@ -95,7 +95,9 @@ Rejected after testing (broken پ/چ/ژ/گ, ه or ؤ, or digits): Rakkas, Aref R
   gentle closed-mouth smile (no open-mouth laughing, no teeth). Put these in the Kling prompt + negative prompt every time.
 - The WhatsApp card must appear with >= 2 s left and stay to the end (voice_sync.py WA_HOLD enforces it for cta scenes with `wa`).
 - WhatsApp number appears ONCE per video, inside the green card, formatted «+971 48 98 14 98» (cta: `wa` = that text, `waNum` = "").
-- Reel captions: add «در واتساپ پیام بدید: wa.me/97148981498 (‎+971 48 98 14 98، لینک در بیوی پیج)» next to the DM CTA.
+- Reel captions (Amin, Dec 14 2026, standing): the WhatsApp number in the CAPTION is written WITHOUT spaces and with the plus on the LEFT:
+  «واتساپ: ‎+97148981498‎» (wrap with U+200E LRM marks so «+» shows on the left in RTL text), then on the next line
+  «(wa.me/97148981498، لینک در بیوی پیج)». The on-screen green WhatsApp card is unchanged («+971 48 98 14 98»).
 
 ## LOCKED ending line (Amin, Dec 9 2026 — approved "exactly like this" for EVERY story and reel; do not change a character)
 - TTS text (Amin's voice or Aida, eleven_v4), exactly: «بَرای مُشاوِره، بِ دایرِکت یا شُمارِهٔ واتساپِ زیرْ پَیام بِدید.»
