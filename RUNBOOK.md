@@ -115,6 +115,12 @@ ONE video per day, alternating: STORY on Dec 9, REEL on Dec 10, story Dec 11, re
 - Reel topics (4, same rotation rule): Sobha City · The Arts District by Binghatti · Al Marjan Island · Empire City Real Estate.
 - Log each day in pipeline/topic_log.json with "kind": "story" or "reel".
 
+## Facebook auto-publish (Amin, Dec 14 2026, standing)
+Amin's Instagram approval also covers Facebook — never ask again. Immediately after every Instagram publish, publish the same
+video + same caption (create_reel) to EVERY Facebook Page: «Amin Bagheri Dubai Real Estate» (facebook_organic 1506263319228086)
+and «سرمایه گذاری املاک امارات» (not connected to Windsor yet on Dec 14 — check get_connectors; if missing, tell Amin + connect link).
+Caption number check before EVERY publish: must contain "+97148981498" (LRM-wrapped), never "+971 48".
+
 ## Publish times (Amin, Dec 7 2026, standing from that night)
 Reel ~19:30 Asia/Dubai, story ~21:00 Asia/Dubai (after his approval).
 
