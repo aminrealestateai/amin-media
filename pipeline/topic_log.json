@@ -291,5 +291,59 @@
    "count": 6,
    "final_video": "https://drive.google.com/file/d/1BNGDECij5hBnrrCytqsol9O7KRg2pzsX/view"
   }
+ },
+ {
+  "date": "2026-12-14",
+  "kind": "reel",
+  "reel": "The Arts District by Binghatti",
+  "reel_hook": "«از این قاب رد شو!» (pattern interrupt / visual portal, new) + visual: Amin steps out of a giant golden picture frame in an art plaza, colourful powder burst, push-in + half-orbit",
+  "reel_angle": "daily life in the art community: art plaza with big sculptures, ground-floor gallery/café/restaurant, walking & cycling routes near Academic City, studio–2BR off-plan (dates not stated: sources conflict on handover)",
+  "reel_theme": "sunset",
+  "reel_music": "sophisticated jazz-funk gallery groove: Rhodes, upright bass, brushed drums, pizzicato, brass stabs ~110 BPM (eleven_music_v2_5, gen v2III8mTPGoFTfKc2tTV)",
+  "reel_voice": "Amin p205slPeGuTu0SVn06W5 (CTA = locked take fRgyD3ptbtBu64Ja8EQL)",
+  "reel_outfit": "deep burgundy wool two-piece suit, ivory shirt, burgundy-and-gold patterned silk tie, ivory silk pocket square, dark brown leather loafers, gold watch",
+  "reel_broll": "AI images (art-plaza aerial, giant sculpture, ground-floor gallery+café, walking/cycling path, apartment interior)",
+  "voice_gens": [
+   "4rqNNf32stvB6Uusk8uh",
+   "8bFGueJdb8XnwErKCk44",
+   "BlFSUCGXBAGK8UhhPp8d",
+   "e4EmZ2rjBKQ1giu1EIMT",
+   "Az2l3thVeskJ97lwvpST",
+   "oV9FIyI7aDNHSCW6fX9F",
+   "fRgyD3ptbtBu64Ja8EQL"
+  ],
+  "broll_gens": [
+   "8ipnuWyW8fKFgGKHVn80",
+   "42d7vsqHs6PkMzCzcL04",
+   "p7ZbbixB4m9dA5IexaOU",
+   "8GdjbGEx5jiVOMPrlY88",
+   "AyAFEh9I0S8rRN2y8yyk"
+  ],
+  "start_frame_gens": [
+   "RfLKgOXVRjtQa9UgpSUU",
+   "Pey72JgF7ZYRv1tw9dn9"
+  ],
+  "kling_gens": [
+   "Mc2lOTVScsvbcgTYSmIh",
+   "x5HjyZS2elVH3jlXvfgh"
+  ],
+  "flow": "hmd7Giw240sD4YkZgC4z",
+  "start_frame_nodes": [
+   "WtGzXcmZRoex6YlbQsVT",
+   "AEjeDuEpDLsFcoLwh2Pm"
+  ],
+  "kling_nodes": [
+   "BAMTc7Y0Qa8MpGfe0KZ4",
+   "NYEurUfeI08T0ZfECixP"
+  ],
+  "overlay_node": "imjoDlI7WyjLD1Qw3dzG",
+  "reel_final_node": "ulZrcjtHKzcjrSv34JN1",
+  "reel_comp_node": "j2FdBA7BvZIgfPApMnKZ",
+  "comp_session": "WULKRgNs8BCaskGl24Me",
+  "comp_gen": "V5sq2bkwXw8MIUffVPg0",
+  "duration_s": 32.63,
+  "reel_thumb_offset_ms": 0,
+  "reel_caption": "از این قاب رد شو! 🎨 آرتس دیستریکت بن‌قاطی\n\n📍 پروژه جدید بن‌قاطی در الرویه دبی، داخل جامعه تیلال بن‌قاطی\n🗿 وسط پروژه یک میدان هنری با مجسمه‌های بزرگ و رنگی\n☕ طبقه همکف: گالری، کافه و رستوران\n🚴 مسیر پیاده‌روی و دوچرخه؛ نزدیک دبی آکادمیک سیتی و سیلیکون اوسیس\n🏠 از استودیو تا دو خوابه، به صورت پیش‌فروش\n\nبرای مشاوره به دایرکت یا شماره واتساپ زیر پیام بدید 📩\nواتساپ: +971 48 98 14 98 (wa.me/97148981498، لینک در بیوی پیج)\n\nاطلاعات بر اساس اعلام سازنده است؛ قوانین/مبالغ ممکن است تغییر کند.\n\n#دبی #ملک_در_دبی #سرمایه_گذاری_در_دبی #بن_قاطی #ArtsDistrict #Binghatti #DubaiRealEstate #DubaiOffPlan",
+  "status": "preview sent, awaiting approval"
  }
 ]

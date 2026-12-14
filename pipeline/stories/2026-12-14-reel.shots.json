@@ -1,0 +1,12 @@
+{"overlay_node": "imjoDlI7WyjLD1Qw3dzG",
+ "note": "Kling A (Amin steps out of a giant golden frame in an art plaza, powder burst) for punch/hook, 5 AI b-roll, Kling B (gallery, welcoming gesture) for CTA",
+ "extra_sfx": [[0.0, "impact", 0.7], [0.05, "sparkle", 0.6], [0.1, "whoosh", 0.5], [6.3, "riser", 0.35]],
+ "shots": [
+  {"src": {"node_id": "BAMTc7Y0Qa8MpGfe0KZ4"}, "kind": "video", "dur": 6.69, "ss": 0, "xf": "zoomin"},
+  {"src": {"generation_id": "8ipnuWyW8fKFgGKHVn80"}, "kind": "image", "dur": 2.6, "move": "in", "xf": "slideleft"},
+  {"src": {"generation_id": "42d7vsqHs6PkMzCzcL04"}, "kind": "image", "dur": 2.76, "move": "out", "xf": "circleopen"},
+  {"src": {"generation_id": "p7ZbbixB4m9dA5IexaOU"}, "kind": "image", "dur": 5.07, "move": "R", "xf": "zoomin"},
+  {"src": {"generation_id": "8GdjbGEx5jiVOMPrlY88"}, "kind": "image", "dur": 4.92, "move": "L", "xf": "slideright"},
+  {"src": {"generation_id": "AyAFEh9I0S8rRN2y8yyk"}, "kind": "image", "dur": 4.05, "move": "in", "xf": "fadewhite"},
+  {"src": {"node_id": "NYEurUfeI08T0ZfECixP"}, "kind": "video", "dur": 6.38, "ss": 0.2}
+ ]}
