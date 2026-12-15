@@ -1,0 +1,28 @@
+{
+ "items": [
+  {
+   "id": "Q1",
+   "story_date": "2026-12-09",
+   "flow": "jjjSnWPXqAO4DNASFY4o",
+   "generation": "IGhGOLswbBP1yU0C7xv5",
+   "status": "done",
+   "done_at": "2026-12-14",
+   "note": "IG create_video_post 2026-12-14T08:20Z + FB create_reel 08:21Z (Amin Bagheri page); FB caption later updated to +97148981498"
+  },
+  {
+   "id": "Q2",
+   "story_date": "2026-12-11",
+   "flow": "ghTvUHkaPPtbvdL4qxm2",
+   "generation": "Vi4nbcTm2DdDxvpewFoO",
+   "status": "preview sent 2026-12-15, publish 13:30 Dubai after approval",
+   "caption_file": "pipeline/captions/2026-12-15-repost-Q2.txt"
+  },
+  {
+   "id": "Q3",
+   "story_date": "2026-12-13",
+   "flow": "oz2bBg9h2VBAvhPcOSUI",
+   "generation": "kD1JLPOaMaUB4HuSsN4g",
+   "status": "pending"
+  }
+ ]
+}

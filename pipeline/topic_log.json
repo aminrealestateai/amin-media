@@ -368,5 +368,30 @@
    }
   ],
   "facebook_missing": "«سرمایه گذاری املاک امارات» not connected in Windsor facebook_organic"
+ },
+ {
+  "date": "2026-12-15",
+  "kind": "story",
+  "story": "Empire City Real Estate",
+  "story_hook": "«۳ امارت، یک تیم!» (numbered pattern interrupt, new)",
+  "story_angle": "one Persian-speaking team for projects in Dubai, Abu Dhabi and Ras Al Khaimah; how they help: compare projects, check contract, with you to key handover",
+  "story_theme": "gold/palm",
+  "story_music": "elegant neo-classical cello + harp + piano, light electronic pulse, ~110 BPM (eleven_music_v2_5, gen 8cnkmuj9R5L52GqStppe)",
+  "story_voice": "Aida qGncbnqZ2F51o1JHj2RD (third person)",
+  "outfit": null,
+  "flow": "uCqQOGdQeQ2XExrgA7sM",
+  "story_base_node": "SoAELY7NFnUudG0bmnot",
+  "story_final_node": "IIo8bCOn5OMcmlKRo367",
+  "story_comp_node": "VP322HYozU92ChkJNMQa",
+  "story_comp_gen": "bxdr20Hn7i3ROjEwKZKn",
+  "duration_s": 26.16,
+  "voice_gens": [
+   "2Se3dcIZPbLOFTB9e0JU",
+   "hIPGpOGbLrKzJ1zXn2WD",
+   "rsqHbuSQrriIbmlpJvnF",
+   "hAtRhz0TAR3jPtoVRaEk"
+  ],
+  "caption_file": "pipeline/captions/2026-12-15-story.txt",
+  "status": "preview sent, awaiting approval"
  }
 ]
