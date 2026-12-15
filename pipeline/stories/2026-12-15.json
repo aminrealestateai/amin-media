@@ -1,0 +1,120 @@
+{
+ "date": "2026-12-15",
+ "kind": "story",
+ "version": 1,
+ "topic": "امپایر سیتی – سه امارت، یک تیم",
+ "voice": "qGncbnqZ2F51o1JHj2RD (Aida)",
+ "theme": "gold",
+ "scene": "palm",
+ "music": "elegant neo-classical cello + harp + light electronic pulse",
+ "scenes": [
+  {
+   "type": "punch",
+   "title": "*۳ امارت*\n==یک تیم!==",
+   "min": 1.9,
+   "fx": "slam",
+   "tfont": "jomhuria",
+   "size": 170,
+   "times": [
+    0.265,
+    1.356
+   ],
+   "land": 0.315,
+   "dur": 2.92
+  },
+  {
+   "type": "words",
+   "text": "*امپایر سیتی*\n_از_ *دبی* _و_ ==ابوظبی==\n_تا_ *رأس‌الخیمه*",
+   "fx": "drop",
+   "cam": "pullout",
+   "tfont": "messiri",
+   "size": 115,
+   "y": 760,
+   "min": 3.4,
+   "times": [
+    0.3,
+    1.682,
+    1.973,
+    2.482,
+    2.773,
+    3.9,
+    4.082
+   ],
+   "dur": 5.72
+  },
+  {
+   "type": "list",
+   "title": "چه *کمکی* می‌کنن؟",
+   "items": [
+    "مقایسه *پروژه‌ها*",
+    "بررسی ==قرارداد==",
+    "همراهی تا ~~تحویل کلید~~"
+   ],
+   "fx": "wipe",
+   "cam": "panL",
+   "tfont": "changa",
+   "size": 100,
+   "times": [
+    0.3,
+    0.518,
+    0.918,
+    2.7,
+    3.5,
+    5.391,
+    6.118,
+    8.155,
+    8.809,
+    9.027
+   ],
+   "itemAt": [
+    2.35,
+    5.041,
+    7.805
+   ],
+   "dur": 10.67
+  },
+  {
+   "type": "cta",
+   "title": "برای *مشاوره*\nبه ==دایرکت==",
+   "sub": "_یا شماره واتساپ زیر_ *پیام بدید*",
+   "wa": "+971 48 98 14 98",
+   "waNum": "",
+   "fx": "pop",
+   "cam": "orbit",
+   "tfont": "messiri",
+   "min": 3.6,
+   "y": 760,
+   "size": 120,
+   "subSize": 52,
+   "handleDy": 250,
+   "times": [
+    0.3,
+    0.736,
+    1.755,
+    1.9,
+    2.7,
+    4.482
+   ],
+   "handleAt": 4.832,
+   "dur": 6.78
+  }
+ ],
+ "voices": [
+  {
+   "gen": "2Se3dcIZPbLOFTB9e0JU",
+   "delay_ms": 120
+  },
+  {
+   "gen": "hIPGpOGbLrKzJ1zXn2WD",
+   "delay_ms": 3220
+  },
+  {
+   "gen": "rsqHbuSQrriIbmlpJvnF",
+   "delay_ms": 8940
+  },
+  {
+   "gen": "hAtRhz0TAR3jPtoVRaEk",
+   "delay_ms": 19610
+  }
+ ]
+}
