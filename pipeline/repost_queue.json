@@ -14,8 +14,10 @@
    "story_date": "2026-12-11",
    "flow": "ghTvUHkaPPtbvdL4qxm2",
    "generation": "Vi4nbcTm2DdDxvpewFoO",
-   "status": "approved 2026-12-16 for FACEBOOK ONLY (not Instagram); scheduled 13:30 Dubai",
-   "caption_file": "pipeline/captions/2026-12-15-repost-Q2.txt"
+   "status": "done",
+   "caption_file": "pipeline/captions/2026-12-15-repost-Q2.txt",
+   "done_at": "2026-12-16",
+   "note": "Facebook only, per Amin; not on Instagram. FB reel video 2289010485356068, post 1506263319228086_122115775389552920 (13:30 Dubai)"
   },
   {
    "id": "Q3",
