@@ -392,6 +392,29 @@
    "hAtRhz0TAR3jPtoVRaEk"
   ],
   "caption_file": "pipeline/captions/2026-12-15-story.txt",
-  "status": "approved 2026-12-16 (caption region order fixed); scheduled Thu 2026-12-17 21:00 Dubai (Wed = no new clip)"
+  "status": "published 2026-12-17 21:00 Dubai (held from Wed)",
+  "instagram": {
+   "reel_media": "18079717169764185",
+   "story_media": "18666378433043493"
+  },
+  "facebook_published": [
+   {
+    "page": "Amin Bagheri Dubai Real Estate",
+    "account": "1506263319228086",
+    "story_video": "2249174366018648",
+    "reel_video": "1127814306740403",
+    "reel_post": "1506263319228086_122116234905552920"
+   }
+  ],
+  "facebook_missing": "«سرمایه گذاری املاک امارات» not a Page on this profile (was a group, now gone); Amin advised to create a Page",
+  "youtube": {
+   "video_id": "bKIYEG78fv4",
+   "playlist": "PLY-EGUYdkfuk (Empire City)",
+   "ai_disclosure": "not set (no Chrome) - Amin to set in Studio"
+  },
+  "drive_backup": {
+   "count": 6,
+   "final_video": "https://drive.google.com/file/d/1wVriEjC7tRvLLEXYDcC3QmEx8pNKsKcu/view"
+  }
  }
 ]
