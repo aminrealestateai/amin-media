@@ -1,0 +1,147 @@
+{
+ "date": "2026-12-18",
+ "kind": "reel",
+ "topic": "جزیره مرجان – چرا مرجان؟! ۳ دلیل",
+ "theme": "sky",
+ "scene": "island",
+ "outfit": "royal navy-blue double-breasted blazer with gold buttons, crisp white open-collar shirt, white tailored trousers, navy suede loafers, white silk pocket square, slim gold watch",
+ "scenes": [
+  {
+   "type": "punch",
+   "title": "چرا\n*مرجان*؟!",
+   "size": 190,
+   "y": 1250,
+   "tfont": "jomhuria",
+   "min": 2.2,
+   "fx": "slam",
+   "times": [
+    0.265,
+    0.775,
+    0.938
+   ],
+   "land": 0.315,
+   "dur": 2.27
+  },
+  {
+   "type": "hook",
+   "title": "*جزیره مرجان*",
+   "sub": "_در_ ==رأس‌الخیمه==\n*۳ دلیل* _که دیده می‌شه_",
+   "fx": "blur",
+   "y": 1250,
+   "tfont": "messiri",
+   "size": 104,
+   "cam": "pushin",
+   "times": [
+    0.3,
+    1.9,
+    2.143,
+    3.5,
+    4.336
+   ],
+   "dur": 5.72
+  },
+  {
+   "type": "words",
+   "text": "*یک:* زندگی ==ساحلی==\nروی ۴ جزیره ~~مصنوعی~~",
+   "fx": "pop",
+   "y": 1320,
+   "size": 84,
+   "tfont": "lalezar",
+   "cam": "panR",
+   "times": [
+    0.3,
+    1.245,
+    1.827,
+    2.773,
+    3.064,
+    3.5,
+    4.009
+   ],
+   "dur": 5.29
+  },
+  {
+   "type": "words",
+   "text": "*دو:* ریزورت ==وین==\n_افتتاح برنامه‌ریزی‌شده_ *۲۰۲۷*",
+   "fx": "wipe",
+   "y": 1320,
+   "size": 86,
+   "tfont": "changa",
+   "cam": "pullout",
+   "times": [
+    0.3,
+    1.027,
+    1.609,
+    2.409,
+    2.573
+   ],
+   "dur": 6.01
+  },
+  {
+   "type": "words",
+   "text": "*سه:* فقط ==حدود یک ساعت==\n_تا_ *دبی*",
+   "fx": "drop",
+   "y": 1300,
+   "size": 96,
+   "tfont": "messiri",
+   "cam": "tiltUp",
+   "times": [
+    0.3,
+    1.173,
+    1.573,
+    2.991,
+    3.136
+   ],
+   "dur": 4.2
+  },
+  {
+   "type": "cta",
+   "title": "برای *مشاوره*\nبه ==دایرکت==",
+   "sub": "_یا شماره واتساپ زیر_ *پیام بدید*",
+   "wa": "+971 48 98 14 98",
+   "waNum": "",
+   "fx": "zoom",
+   "y": 950,
+   "size": 96,
+   "tfont": "messiri",
+   "min": 3.6,
+   "subSize": 52,
+   "handleDy": 250,
+   "times": [
+    0.3,
+    0.664,
+    1.573,
+    1.755,
+    2.482,
+    4.082
+   ],
+   "handleAt": 4.432,
+   "dur": 6.38
+  }
+ ],
+ "voices": [
+  {
+   "gen": "7P5V4HsML2plqAwmMuZo",
+   "delay_ms": 120
+  },
+  {
+   "gen": "9V9MQqE8Z83KUg5TNBRD",
+   "delay_ms": 2570
+  },
+  {
+   "gen": "vQ40SZvUeSMHDiUxski4",
+   "delay_ms": 8290
+  },
+  {
+   "gen": "54qfmpx0KdCWE4IiQXkC",
+   "delay_ms": 13580
+  },
+  {
+   "gen": "vxc9hIBVuYcYn51JRh1j",
+   "delay_ms": 19590
+  },
+  {
+   "gen": "fRgyD3ptbtBu64Ja8EQL",
+   "delay_ms": 23790
+  }
+ ]
+}
