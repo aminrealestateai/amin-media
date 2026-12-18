@@ -1,0 +1,12 @@
+{"overlay_node": "nawaqwWsgbrybxgh7sWn",
+ "note": "Kling 15 s (Amin on yacht bow -> drone pull-back reveal -> return to Amin) for punch/hook (0-8 s) and CTA (8.5-14.9 s); real Marjan images r12, r5, r3, r2, r1 for the 3 reasons",
+ "extra_sfx": [[0.0, "impact", 0.7], [0.05, "whoosh", 0.6], [2.2, "riser", 0.35], [23.4, "riser", 0.35]],
+ "shots": [
+  {"src": {"node_id": "nMnnOpIjoKhgljGc8ki8"}, "kind": "video", "dur": 7.99, "ss": 0, "xf": "zoomin"},
+  {"src": {"node_id": "j1a3oBEsqcHY5pbBzz8F"}, "kind": "image", "dur": 2.6, "move": "in", "xf": "slideleft"},
+  {"src": {"node_id": "a4ImQBtAVQxup8R7Jefg"}, "kind": "image", "dur": 2.69, "move": "R", "xf": "circleopen"},
+  {"src": {"node_id": "TjQMQzO3idfedxxSuQet"}, "kind": "image", "dur": 3.0, "move": "out", "xf": "zoomin"},
+  {"src": {"node_id": "S2bJC0RUuVXo6yKe46A2"}, "kind": "image", "dur": 3.01, "move": "L", "xf": "slideright"},
+  {"src": {"node_id": "RoiN2xr2orgIrn4z5qN0"}, "kind": "image", "dur": 4.2, "move": "in", "xf": "fadewhite"},
+  {"src": {"node_id": "nMnnOpIjoKhgljGc8ki8"}, "kind": "video", "dur": 6.38, "ss": 8.5}
+ ]}

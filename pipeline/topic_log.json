@@ -416,5 +416,41 @@
    "count": 6,
    "final_video": "https://drive.google.com/file/d/1wVriEjC7tRvLLEXYDcC3QmEx8pNKsKcu/view"
   }
+ },
+ {
+  "date": "2026-12-18",
+  "kind": "reel",
+  "reel": "Al Marjan Island",
+  "reel_hook": "«چرا مرجان؟!» (question + numbered promise «۳ دلیل», new) + visual: Amin on the bow of a luxury yacht racing toward Marjan, fast drone pull-back reveal, camera swoops back to him",
+  "reel_angle": "3 reasons Marjan gets attention: beach living on 4 man-made islands; Wynn resort opening planned 2027 (Sept 2027 per Wynn, Aug 2026); ~1 hour to Dubai",
+  "reel_theme": "sky/island",
+  "reel_music": "sunny yacht-cruise: qanun + santur arpeggios, nylon guitar, strings, frame drum/darbuka ~102 BPM (eleven_music_v2_5, gen gmbucFzCUzAza6eCDV1z)",
+  "reel_voice": "Amin p205slPeGuTu0SVn06W5 (CTA = locked take fRgyD3ptbtBu64Ja8EQL)",
+  "reel_outfit": "royal navy-blue double-breasted blazer with gold buttons, crisp white open-collar shirt, white tailored trousers, navy suede loafers, white silk pocket square, slim gold watch",
+  "reel_broll": "real images assets/marjan-real r12, r5, r3, r2, r1",
+  "voice_gens": [
+   "7P5V4HsML2plqAwmMuZo",
+   "9V9MQqE8Z83KUg5TNBRD",
+   "vQ40SZvUeSMHDiUxski4",
+   "54qfmpx0KdCWE4IiQXkC",
+   "vxc9hIBVuYcYn51JRh1j",
+   "fRgyD3ptbtBu64Ja8EQL"
+  ],
+  "flow": "Im3ifUy4SG3NR0ly3t5e",
+  "start_frame_gen": "GQlegi28ujN7PIeXwXDY",
+  "start_frame_node": "ZQfJNNGag9lgZHnhgSQ8",
+  "kling_node": "nMnnOpIjoKhgljGc8ki8",
+  "kling_gen": "esmWrxogjlTht9aM8bpq",
+  "overlay_node": "nawaqwWsgbrybxgh7sWn",
+  "reel_final_node": "9oD0Ue1861fgLj0UJfpC",
+  "reel_comp_node": "AsOl8dul61r9NRhphkSP",
+  "comp_gen": "FU5eyzT9RCFTZr02xjLK",
+  "comp_session": "U84rZMklz8pIZfCs1JwP",
+  "duration_s": 29.91,
+  "reel_thumb_offset_ms": 0,
+  "caption_file": "pipeline/captions/2026-12-18-reel.txt",
+  "reel_caption": "چرا مرجان؟! 🌊 ۳ دلیل که جزیره مرجان دیده می‌شه\n\n🏝 یک: زندگی ساحلی روی ۴ جزیره مصنوعی در رأس‌الخیمه\n✨ دو: ریزورت Wynn؛ افتتاح برنامه‌ریزی‌شده در ۲۰۲۷\n🚗 سه: فقط حدود یک ساعت رانندگی تا دبی\n🎯 انتخاب درست به هدف شما بستگی داره: زندگی، تعطیلات یا سرمایه‌گذاری\n\nبرای مشاوره به دایرکت یا شماره واتساپ زیر پیام بدید 📩\nواتساپ: ‎+97148981498‎\n(wa.me/97148981498، لینک در بیوی پیج)\n\nاطلاعات بر اساس اعلام سازنده‌ها و منابع خبری است؛ قوانین/مبالغ و زمان‌بندی ممکن است تغییر کند.\n\n#جزیره_مرجان #رأس_الخیمه #ملک_در_امارات #سرمایه_گذاری_در_امارات #AlMarjanIsland #RasAlKhaimah #UAERealEstate #WynnAlMarjan",
+  "youtube_title": "چرا مرجان؟! ۳ دلیل که جزیره مرجان دیده می‌شه #Shorts",
+  "status": "preview sent 2026-12-18 morning; waiting for Amin's approval (publish 19:30 Dubai)"
  }
 ]
