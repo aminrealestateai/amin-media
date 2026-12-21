@@ -1,0 +1,117 @@
+{
+ "date": "2026-12-21",
+ "kind": "story",
+ "version": 1,
+ "topic": "امین باقری – معرفی",
+ "voice": "qGncbnqZ2F51o1JHj2RD (Aida)",
+ "theme": "emerald",
+ "scene": "downtown",
+ "music": "epic cinematic violin + tar accents + big drums",
+ "scenes": [
+  {
+   "type": "punch",
+   "title": "*امین باقری*\n==کیه؟!==",
+   "min": 1.9,
+   "fx": "slam",
+   "tfont": "jomhuria",
+   "size": 165,
+   "times": [
+    0.193,
+    1.429
+   ],
+   "land": 0.243,
+   "dur": 2.78
+  },
+  {
+   "type": "words",
+   "text": "*فروشنده برتر*\n_امپایر سیتی و_ ==امارات==\n_طی سال‌های_ *متوالی*",
+   "fx": "zoom",
+   "cam": "pushin",
+   "tfont": "messiri",
+   "size": 112,
+   "y": 740,
+   "times": [
+    0.3,
+    1.634,
+    2.7,
+    3.573,
+    4.591
+   ],
+   "dur": 5.94
+  },
+  {
+   "type": "list",
+   "title": "*تخصص* امین",
+   "items": [
+    "*رأس‌الخیمه* (مرجان و مینا)",
+    "==دبی==",
+    "*ابوظبی* (یاس آیلند)"
+   ],
+   "fx": "drop",
+   "cam": "panR",
+   "tfont": "lalezar",
+   "size": 100,
+   "times": [
+    0.3,
+    0.955,
+    2.627,
+    3.9,
+    4.591,
+    4.882,
+    6.409,
+    8.045,
+    8.991,
+    9.318
+   ],
+   "itemAt": [
+    2.277,
+    6.059,
+    7.695
+   ],
+   "dur": 10.45
+  },
+  {
+   "type": "cta",
+   "title": "برای *مشاوره*\nبه ==دایرکت==",
+   "sub": "_یا شماره واتساپ زیر_ *پیام بدید*",
+   "wa": "+971 48 98 14 98",
+   "waNum": "",
+   "fx": "pop",
+   "cam": "orbit",
+   "tfont": "messiri",
+   "min": 3.6,
+   "y": 760,
+   "size": 120,
+   "subSize": 52,
+   "handleDy": 250,
+   "times": [
+    0.3,
+    0.736,
+    1.755,
+    1.9,
+    2.7,
+    4.482
+   ],
+   "handleAt": 4.832,
+   "dur": 6.78
+  }
+ ],
+ "voices": [
+  {
+   "gen": "QTRQAuCwTNGTmLlbYKfp",
+   "delay_ms": 120
+  },
+  {
+   "gen": "lotOy1WDhzqVEbrdR4il",
+   "delay_ms": 3080
+  },
+  {
+   "gen": "Ajuc3eIPhURe1QArtZK6",
+   "delay_ms": 9020
+  },
+  {
+   "gen": "hAtRhz0TAR3jPtoVRaEk",
+   "delay_ms": 19470
+  }
+ ]
+}
