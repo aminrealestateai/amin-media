@@ -502,8 +502,34 @@
   ],
   "caption_file": "pipeline/captions/2026-12-21-story.txt",
   "youtube_title": "امین باقری کیه؟! مشاور املاک فارسی‌زبان در امارات #Shorts",
-  "status": "v2 preview sent, awaiting approval (story 21:00 Dubai)",
+  "status": "published 2026-12-21 ~15:20 Dubai (Amin: «همین الان»)",
   "version": 2,
-  "v1_replaced": "hook «امین باقری کیه؟!» (QTRQAuCwTNGTmLlbYKfp) and Dubai «دُبَی» (Ajuc3eIPhURe1QArtZK6) -> Amin wants «دُبِی» in TTS"
+  "v1_replaced": "hook «امین باقری کیه؟!» (QTRQAuCwTNGTmLlbYKfp) and Dubai «دُبَی» (Ajuc3eIPhURe1QArtZK6) -> Amin wants «دُبِی» in TTS",
+  "instagram": {
+   "reel_media": "17981602242187008",
+   "reel_type": "normal reel (story-day rule, no trial)",
+   "story_media": "17975784894196145"
+  },
+  "facebook_published": [
+   {
+    "page": "Amin Bagheri Dubai Real Estate",
+    "account": "1506263319228086",
+    "story_video": "944740698634578",
+    "reel_video": "1188141177409559",
+    "reel_post": "1506263319228086_122117400861552920"
+   }
+  ],
+  "facebook_missing": "«سرمایه گذاری املاک امارات» not connected to Windsor",
+  "facebook_group": "pending - no Chrome tools in this run",
+  "youtube": {
+   "video_id": "tOKVVRG7ufk",
+   "playlist": "PLY-EGUYdkfuk (Empire City)",
+   "ai_disclosure": "not set (no Chrome) - Amin to set in Studio"
+  },
+  "drive_backup": {
+   "count": 5,
+   "final_video": "https://drive.google.com/file/d/1UODGb6UgZC178d5PStOyHo6nUEujgkij/view"
+  },
+  "amin_feedback": "2026-12-21: asked why the story-as-reel was not published as a trial reel"
  }
 ]
