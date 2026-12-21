@@ -1,7 +1,7 @@
 {
  "date": "2026-12-21",
  "kind": "story",
- "version": 1,
+ "version": 2,
  "topic": "امین باقری – معرفی",
  "voice": "qGncbnqZ2F51o1JHj2RD (Aida)",
  "theme": "emerald",
@@ -10,17 +10,17 @@
  "scenes": [
   {
    "type": "punch",
-   "title": "*امین باقری*\n==کیه؟!==",
+   "title": "*امین*\n==کیه؟!==",
    "min": 1.9,
    "fx": "slam",
    "tfont": "jomhuria",
    "size": 165,
    "times": [
     0.193,
-    1.429
+    0.847
    ],
    "land": 0.243,
-   "dur": 2.78
+   "dur": 2.2
   },
   {
    "type": "words",
@@ -55,20 +55,20 @@
     0.3,
     0.955,
     2.627,
-    3.9,
+    3.936,
     4.591,
     4.882,
-    6.409,
-    8.045,
-    8.991,
-    9.318
+    6.555,
+    8.336,
+    9.355,
+    9.682
    ],
    "itemAt": [
     2.277,
-    6.059,
-    7.695
+    6.205,
+    7.986
    ],
-   "dur": 10.45
+   "dur": 10.81
   },
   {
    "type": "cta",
@@ -98,20 +98,20 @@
  ],
  "voices": [
   {
-   "gen": "QTRQAuCwTNGTmLlbYKfp",
+   "gen": "Rl5xIUbBfyCqlfeMXfrS",
    "delay_ms": 120
   },
   {
    "gen": "lotOy1WDhzqVEbrdR4il",
-   "delay_ms": 3080
+   "delay_ms": 2500
   },
   {
-   "gen": "Ajuc3eIPhURe1QArtZK6",
-   "delay_ms": 9020
+   "gen": "QxF5W73SwbJNHk3jotnI",
+   "delay_ms": 8440
   },
   {
    "gen": "hAtRhz0TAR3jPtoVRaEk",
-   "delay_ms": 19470
+   "delay_ms": 19250
   }
  ]
 }
