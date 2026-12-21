@@ -90,6 +90,7 @@ Rejected after testing (broken پ/چ/ژ/گ, ه or ؤ, or digits): Rakkas, Aref R
   NEVER «تماس بگیرید» (the number is WhatsApp-only). On screen: cta scene with `title` = «برای *مشاوره*\nبه ==دایرکت==», `sub` = «_یا شماره واتساپ زیر_ *پیام بدید*»,
   `wa` = "+971 48 98 14 98", `waNum` = "" (engine4 draws a green WhatsApp pill). The link is the one in the
   Instagram bio. Text in a video is not clickable; a clickable story link sticker must be added by Amin in the app.
+- DUBAI in TTS (Amin, Dec 21 2026, standing): always write «دُبِی» (kasra on ب), never «دُبَی» or «دُبی».
 - RAK in TTS: write «رَأسُ‌الخَیمه» (NOT «رَأس‌الخِیمه» — the kasra made it «خی‌مه», wrong). Never say/write «خلیج فارس»; always «دریا».
 - Amin on screen: never stunts that cost dignity (no flips/somersaults/jumping in the air); expression serious and dignified with a
   gentle closed-mouth smile (no open-mouth laughing, no teeth). Put these in the Kling prompt + negative prompt every time.

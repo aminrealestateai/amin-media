@@ -479,22 +479,22 @@
   "date": "2026-12-21",
   "kind": "story",
   "story": "Amin himself",
-  "story_hook": "«امین باقری کیه؟!» (question to the viewer, new)",
+  "story_hook": "«امین کیه؟!» (question to the viewer, new; v2 per Amin: first name only)",
   "story_angle": "Amin intro in his own wording: top seller of Empire City and the UAE over consecutive years; expertise RAK (Marjan & Mina), Dubai, Abu Dhabi (Yas)",
   "story_theme": "emerald/downtown",
   "story_music": "epic cinematic solo violin + strings + Persian tar accents + taiko/frame drums ~95 BPM (eleven_music_v2_5, gen EQcSt6mdGTordlFAIS9M)",
   "story_voice": "Aida qGncbnqZ2F51o1JHj2RD (third person; CTA = Dec 15 Aida take hAtRhz0TAR3jPtoVRaEk)",
   "outfit": null,
   "flow": "sKfmC5jRcqDOr5hvyveE",
-  "story_base_node": "IZwXLEybEGeSulEBjUF8",
-  "story_final_node": "DG08yOcB6OvtcMjDtBM1",
-  "story_comp_node": "n8SrOwATrL0bGo0J2NNJ",
-  "story_comp_gen": "iX7p3ie2AHOH0BJCZW1s",
-  "duration_s": 25.95,
+  "story_base_node": "yISJAYP6TEoO5rIUOgv1",
+  "story_final_node": "j3ZKfbmgJcTXQIi1nBrI",
+  "story_comp_node": "bid9EuXbOo8VIiAM4uO1",
+  "story_comp_gen": "Y5WnZlGFkEob4auwNPBU",
+  "duration_s": 25.73,
   "voice_gens": [
-   "QTRQAuCwTNGTmLlbYKfp",
+   "Rl5xIUbBfyCqlfeMXfrS",
    "lotOy1WDhzqVEbrdR4il",
-   "Ajuc3eIPhURe1QArtZK6",
+   "QxF5W73SwbJNHk3jotnI",
    "hAtRhz0TAR3jPtoVRaEk"
   ],
   "unused_voice_gens": [
@@ -502,6 +502,8 @@
   ],
   "caption_file": "pipeline/captions/2026-12-21-story.txt",
   "youtube_title": "امین باقری کیه؟! مشاور املاک فارسی‌زبان در امارات #Shorts",
-  "status": "preview sent, awaiting approval (story 21:00 Dubai)"
+  "status": "v2 preview sent, awaiting approval (story 21:00 Dubai)",
+  "version": 2,
+  "v1_replaced": "hook «امین باقری کیه؟!» (QTRQAuCwTNGTmLlbYKfp) and Dubai «دُبَی» (Ajuc3eIPhURe1QArtZK6) -> Amin wants «دُبِی» in TTS"
  }
 ]
