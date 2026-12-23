@@ -146,3 +146,8 @@ Right after each video is published, upload every final file of that session to 
 `google_drive_upload_file` (file = refreshed signed content_url, folder 1Y3I_Ib0FzXOPO1YtDxGcgn20ukbC5Ocr
 «Empire City – Reels & Stories»): final video, Kling clips, each voice line, music, start frames + b-roll images.
 Name: «<YYYY-MM-DD> <story|reel> <topic> - <what it is>». Report count + final-video link to Amin in Persian.
+
+## Facebook group, not a second Page (Amin, Dec 23 2026)
+- «سرمایه‌گذاری املاک امارات» is a Facebook GROUP managed by the Page «Amin Bagheri Dubai Real Estate». It is NOT a Page: do not look for it in Windsor, and do not tell Amin it is "not connected".
+- Only one Facebook Page exists for publishing: «Amin Bagheri Dubai Real Estate» (1506263319228086). The group gets the Page post through Share → Group in Chrome.
+- Dec 23: Page posts since Dec 16 are still unchecked against the group (no Chrome tools in the cloud run).
