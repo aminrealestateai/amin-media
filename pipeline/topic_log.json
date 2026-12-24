@@ -531,5 +531,54 @@
    "final_video": "https://drive.google.com/file/d/1UODGb6UgZC178d5PStOyHo6nUEujgkij/view"
   },
   "amin_feedback": "2026-12-21: asked why the story-as-reel was not published as a trial reel"
+ },
+ {
+  "date": "2026-12-24",
+  "kind": "reel",
+  "reel": "Sobha City",
+  "reel_hook": "«۲۴ ساعت تو این شهر؟!» (numbered question, new) + visual: Amin on a stone path in empty dunes, palms burst out of the sand and a green waterfront city assembles around him as he walks",
+  "reel_angle": "one day in Sobha City: morning 18-km wellness loop, noon par-3 golf (Greg Norman Golf Course Design), afternoon marina + 2-km promenade, night home by the water (facts: Zawya press release)",
+  "reel_theme": "gold/island",
+  "reel_music": "modern-classical build: felt piano, solo cello, staccato violins, handpan ~112 BPM (eleven_music_v2_5, gen pg8Hw92LEVNcoKUmH23o)",
+  "reel_voice": "Amin p205slPeGuTu0SVn06W5 (CTA = locked take fRgyD3ptbtBu64Ja8EQL)",
+  "reel_outfit": "warm camel-tan three-piece wool suit, white shirt, chocolate-brown silk tie, ivory pocket square, dark brown shoes, slim gold watch",
+  "voice_gens": [
+   "PBUwXL9FJXaCMeOpj3P7",
+   "Xw09uoIJYovJdSBrQZTH",
+   "sUxmVyXsczAP8zesooMM",
+   "DvoN4pyLQ06mOqWMTOKH",
+   "4lLachMxEy9ZiUYXue3d",
+   "0GtDyzce2xidRTZScVdW",
+   "fRgyD3ptbtBu64Ja8EQL"
+  ],
+  "broll_gens": [
+   "79zqzNhXU9mBCR2ZKO68",
+   "lPTRPTEvZwXCXFIa69Em",
+   "1FBD30PvHwyRIJp8cAME",
+   "apSZ0cnbaXe9xjN2n1SC",
+   "rOeKC65tURa7oAH4Fmce",
+   "A55D5XQO1A35ZEB15OFk"
+  ],
+  "start_frame_gens": [
+   "B8AhV1eDbNExSvvMlnWG",
+   "FXQY14IIuQ29NPkqefQn"
+  ],
+  "kling_gens": [
+   "XXBs5CfOE9iEc0d9W0Of",
+   "1DrTL3u93lfmk54eg61I"
+  ],
+  "flow": "WaXqMriy6CgeiXkVh2C1",
+  "overlay_node": "3AzHNTdtu4WkmmlDa5mJ",
+  "reel_final_node": "h9bEqIulpVvqzC7E2zW7",
+  "reel_comp_node": "ty96Dmg1EKfq0rLgzSrn",
+  "comp_gen": "0vnBfzkpK7MSnkNWhAWn",
+  "comp_session": "m8BswlXXUkyKdRtdIBSZ",
+  "duration_s": 33.7,
+  "reel_thumb_offset_ms": 0,
+  "caption_file": "pipeline/captions/2026-12-24-reel.txt",
+  "reel_caption": "۲۴ ساعت تو این شهر؟! 🌅 شبا سیتی ابوظبی\n\n🌳 صبح: مسیر سلامت ۱۸ کیلومتری بین درخت‌ها\n⛳️ ظهر: زمین گلف با طراحی گرگ نورمن\n⛵️ عصر: قدم زدن کنار مارینا و پرومناد ۲ کیلومتری\n🌙 شب: آرامش در خانه‌ای کنار آب\n📍 پروژه جدید شبا در منطقه الباهیه ابوظبی، نزدیک یاس آیلند\n\nبرای مشاوره به دایرکت یا شماره واتساپ زیر پیام بدید 📩\nواتساپ: ‎+97148981498‎\n(wa.me/97148981498، لینک در بیوی پیج)\n\nپروژه در حال توسعه است و تصاویر، شبیه‌سازی با هوش مصنوعی هستند. اطلاعات بر اساس اعلام سازنده است؛ قوانین/مبالغ ممکن است تغییر کند.\n\n#شبا_سیتی #ابوظبی #ملک_در_ابوظبی #سرمایه_گذاری_در_امارات #SobhaCity #AbuDhabiRealEstate #SobhaRealty #UAERealEstate",
+  "youtube_title": "۲۴ ساعت تو این شهر؟! یک روز در شبا سیتی ابوظبی #Shorts",
+  "status": "preview sent, waiting for Amin's approval; publish 19:30 Dubai",
+  "facebook_group": "pending: no Chrome tools in this run; Page posts since Dec 16 unchecked"
  }
 ]

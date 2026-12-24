@@ -151,3 +151,9 @@ Name: «<YYYY-MM-DD> <story|reel> <topic> - <what it is>». Report count + final
 - «سرمایه‌گذاری املاک امارات» is a Facebook GROUP managed by the Page «Amin Bagheri Dubai Real Estate». It is NOT a Page: do not look for it in Windsor, and do not tell Amin it is "not connected".
 - Only one Facebook Page exists for publishing: «Amin Bagheri Dubai Real Estate» (1506263319228086). The group gets the Page post through Share → Group in Chrome.
 - Dec 23: Page posts since Dec 16 are still unchecked against the group (no Chrome tools in the cloud run).
+
+## Tips (Dec 24 2026)
+- Generated images CAN be viewed with creative_get_generations. For video frames: write a contact sheet jpg in the sandbox, run it through an image-transform node (model_parameters {"base_hidden": false}, free) and view that generation. Check faces (closed mouth) and that the CTA text does not cover the chin.
+- CTA with Amin: use a separate 7 s Kling shot whose start frame has his head in the upper third, no gesture (gestures make him grin).
+- Abu Dhabi b-roll prompts: always say flat horizon, no mountains.
+- Sandbox: caption overlay needs size large and its own run (180 s limit).

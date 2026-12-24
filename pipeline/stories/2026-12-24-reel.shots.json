@@ -1,0 +1,100 @@
+{
+ "overlay_node": "3AzHNTdtu4WkmmlDa5mJ",
+ "note": "Kling A 15 s (dunes turn into green waterfront city) ss 0-8.07 for punch/hook; Kling B 7 s (night, closed-mouth) for CTA, ss 0.25-5.6 slowed x1.215; AI b-roll morning/noon/afternoon/night",
+ "extra_sfx": [
+  [
+   0.0,
+   "impact",
+   0.7
+  ],
+  [
+   0.05,
+   "whoosh",
+   0.6
+  ],
+  [
+   2.6,
+   "riser",
+   0.35
+  ],
+  [
+   26.6,
+   "riser",
+   0.35
+  ]
+ ],
+ "shots": [
+  {
+   "src": {
+    "node_id": "CCLch6oXF4ho2EO0jmIz"
+   },
+   "kind": "video",
+   "dur": 8.07,
+   "ss": 0,
+   "xf": "zoomin"
+  },
+  {
+   "src": {
+    "node_id": "01JyFMAz5xTqFZ8YBTBM"
+   },
+   "kind": "image",
+   "dur": 2.35,
+   "move": "in",
+   "xf": "slideleft"
+  },
+  {
+   "src": {
+    "node_id": "b6K9JEjwCLhWRBtAGDAo"
+   },
+   "kind": "image",
+   "dur": 2.5,
+   "move": "R",
+   "xf": "circleopen"
+  },
+  {
+   "src": {
+    "node_id": "TvLQG0dwZmiEiK6dZorQ"
+   },
+   "kind": "image",
+   "dur": 2.4,
+   "move": "in",
+   "xf": "slideright"
+  },
+  {
+   "src": {
+    "node_id": "9EMd7mxuVl80sgUDvaSZ"
+   },
+   "kind": "image",
+   "dur": 2.52,
+   "move": "out",
+   "xf": "zoomin"
+  },
+  {
+   "src": {
+    "node_id": "0BQM9c4KNghV0wOEITS2"
+   },
+   "kind": "image",
+   "dur": 4.85,
+   "move": "L",
+   "xf": "fadeblack"
+  },
+  {
+   "src": {
+    "node_id": "hKJFxb4KmET7BUJaspaU"
+   },
+   "kind": "image",
+   "dur": 4.63,
+   "move": "in",
+   "xf": "fadewhite"
+  },
+  {
+   "src": {
+    "node_id": "rl18DiZfrBpOAHORxE84"
+   },
+   "kind": "video",
+   "dur": 6.38,
+   "ss": 0.25,
+   "speed": 0.823
+  }
+ ]
+}
