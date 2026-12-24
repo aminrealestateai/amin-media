@@ -1,0 +1,166 @@
+{
+ "date": "2026-12-24",
+ "kind": "reel",
+ "topic": "شُبا سیتی – ۲۴ ساعت در این شهر",
+ "theme": "gold",
+ "scene": "island",
+ "outfit": "warm camel-tan three-piece wool suit, crisp white shirt, chocolate-brown silk tie, ivory silk pocket square, dark brown leather shoes, slim gold watch",
+ "scenes": [
+  {
+   "type": "punch",
+   "title": "*۲۴ ساعت*\nتو این شهر؟!",
+   "size": 158,
+   "y": 1270,
+   "tfont": "jomhuria",
+   "min": 2.2,
+   "fx": "slam",
+   "times": [
+    0.193,
+    1.72,
+    1.865,
+    2.156
+   ],
+   "land": 0.243,
+   "dur": 3.22
+  },
+  {
+   "type": "hook",
+   "title": "*شبا سیتی*",
+   "sub": "_پروژه جدید شبا در_ ==ابوظبی==",
+   "fx": "zoom",
+   "y": 1300,
+   "tfont": "messiri",
+   "size": 116,
+   "cam": "pushin",
+   "times": [
+    0.3,
+    1.536,
+    3.536
+   ],
+   "dur": 4.85
+  },
+  {
+   "type": "words",
+   "text": "*صبح:* ==۱۸ کیلومتر==\nمسیر سلامت _بین_ ~~درخت‌ها~~",
+   "fx": "rise",
+   "y": 1320,
+   "size": 86,
+   "tfont": "lalezar",
+   "cam": "panL",
+   "times": [
+    0.3,
+    1.209,
+    2.045,
+    2.409,
+    3.282,
+    3.573
+   ],
+   "dur": 4.85
+  },
+  {
+   "type": "words",
+   "text": "*ظهر:* زمین ==گلف==\n_با طراحی_ *گرگ نورمن*",
+   "fx": "fly",
+   "y": 1320,
+   "size": 92,
+   "tfont": "changa",
+   "cam": "orbit",
+   "times": [
+    0.3,
+    1.318,
+    1.755,
+    2.482,
+    3.355
+   ],
+   "dur": 4.92
+  },
+  {
+   "type": "words",
+   "text": "*عصر:* قدم زدن\nکنار ==مارینا== _روبه‌روی آب_",
+   "fx": "wipe",
+   "y": 1320,
+   "size": 88,
+   "tfont": "messiri",
+   "cam": "panR",
+   "times": [
+    0.3,
+    1.282,
+    1.573,
+    1.9,
+    2.445,
+    3.209
+   ],
+   "dur": 4.85
+  },
+  {
+   "type": "words",
+   "text": "*شب:* ~~آرامش~~\n_در خانه‌ای_ ==کنار آب==",
+   "fx": "blur",
+   "y": 1300,
+   "size": 98,
+   "tfont": "lalezar",
+   "cam": "pullout",
+   "times": [
+    0.3,
+    1.173,
+    2.336,
+    3.209
+   ],
+   "dur": 4.63
+  },
+  {
+   "type": "cta",
+   "title": "برای *مشاوره*\nبه ==دایرکت==",
+   "sub": "_یا شماره واتساپ زیر_ *پیام بدید*",
+   "wa": "+971 48 98 14 98",
+   "waNum": "",
+   "fx": "zoom",
+   "y": 950,
+   "size": 96,
+   "tfont": "messiri",
+   "min": 3.6,
+   "subSize": 52,
+   "handleDy": 250,
+   "times": [
+    0.3,
+    0.664,
+    1.573,
+    1.755,
+    2.482,
+    4.082
+   ],
+   "handleAt": 4.432,
+   "dur": 6.38
+  }
+ ],
+ "voices": [
+  {
+   "gen": "PBUwXL9FJXaCMeOpj3P7",
+   "delay_ms": 120
+  },
+  {
+   "gen": "Xw09uoIJYovJdSBrQZTH",
+   "delay_ms": 3520
+  },
+  {
+   "gen": "sUxmVyXsczAP8zesooMM",
+   "delay_ms": 8370
+  },
+  {
+   "gen": "DvoN4pyLQ06mOqWMTOKH",
+   "delay_ms": 13220
+  },
+  {
+   "gen": "4lLachMxEy9ZiUYXue3d",
+   "delay_ms": 18140
+  },
+  {
+   "gen": "0GtDyzce2xidRTZScVdW",
+   "delay_ms": 22990
+  },
+  {
+   "gen": "fRgyD3ptbtBu64Ja8EQL",
+   "delay_ms": 27620
+  }
+ ]
+}
