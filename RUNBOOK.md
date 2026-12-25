@@ -175,3 +175,8 @@ the input, so it cannot catch this. Rules:
 After every 3 videos WITH Amin's image (kind "reel"), 1 animated video WITHOUT his image (kind "story", style of the Dec 25 story).
 Count the "reel" entries after the last "story" entry in topic_log.json: fewer than 3 → reel; 3 → story.
 Starting point: Dec 25 story → the next three new clips are reels with Amin, then one animated.
+
+## Wynn wording (checked Dec 25 2026, agreed with Amin)
+- OK: «اولین و تنها کازینوی امارات» (only land-based licence; re-check before reuse) and «اولین ریزورت یکپارچه کازینویی در خاورمیانه».
+- NOT true, never use: «تنها کازینوی خاورمیانه» (Casino du Liban, since 1959) and «بزرگ‌ترین هتل کازینوی دنیا» (Wynn ~225k sq ft gaming; WinStar 600k, Venetian Macao 546k).
+- engine4 image scene: add `img` (repo path), `imgZoom`, `imgFocus` to a `words` scene; best Wynn picture: assets/marjan-real/r3.jpg (official render).

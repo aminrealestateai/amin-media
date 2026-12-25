@@ -596,24 +596,30 @@
    "fr0O408eMW78Mb0ysAws",
    "Z6BcD7J8FADNj0K6FT0U",
    "lVriu2iCqnZVo63UFqym",
-   "xwdSgQwKEPVTk93byPPO",
+   "abtCHBblkcgZIGDpoeNH",
+   "Ib6BrgH5YLOlzuxKV6l2",
    "fRgyD3ptbtBu64Ja8EQL"
   ],
   "unused_voice_gens": [
    "GJPUw9GrYrRKSVHWcGm0 (1 h to Dubai airport, dropped for length)"
   ],
-  "story_base_node": "5fbJEGfE0DX0MjAvXVcu",
-  "story_final_node": "MziHHplr1uqmFwwUAmUn",
+  "story_base_node": "ETKgRQob5K2X3YvNlvG2",
+  "story_final_node": "vq78gdtF8dghvJz4FGdD",
   "story_comp_node": "QUYbu4JRxZTUmolaX614",
-  "story_comp_gen": "Z1cGLMl7ZifkkKkSNcTK",
-  "comp_session": "WDsRsGrFroJafpbK4sYD",
-  "duration_s": 23.64,
+  "story_comp_gen": "dovq8ccGIkq4y6A9JZBq",
+  "comp_session": "gp4eEk5EdXQsfOUIxMZh",
+  "duration_s": 32.65,
   "caption_file": "pipeline/captions/2026-12-25-story.txt",
   "youtube_title": "۲۳ کیلومتر کنار آب! جزیره مرجان، رأس‌الخیمه #Shorts",
-  "status": "v2 sent, waiting for Amin's approval; publish 21:00 Dubai (late approval: Mon Dec 28)",
+  "status": "v3 sent, waiting for Amin's approval; publish 21:00 Dubai (late approval: Mon Dec 28)",
   "facebook_group": "pending: no Chrome tools in this run; Page posts since Dec 16 unchecked",
-  "version": 2,
+  "version": 3,
   "wynn_fixed_voice_node": "v6SMNuahFLIpQvZ1Mzkp",
-  "v1_rejected": "Amin: «وین» was read with an «a» sound; v2 swaps only that word for the Dec 13 published take (w2uAldHTcWnUom8LLw5S 1.05-1.89 s), all else identical"
+  "v1_rejected": "Amin: «وین» was read with an «a» sound; v2 swaps only that word for the Dec 13 published take (w2uAldHTcWnUom8LLw5S 1.05-1.89 s), all else identical",
+  "marina_voice_node": "Vcd5C1WNZQar9UgTK0au",
+  "thumb_offset_ms": 19400,
+  "cover_file": "stories/2026-12-25-cover.jpg",
+  "cover_rule": "Amin: IG reel cover = the real Wynn casino slide with all its text (thumb_offset 19400); YouTube via set thumbnail if accepted; FB create_reel has no cover option",
+  "v3_changes": "Amin: new Wynn photo scene before the marina scene, «سپتامبر ۲۰۲۷», timing note removed. Agreed wording (two false claims dropped with his consent): «اولین و تنها کازینوی امارات، و اولین ریزورت یکپارچه کازینویی در خاورمیانه، در راه است!»"
  }
 ]
