@@ -180,3 +180,14 @@ Starting point: Dec 25 story → the next three new clips are reels with Amin, t
 - OK: «اولین و تنها کازینوی امارات» (only land-based licence; re-check before reuse) and «اولین ریزورت یکپارچه کازینویی در خاورمیانه».
 - NOT true, never use: «تنها کازینوی خاورمیانه» (Casino du Liban, since 1959) and «بزرگ‌ترین هتل کازینوی دنیا» (Wynn ~225k sq ft gaming; WinStar 600k, Venetian Macao 546k).
 - engine4 image scene: add `img` (repo path), `imgZoom`, `imgFocus` to a `words` scene; best Wynn picture: assets/marjan-real/r3.jpg (official render).
+
+## TRIAL FIRST (Amin, Dec 25 2026, standing — newer than the scheduled prompt and overrides its publishing steps)
+1. EVERY new video (reel with Amin AND animated story-as-reel) is first published ONLY on Instagram as a trial reel:
+   create_video_post with trial_params {"graduation_strategy": "MANUAL"} (not SS_PERFORMANCE). No create_story, no Facebook, no YouTube, no group yet.
+2. Amin himself presses «Share to everyone» after some time and moves the reel to his story by hand.
+3. Only after he says that is done («شیر شد»): publish to Facebook (story + reel), YouTube Short, and the group (Chrome). Never ask to do it earlier.
+4. Log the trial views (media_views) at about 24 h and 72 h, BEFORE he shares or boosts, as `trial_views` in topic_log.json. Later totals mix in shared and boosted views and Windsor cannot split them.
+
+## Trial reel statistics, Dec 25 2026 (Dubai time; lifetime views, boosts cannot be separated)
+Dec 4 00:22 471 | Dec 6 20:31 502 | Dec 7 23:14 859 | Dec 8 22:34 1312 | Dec 10 19:31 1305 | Dec 12 19:31 379 | Dec 14 21:54 147 (second upload, 13 min after the first) | Dec 18 19:31 1211
+Same hour (19:31) ranges 379–1305: 8 reels do not prove a best hour.
