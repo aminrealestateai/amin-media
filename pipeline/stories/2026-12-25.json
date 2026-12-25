@@ -27,7 +27,7 @@
    "type": "words",
    "text": "*جزیره مرجان*\n==۴ جزیره==\n_در_ *رأس‌الخیمه*",
    "fx": "fly",
-   "cam": "panL",
+   "cam": "pullout",
    "tfont": "messiri",
    "size": 110,
    "y": 600,
