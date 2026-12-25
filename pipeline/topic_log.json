@@ -580,5 +580,37 @@
   "youtube_title": "۲۴ ساعت تو این شهر؟! یک روز در شبا سیتی ابوظبی #Shorts",
   "status": "preview sent, waiting for Amin's approval; publish 19:30 Dubai",
   "facebook_group": "pending: no Chrome tools in this run; Page posts since Dec 16 unchecked"
+ },
+ {
+  "date": "2026-12-25",
+  "kind": "story",
+  "story": "Al Marjan Island",
+  "story_hook": "«۲۳ کیلومتر کنار آب!» (number pattern-interrupt, new)",
+  "story_angle": "Marjan in numbers: 23 km waterfront, 4 islands, ~8 km (7.8) beach, Wynn Marina (98 berths) planned 2027 (marjan.ae; Gulf News Oct 2026)",
+  "story_theme": "sunset/island",
+  "story_music": "nu-flamenco Spanish guitar, accordion, cajon ~108 BPM (eleven_music_v2_5, gen hvoP9YnzC9EZBCulY2EE)",
+  "story_voice": "Amin p205slPeGuTu0SVn06W5 (CTA = locked take fRgyD3ptbtBu64Ja8EQL)",
+  "outfit": null,
+  "flow": "9evNBUVhw5oDbXYgYF3D",
+  "voice_gens": [
+   "fr0O408eMW78Mb0ysAws",
+   "Z6BcD7J8FADNj0K6FT0U",
+   "lVriu2iCqnZVo63UFqym",
+   "xwdSgQwKEPVTk93byPPO",
+   "fRgyD3ptbtBu64Ja8EQL"
+  ],
+  "unused_voice_gens": [
+   "GJPUw9GrYrRKSVHWcGm0 (1 h to Dubai airport, dropped for length)"
+  ],
+  "story_base_node": "5fbJEGfE0DX0MjAvXVcu",
+  "story_final_node": "Alhn6UKZZHx1r573tArd",
+  "story_comp_node": "QUYbu4JRxZTUmolaX614",
+  "story_comp_gen": "jndPQc3ffvxGdZmx2a46",
+  "comp_session": "ZyDjAhEffxF1cylVTFE8",
+  "duration_s": 23.64,
+  "caption_file": "pipeline/captions/2026-12-25-story.txt",
+  "youtube_title": "۲۳ کیلومتر کنار آب! جزیره مرجان، رأس‌الخیمه #Shorts",
+  "status": "preview sent, waiting for Amin's approval; publish 21:00 Dubai (if approval is late: next allowed day Mon Dec 28)",
+  "facebook_group": "pending: no Chrome tools in this run; Page posts since Dec 16 unchecked"
  }
 ]
