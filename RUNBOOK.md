@@ -1,3 +1,7 @@
+# !! Monday Dec 28 2026: make NO new video (Amin, Dec 25)
+That day's video is the already approved Sobha City reel (topic_log entry dated 2026-12-28, made Dec 24). It is scheduled for 19:30 by another
+session: do not publish it again and send no new-video preview. It counts as video 1 of 3 with Amin's image; Dec 29 and Dec 31 are reels, Jan 1 is animated.
+
 # Daily Instagram story – runbook (@amin.empire.city)
 
 Owner: Amin (Persian speaker). ALWAYS reply to him ONLY in Persian — every message, including final summaries (his permanent rule, Dec 8 2026). Brokerage: Empire City Real Estate L.L.C.
