@@ -1,0 +1,260 @@
+[
+ {
+  "gen": "fr0O408eMW78Mb0ysAws",
+  "duration": 2.72,
+  "words": [
+   {
+    "text": "[excited]",
+    "type": "word",
+    "start": 0,
+    "end": 0.067
+   },
+   {
+    "text": "بیست‌وسه",
+    "type": "word",
+    "start": 0.08,
+    "end": 0.64
+   },
+   {
+    "text": "کیلومِتر،",
+    "type": "word",
+    "start": 0.8,
+    "end": 1.52
+   },
+   {
+    "text": "کِنارِ",
+    "type": "word",
+    "start": 1.6,
+    "end": 2.08
+   },
+   {
+    "text": "آب!",
+    "type": "word",
+    "start": 2.16,
+    "end": 2.8
+   }
+  ]
+ },
+ {
+  "gen": "Z6BcD7J8FADNj0K6FT0U",
+  "duration": 4.24,
+  "words": [
+   {
+    "text": "جَزیره‌یِ",
+    "type": "word",
+    "start": 0,
+    "end": 0.64
+   },
+   {
+    "text": "مَرجان،",
+    "type": "word",
+    "start": 0.8,
+    "end": 1.84
+   },
+   {
+    "text": "چَهار",
+    "type": "word",
+    "start": 1.92,
+    "end": 2.24
+   },
+   {
+    "text": "جَزیره",
+    "type": "word",
+    "start": 2.32,
+    "end": 2.88
+   },
+   {
+    "text": "دَر",
+    "type": "word",
+    "start": 2.96,
+    "end": 3.12
+   },
+   {
+    "text": "رَأسُ‌الخَیمه.",
+    "type": "word",
+    "start": 3.2,
+    "end": 4.32
+   }
+  ]
+ },
+ {
+  "gen": "lVriu2iCqnZVo63UFqym",
+  "duration": 3.2,
+  "words": [
+   {
+    "text": "نَزدیکِ",
+    "type": "word",
+    "start": 0,
+    "end": 0.56
+   },
+   {
+    "text": "هَشت",
+    "type": "word",
+    "start": 0.64,
+    "end": 0.96
+   },
+   {
+    "text": "کیلومِتر،",
+    "type": "word",
+    "start": 1.04,
+    "end": 1.92
+   },
+   {
+    "text": "ساحِلِ",
+    "type": "word",
+    "start": 2.08,
+    "end": 2.56
+   },
+   {
+    "text": "شِنی.",
+    "type": "word",
+    "start": 2.6,
+    "end": 3.28
+   }
+  ]
+ },
+ {
+  "gen": "xwdSgQwKEPVTk93byPPO",
+  "duration": 5.2,
+  "words": [
+   {
+    "text": "وَ",
+    "type": "word",
+    "start": 0,
+    "end": 0.24
+   },
+   {
+    "text": "مارینایِ",
+    "type": "word",
+    "start": 0.36,
+    "end": 0.8
+   },
+   {
+    "text": "ریزورتِ",
+    "type": "word",
+    "start": 0.88,
+    "end": 1.36
+   },
+   {
+    "text": "وین،",
+    "type": "word",
+    "start": 1.52,
+    "end": 2.24
+   },
+   {
+    "text": "بَرنامه‌ریزی‌شُده",
+    "type": "word",
+    "start": 2.267,
+    "end": 3.28
+   },
+   {
+    "text": "بَرایِ",
+    "type": "word",
+    "start": 3.32,
+    "end": 3.76
+   },
+   {
+    "text": "دو",
+    "type": "word",
+    "start": 3.8,
+    "end": 3.84
+   },
+   {
+    "text": "هِزار",
+    "type": "word",
+    "start": 3.92,
+    "end": 4.16
+   },
+   {
+    "text": "و",
+    "type": "word",
+    "start": 4.24,
+    "end": 4.28
+   },
+   {
+    "text": "بیست",
+    "type": "word",
+    "start": 4.32,
+    "end": 4.48
+   },
+   {
+    "text": "و",
+    "type": "word",
+    "start": 4.52,
+    "end": 4.56
+   },
+   {
+    "text": "هَفت.",
+    "type": "word",
+    "start": 4.64,
+    "end": 5.28
+   }
+  ]
+ },
+ {
+  "gen": "fRgyD3ptbtBu64Ja8EQL",
+  "duration": 5.04,
+  "words": [
+   {
+    "text": "بَرای",
+    "start": 0,
+    "end": 0.32,
+    "type": "word"
+   },
+   {
+    "text": "مُشاوِره،",
+    "start": 0.4,
+    "end": 1.36,
+    "type": "word"
+   },
+   {
+    "text": "بِ",
+    "start": 1.4,
+    "end": 1.52,
+    "type": "word"
+   },
+   {
+    "text": "دایرِکت",
+    "start": 1.6,
+    "end": 2.24,
+    "type": "word"
+   },
+   {
+    "text": "یا",
+    "start": 2.4,
+    "end": 2.64,
+    "type": "word"
+   },
+   {
+    "text": "شُمارِهٔ",
+    "start": 2.72,
+    "end": 3.2,
+    "type": "word"
+   },
+   {
+    "text": "واتساپِ",
+    "start": 3.28,
+    "end": 3.84,
+    "type": "word"
+   },
+   {
+    "text": "زیرْ",
+    "start": 3.92,
+    "end": 4.12,
+    "type": "word"
+   },
+   {
+    "text": "پَیام",
+    "start": 4.16,
+    "end": 4.48,
+    "type": "word"
+   },
+   {
+    "text": "بِدید.",
+    "start": 4.52,
+    "end": 5.12,
+    "type": "word"
+   }
+  ]
+ }
+]

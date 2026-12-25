@@ -1,0 +1,132 @@
+{
+ "date": "2026-12-25",
+ "kind": "story",
+ "version": 1,
+ "topic": "جزیره مرجان – ۲۳ کیلومتر کنار آب",
+ "voice": "p205slPeGuTu0SVn06W5 (Amin)",
+ "theme": "sunset",
+ "scene": "island",
+ "music": "nu-flamenco guitar, accordion, cajon",
+ "scenes": [
+  {
+   "type": "punch",
+   "title": "*۲۳*\n*کیلومتر*\n==کنار آب!==",
+   "min": 1.9,
+   "fx": "slam",
+   "tfont": "jomhuria",
+   "size": 150,
+   "times": [
+    0.193,
+    0.847,
+    1.575
+   ],
+   "land": 0.243,
+   "dur": 3.14
+  },
+  {
+   "type": "words",
+   "text": "*جزیره مرجان*\n==۴ جزیره==\n_در_ *رأس‌الخیمه*",
+   "fx": "fly",
+   "cam": "panL",
+   "tfont": "messiri",
+   "size": 110,
+   "y": 600,
+   "visual": "islands",
+   "mapY": 1210,
+   "islandAt": [
+    1.75,
+    2.05,
+    2.35,
+    2.65
+   ],
+   "times": [
+    0.3,
+    2.045,
+    2.991,
+    3.209
+   ],
+   "dur": 4.7
+  },
+  {
+   "type": "words",
+   "text": "_نزدیک_ *۸* کیلومتر\n==ساحل شنی==",
+   "fx": "drop",
+   "cam": "pushin",
+   "tfont": "lalezar",
+   "size": 150,
+   "y": 720,
+   "times": [
+    0.3,
+    0.882,
+    1.245,
+    2.191
+   ],
+   "dur": 3.76
+  },
+  {
+   "type": "words",
+   "text": "*مارینای*\nریزورت ==وین==\n_برنامه‌ریزی‌شده برای_ *۲۰۲۷*\n_زمان‌بندی ممکن است تغییر کند_",
+   "fx": "wipe",
+   "cam": "tiltUp",
+   "tfont": "changa",
+   "size": 112,
+   "y": 740,
+   "times": [
+    0.627,
+    1.1,
+    1.682,
+    2.361,
+    3.755,
+    3.918
+   ],
+   "dur": 5.58
+  },
+  {
+   "type": "cta",
+   "title": "برای *مشاوره*\nبه ==دایرکت==",
+   "sub": "_یا شماره واتساپ زیر_ *پیام بدید*",
+   "wa": "+971 48 98 14 98",
+   "waNum": "",
+   "fx": "pop",
+   "cam": "orbit",
+   "tfont": "messiri",
+   "min": 3.6,
+   "y": 760,
+   "size": 120,
+   "subSize": 52,
+   "handleDy": 250,
+   "times": [
+    0.3,
+    0.664,
+    1.573,
+    1.755,
+    2.482,
+    4.082
+   ],
+   "handleAt": 4.432,
+   "dur": 6.38
+  }
+ ],
+ "voices": [
+  {
+   "gen": "fr0O408eMW78Mb0ysAws",
+   "delay_ms": 120
+  },
+  {
+   "gen": "Z6BcD7J8FADNj0K6FT0U",
+   "delay_ms": 3440
+  },
+  {
+   "gen": "lVriu2iCqnZVo63UFqym",
+   "delay_ms": 8140
+  },
+  {
+   "gen": "xwdSgQwKEPVTk93byPPO",
+   "delay_ms": 11900
+  },
+  {
+   "gen": "fRgyD3ptbtBu64Ja8EQL",
+   "delay_ms": 17480
+  }
+ ]
+}
