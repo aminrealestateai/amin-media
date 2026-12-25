@@ -157,3 +157,21 @@ Name: «<YYYY-MM-DD> <story|reel> <topic> - <what it is>». Report count + final
 - CTA with Amin: use a separate 7 s Kling shot whose start frame has his head in the upper third, no gesture (gestures make him grin).
 - Abu Dhabi b-roll prompts: always say flat horizon, no mountains.
 - Sandbox: caption overlay needs size large and its own run (180 s limit).
+
+
+## Pronunciation lock (Amin, Dec 25 2026, standing)
+Amin rejected the Dec 25 story because «وین» was read with an «a» sound, although the text was spelled as in earlier videos
+(Dec 13, Dec 18). The same spelling can be read differently on each generation, and the word list returned by the TTS only repeats
+the input, so it cannot catch this. Rules:
+1. Full diacritics on EVERY word; no bare words. Locked spellings: «شُبا» · «رَأسُ‌الخَیمه» · «دُبِی» · «مِلک» · «می‌پُرسَن».
+2. Reuse approved recordings instead of generating the word again (no speech cost, no risk):
+   - CTA, Amin: gen fRgyD3ptbtBu64Ja8EQL · CTA, Aida: gen hAtRhz0TAR3jPtoVRaEk
+   - Wynn, Amin's voice, «اِفتِتاحِ ریزورتِ وین، بَرنامه‌ریزی‌شُده بَرایِ ۲۰۲۷»: gen w2uAldHTcWnUom8LLw5S (published Dec 13).
+     Only the word «وین،» = 1.05–1.89 s of that file (starts in the silence of the «ت» in «ریزورتِ», ends in silence).
+3. To swap one word: cut both files at silent points, 10 ms crossfade, keep the line's length, remix. Example: Dec 25 story v2.
+4. A fix changes only the wrong word; never regenerate the whole video.
+
+## Mix of videos (Amin, Dec 25 2026, standing — replaces the story/reel alternation)
+After every 3 videos WITH Amin's image (kind "reel"), 1 animated video WITHOUT his image (kind "story", style of the Dec 25 story).
+Count the "reel" entries after the last "story" entry in topic_log.json: fewer than 3 → reel; 3 → story.
+Starting point: Dec 25 story → the next three new clips are reels with Amin, then one animated.
