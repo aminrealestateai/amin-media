@@ -191,3 +191,6 @@ Starting point: Dec 25 story → the next three new clips are reels with Amin, t
 ## Trial reel statistics, Dec 25 2026 (Dubai time; lifetime views, boosts cannot be separated)
 Dec 4 00:22 471 | Dec 6 20:31 502 | Dec 7 23:14 859 | Dec 8 22:34 1312 | Dec 10 19:31 1305 | Dec 12 19:31 379 | Dec 14 21:54 147 (second upload, 13 min after the first) | Dec 18 19:31 1211
 Same hour (19:31) ranges 379–1305: 8 reels do not prove a best hour.
+
+## Publish time (Amin, Dec 25 2026, standing from Monday Dec 28; replaces reel 19:30 / story 21:00)
+Every new video, both kinds, goes out at 19:30 Asia/Dubai as a MANUAL trial reel.
