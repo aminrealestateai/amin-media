@@ -198,3 +198,9 @@ Same hour (19:31) ranges 379–1305: 8 reels do not prove a best hour.
 
 ## Publish time (Amin, Dec 25 2026, standing from Monday Dec 28; replaces reel 19:30 / story 21:00)
 Every new video, both kinds, goes out at 19:30 Asia/Dubai as a MANUAL trial reel.
+
+## After Amin shares a trial reel (Amin, Dec 25 2026, standing)
+He does NOT have to write «شیر شد». The first time Chrome is open after he has pressed «Share to everyone» and put the reel on his story, check it
+in Chrome and publish to Facebook, YouTube and the group automatically. This is done by the hourly Chrome task (once Amin has saved its new text on his
+laptop); entries wait in topic_log.json with "after_share": "pending" → "done". Set "after_share": "pending" on every new entry.
+If he does write «شیر شد», publish at once to Facebook and YouTube without Chrome. Never press «Share to everyone» for him.
