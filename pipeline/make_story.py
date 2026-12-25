@@ -7,11 +7,14 @@ HERE=os.path.dirname(os.path.abspath(__file__))
 spec=json.load(open(sys.argv[1])); out=sys.argv[2]; stills='--stills' in sys.argv; silent='--silent' in sys.argv
 tmp=tempfile.mkdtemp()
 shutil.copy(os.path.join(HERE,(spec.get('engine') or 'engine4.html')),os.path.join(tmp,'engine.html')); shutil.copytree(os.path.join(HERE,'fonts'),os.path.join(tmp,'fonts'))
+import base64
+for s in spec['scenes']:
+    if s.get('img'): s['img']='data:image/jpeg;base64,'+base64.b64encode(open(os.path.join(HERE,'..',s['img']),'rb').read()).decode()
 open(os.path.join(tmp,'scenes.js'),'w').write('window.META='+json.dumps({k:spec.get(k) for k in ('theme','scene')})+';window.SCENES='+json.dumps(spec['scenes'],ensure_ascii=False)+';')
 D=sum(s['dur'] for s in spec['scenes']); hit=D-spec['scenes'][-1]['dur']
 with sync_playwright() as p:
     b=p.chromium.launch(); pg=b.new_page(viewport={'width':1080,'height':1920})
-    pg.goto('file://'+tmp+'/engine.html'); pg.evaluate("Promise.all([document.fonts.load('80px Lalezar','سلام'),document.fonts.load('600 60px Vazirmatn','سلام'),document.fonts.load('80px Jomhuria','سلام'),document.fonts.load('80px Nastaliq','سلام'),document.fonts.load('700 80px Markazi','سلام'),document.fonts.load('80px Messiri','سلام'),document.fonts.load('80px Changa','سلام')])"); pg.wait_for_timeout(300); assert pg.evaluate("document.fonts.check('80px Lalezar','سلام')"); cv=pg.locator('#c')
+    pg.goto('file://'+tmp+'/engine.html'); pg.evaluate("Promise.all([document.fonts.load('80px Lalezar','سلام'),document.fonts.load('600 60px Vazirmatn','سلام'),document.fonts.load('80px Jomhuria','سلام'),document.fonts.load('80px Nastaliq','سلام'),document.fonts.load('700 80px Markazi','سلام'),document.fonts.load('80px Messiri','سلام'),document.fonts.load('80px Changa','سلام')])"); pg.wait_for_timeout(300); assert pg.evaluate("document.fonts.check('80px Lalezar','سلام')"); cv=pg.locator('#c'); pg.evaluate('imgsReady()')
     evs=pg.evaluate('collectEvents()'); json.dump(evs,open(out+'.sfx.json','w')); print('events',len(evs))
     if stills:
         acc=0

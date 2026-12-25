@@ -114,8 +114,104 @@
   ]
  },
  {
-  "gen": "xwdSgQwKEPVTk93byPPO",
-  "duration": 5.2,
+  "gen": "abtCHBblkcgZIGDpoeNH",
+  "duration": 8.32,
+  "words": [
+   {
+    "text": "اَوَّلین",
+    "type": "word",
+    "start": 0,
+    "end": 0.58
+   },
+   {
+    "text": "وَ",
+    "type": "word",
+    "start": 0.64,
+    "end": 0.8
+   },
+   {
+    "text": "تَنها",
+    "type": "word",
+    "start": 0.88,
+    "end": 1.28
+   },
+   {
+    "text": "کازینویِ",
+    "type": "word",
+    "start": 1.36,
+    "end": 1.96
+   },
+   {
+    "text": "اِمارات،",
+    "type": "word",
+    "start": 2,
+    "end": 2.96
+   },
+   {
+    "text": "وَ",
+    "type": "word",
+    "start": 3,
+    "end": 3.12
+   },
+   {
+    "text": "اَوَّلین",
+    "type": "word",
+    "start": 3.16,
+    "end": 3.6
+   },
+   {
+    "text": "ریزورتِ",
+    "type": "word",
+    "start": 3.64,
+    "end": 4.16
+   },
+   {
+    "text": "یِکپارچه‌یِ",
+    "type": "word",
+    "start": 4.24,
+    "end": 5.04
+   },
+   {
+    "text": "کازینویی",
+    "type": "word",
+    "start": 5.12,
+    "end": 5.68
+   },
+   {
+    "text": "دَر",
+    "type": "word",
+    "start": 5.76,
+    "end": 5.92
+   },
+   {
+    "text": "خاوَرِمیانه،",
+    "type": "word",
+    "start": 6,
+    "end": 7.12
+   },
+   {
+    "text": "دَر",
+    "type": "word",
+    "start": 7.2,
+    "end": 7.36
+   },
+   {
+    "text": "راه",
+    "type": "word",
+    "start": 7.44,
+    "end": 7.76
+   },
+   {
+    "text": "اَست!",
+    "type": "word",
+    "start": 7.8,
+    "end": 8.4
+   }
+  ]
+ },
+ {
+  "gen": "MARINA_SEPT(node Vcd5C1WNZQar9UgTK0au)",
+  "duration": 5.95,
   "words": [
    {
     "text": "وَ",
@@ -139,55 +235,61 @@
     "text": "وین،",
     "type": "word",
     "start": 1.52,
-    "end": 2.24
+    "end": 2.15
    },
    {
     "text": "بَرنامه‌ریزی‌شُده",
     "type": "word",
-    "start": 2.267,
-    "end": 3.28
+    "start": 2.19,
+    "end": 3.39
    },
    {
     "text": "بَرایِ",
     "type": "word",
-    "start": 3.32,
-    "end": 3.76
+    "start": 3.47,
+    "end": 3.87
+   },
+   {
+    "text": "سِپتامبرِ",
+    "type": "word",
+    "start": 3.95,
+    "end": 4.51
    },
    {
     "text": "دو",
     "type": "word",
-    "start": 3.8,
-    "end": 3.84
+    "start": 4.59,
+    "end": 4.67
    },
    {
     "text": "هِزار",
     "type": "word",
-    "start": 3.92,
-    "end": 4.16
+    "start": 4.75,
+    "end": 4.91
    },
    {
     "text": "و",
     "type": "word",
-    "start": 4.24,
-    "end": 4.28
+    "start": 4.99,
+    "end": 5.03
    },
    {
     "text": "بیست",
     "type": "word",
-    "start": 4.32,
-    "end": 4.48
+    "start": 5.07,
+    "end": 5.23
    },
    {
     "text": "و",
     "type": "word",
-    "start": 4.52,
-    "end": 4.56
+    "start": 5.283,
+    "end": 5.337
    },
    {
     "text": "هَفت.",
     "type": "word",
-    "start": 4.64,
-    "end": 5.28
+    "start": 5.39,
+    "end": 6.03
    }
   ]
  },

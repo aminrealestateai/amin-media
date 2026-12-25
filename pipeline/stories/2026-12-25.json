@@ -1,7 +1,7 @@
 {
  "date": "2026-12-25",
  "kind": "story",
- "version": 1,
+ "version": 3,
  "topic": "جزیره مرجان – ۲۳ کیلومتر کنار آب",
  "voice": "p205slPeGuTu0SVn06W5 (Amin)",
  "theme": "sunset",
@@ -65,7 +65,35 @@
   },
   {
    "type": "words",
-   "text": "*مارینای*\nریزورت ==وین==\n_برنامه‌ریزی‌شده برای_ *۲۰۲۷*\n_زمان‌بندی ممکن است تغییر کند_",
+   "text": "*اولین و تنها*\nکازینوی ==امارات==\n_اولین ریزورت یکپارچه کازینویی_\n_در_ *خاورمیانه*\n==در راه است!==",
+   "fx": "slam",
+   "cam": "pushin",
+   "tfont": "lalezar",
+   "size": 104,
+   "y": 1240,
+   "img": "assets/marjan-real/r3.jpg",
+   "imgZoom": [
+    1.0,
+    1.14
+   ],
+   "imgFocus": [
+    0.5,
+    0.3
+   ],
+   "times": [
+    0.3,
+    1.536,
+    2.118,
+    3.173,
+    5.536,
+    5.755,
+    6.845
+   ],
+   "dur": 8.41
+  },
+  {
+   "type": "words",
+   "text": "*مارینای*\nریزورت ==وین==\n_برنامه‌ریزی‌شده برای_\n*سپتامبر* *۲۰۲۷*",
    "fx": "wipe",
    "cam": "tiltUp",
    "tfont": "changa",
@@ -75,11 +103,11 @@
     0.627,
     1.1,
     1.682,
-    2.361,
-    3.755,
-    3.918
+    2.291,
+    3.891,
+    4.473
    ],
-   "dur": 5.58
+   "dur": 6.26
   },
   {
    "type": "cta",
@@ -121,12 +149,16 @@
    "delay_ms": 8140
   },
   {
-   "gen": "xwdSgQwKEPVTk93byPPO",
+   "gen": "abtCHBblkcgZIGDpoeNH",
    "delay_ms": 11900
   },
   {
+   "gen": "MARINA_SEPT(node Vcd5C1WNZQar9UgTK0au)",
+   "delay_ms": 20310
+  },
+  {
    "gen": "fRgyD3ptbtBu64Ja8EQL",
-   "delay_ms": 17480
+   "delay_ms": 26570
   }
  ]
 }
