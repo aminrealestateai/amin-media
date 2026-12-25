@@ -562,7 +562,7 @@
   "duration_s": 32.65,
   "caption_file": "pipeline/captions/2026-12-25-story.txt",
   "youtube_title": "۲۳ کیلومتر کنار آب! جزیره مرجان، رأس‌الخیمه #Shorts",
-  "status": "v3 APPROVED; 21:00 Dubai as MANUAL TRIAL reel on Instagram only (new rule Dec 25); other platforms after Amin shares it to everyone",
+  "status": "TRIAL reel live 2026-12-25 21:01 Dubai (MANUAL); waiting for Amin to share to everyone + story; then Facebook story + reel, YouTube Short, group",
   "facebook_group": "pending: no Chrome tools in this run; Page posts since Dec 16 unchecked",
   "version": 3,
   "wynn_fixed_voice_node": "v6SMNuahFLIpQvZ1Mzkp",
@@ -572,7 +572,16 @@
   "cover_file": "stories/2026-12-25-cover.jpg",
   "cover_rule": "Amin: IG reel cover = the real Wynn casino slide with all its text (thumb_offset 19400); YouTube via set thumbnail if accepted; FB create_reel has no cover option",
   "v3_changes": "Amin: new Wynn photo scene before the marina scene, «سپتامبر ۲۰۲۷», timing note removed. Agreed wording (two false claims dropped with his consent): «اولین و تنها کازینوی امارات، و اولین ریزورت یکپارچه کازینویی در خاورمیانه، در راه است!»",
-  "after_share": "pending"
+  "after_share": "pending",
+  "instagram": {
+   "trial_reel_media": "18387506071301027",
+   "graduation": "MANUAL"
+  },
+  "youtube_playlist": "PLOz-_g7AQl7s (Marjan Island)",
+  "drive_backup": {
+   "count": 8,
+   "final_video": "https://drive.google.com/file/d/1U77GqapzMgQ1bx0Gx4D2d6_NzikzhLwb/view"
+  }
  },
  {
   "date": "2026-12-28",
