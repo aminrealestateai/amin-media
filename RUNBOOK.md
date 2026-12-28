@@ -1,3 +1,7 @@
+# !! PAUSED (Amin, Dec 28 2026): make and publish NO new Instagram videos until he explicitly says to continue
+The daily scheduled task (trig_0137Wa4Ai2qkngLnQVvfdzZG) is switched off. When he says to resume: switch it on, delete this block, and continue
+exactly with the agreed plan (Mon/Tue/Wed, 19:30, trial first, 3 with his image : 1 animated; Dec 28 Sobha reel = 1 of 3, so 2 reels come next).
+
 # Daily Instagram story – runbook (@amin.empire.city)
 
 Owner: Amin (Persian speaker). ALWAYS reply to him ONLY in Persian — every message, including final summaries (his permanent rule, Dec 8 2026). Brokerage: Empire City Real Estate L.L.C.
