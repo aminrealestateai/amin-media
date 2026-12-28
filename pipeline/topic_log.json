@@ -574,12 +574,35 @@
   "v3_changes": "Amin: new Wynn photo scene before the marina scene, «سپتامبر ۲۰۲۷», timing note removed. Agreed wording (two false claims dropped with his consent): «اولین و تنها کازینوی امارات، و اولین ریزورت یکپارچه کازینویی در خاورمیانه، در راه است!»",
   "after_share": "pending",
   "instagram": {
-   "trial_reel_media": "18387506071301027", "permalink": "https://www.instagram.com/reel/DhYQ-LVBucC/",
+   "trial_reel_media": "18387506071301027",
+   "permalink": "https://www.instagram.com/reel/DhYQ-LVBucC/",
    "graduation": "MANUAL"
   },
   "trial_views": [
-   {"read_at": "2026-12-26 09:39 Dubai", "hours_live": 12.6, "media_views": 129, "media_reach": 107, "media_reel_skip_rate": 0.391, "note": "Windsor cached value"},
-   {"read_at": "2026-12-27 09:39 Dubai", "hours_live": 36.6, "media_views": 129, "media_reach": 107, "media_reel_skip_rate": 0.391, "note": "Windsor cache, identical to the Dec 26 reading, so probably stale; not a real 36.6 h value"}
+   {
+    "read_at": "2026-12-26 09:39 Dubai",
+    "hours_live": 12.6,
+    "media_views": 129,
+    "media_reach": 107,
+    "media_reel_skip_rate": 0.391,
+    "note": "Windsor cached value"
+   },
+   {
+    "read_at": "2026-12-27 09:39 Dubai",
+    "hours_live": 36.6,
+    "media_views": 129,
+    "media_reach": 107,
+    "media_reel_skip_rate": 0.391,
+    "note": "Windsor cache, identical to the Dec 26 reading, so probably stale; not a real 36.6 h value"
+   },
+   {
+    "read_at": "2026-12-28 09:39 Dubai",
+    "hours_live": 60.6,
+    "media_views": 130,
+    "media_reach": 108,
+    "media_reel_skip_rate": 0.387,
+    "note": "Windsor cached value (age unknown)"
+   }
   ],
   "youtube_playlist": "PLOz-_g7AQl7s (Marjan Island)",
   "drive_backup": {
